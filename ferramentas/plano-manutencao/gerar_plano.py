@@ -11,7 +11,7 @@ ligadas a ele. Uso:
   python3 gerar_plano.py dados.json saida.xlsx
 
 O formato do JSON está descrito em .claude/skills/plano-manutencao/SKILL.md
-e há um exemplo completo em planos-manutencao/manipulacao/dados.json.
+e há um exemplo completo em planos-manutencao/manipulacao-lava-loucas/dados.json.
 """
 import json
 import math

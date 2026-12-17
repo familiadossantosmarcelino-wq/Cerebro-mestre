@@ -9,8 +9,8 @@ Todo plano de manutenção sai neste layout, gerado por
 `ferramentas/plano-manutencao/gerar_plano.py` a partir de um `dados.json`.
 Não montar planilha "na mão" nem mudar a estrutura sem o usuário pedir.
 
-Exemplo completo: `planos-manutencao/manipulacao/dados.json` →
-`Plano_Manutencao_Setor_Manipulacao.xlsx`.
+Exemplo completo: `planos-manutencao/manipulacao-lava-loucas/dados.json` →
+`Plano_Manutencao_Manipulacao_LavaLoucas.xlsx`.
 
 Planos de referência do layout (feitos pelo usuário – abrir antes de montar um plano novo
 para copiar o nível de detalhe, a redação e as seções de Referências):

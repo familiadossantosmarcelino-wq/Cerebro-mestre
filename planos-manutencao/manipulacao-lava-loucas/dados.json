@@ -1,15 +1,15 @@
 {
- "titulo": "Plano de manutenção – Setor de manipulação (tanque, bomba helicoidal e válvulas automáticas)",
- "subtitulo": "Setor de manipulação · Elaborado por PCM – Manutenção · Rev. 00 – 17/12/2026 · Base: 8 fotos e 1 vídeo de campo",
- "equipamento": "Setor de manipulação",
+ "titulo": "Plano de manutenção – Manipulação Lava Louças (tanque, bomba helicoidal, válvulas e manifold de distribuição)",
+ "subtitulo": "Burn – Manipulação (linha Lava Louças) · Elaborado por PCM – Manutenção · Rev. 01 – 17/12/2026 (inclui o manifold de distribuição LL)",
+ "equipamento": "Manipulação Lava Louças",
  "leia_me": [
   [
    "Objetivo",
-   "Reunir as atividades de manutenção do conjunto do setor de manipulação – tanque com agitador, bomba helicoidal NETZSCH NEMO, junta de expansão, mangote metálico, válvulas esfera tripartidas com atuador pneumático MGA e caixa de fim de curso NTS-C10, filtro em linha, tubulação sanitária, ar comprimido e mezanino – com periodicidade, critério, executante, tempo, materiais e segurança, e gerar as visões por tópico, por periodicidade e o cronograma de 52 semanas."
+   "Reunir em uma base única as atividades de manutenção da área de manipulação da linha Lava Louças – tanque com agitador, bomba helicoidal NETZSCH NEMO, junta de expansão, mangote metálico, válvulas esfera tripartidas automáticas, filtro em linha, manifold de distribuição das linhas de produto, tubulação sanitária, ar comprimido e mezanino – com periodicidade, critério, executante, tempo, materiais e segurança, e gerar as visões por tópico, por periodicidade e o cronograma de 52 semanas."
   ],
   [
    "Configuração identificada",
-   "Pelas fotos e pelo vídeo: tanque de fundo cônico com manifold de dosagem no topo (válvulas pneumáticas), descarga por válvula manual e mangote metálico para bomba helicoidal NETZSCH (NEMO) com motorredutor; sucção com junta de expansão de borracha flangeada; válvulas V3 e demais com atuador pinhão-cremalheira MGA, solenoide NAMUR e caixa NTS-C10; filtro em linha sanitário com tampa transparente; mezanino metálico com agitadores motorredutores e torre sinalizadora. Os TAGs (BH-01, AG-01, VA-01..n etc.) são provisórios."
+   "Pelas fotos e pelo vídeo: tanque de fundo cônico com manifold de dosagem no topo (válvulas pneumáticas), descarga por válvula manual e mangote metálico para bomba helicoidal NETZSCH (NEMO) com motorredutor; sucção com junta de expansão de borracha flangeada; válvulas V3 e demais com atuador pinhão-cremalheira MGA, solenoide NAMUR e caixa NTS-C10; filtro em linha sanitário com tampa transparente; mezanino metálico com agitadores motorredutores e torre sinalizadora.  Manifold de distribuição com 5 descidas identificadas (LL-Original, LL-Neutro, LL-Clear, LL-Coco, LL-Bicarbonato), cada uma com válvula automática e ponto de amostragem com clamp, ligadas a um coletor comum; atuadores de dois modelos (MGA com caixa NTS-C10 e outro com indicador amarelo – levantar). Os TAGs (BH-01, AG-01, VA-01..n etc.) são provisórios."
   ],
   [
    "Abas",
@@ -21,7 +21,7 @@
   ],
   [
    "Origem – o que é do manual e o que é sugestão",
-   "Os manuais dos fabricantes NÃO foram fornecidos para este plano; por isso nenhuma linha está como “Manual”.\n“Sugerida PCM (…)” = a ATIVIDADE é prevista pelo fabricante do componente (NETZSCH, redutor), mas a frequência foi proposta pelo PCM (fundo amarelo).\n“Sugestão PCM – atividade não prevista no manual (…)” = proposta do PCM com base em norma ou boa prática, citada entre parênteses (fundo vermelho-claro). Ao receber os manuais, revisar e reclassificar."
+   "Os manuais dos fabricantes NÃO foram fornecidos; por isso nenhuma linha está como “Manual”.\n“Sugerida PCM (…)” = a ATIVIDADE é prevista pelo fabricante do componente (NETZSCH, redutor), mas a frequência foi proposta pelo PCM (fundo amarelo) – 8 atividades.\n“Sugestão PCM – atividade não prevista no manual (…)” = proposta do PCM com base em norma ou boa prática, citada entre parênteses (fundo vermelho-claro) – 46 atividades. Ao receber os manuais, revisar e reclassificar."
   ],
   [
    "Horas e ciclos → calendário",
@@ -29,7 +29,7 @@
   ],
   [
    "Tempo estimado",
-   "Minutos por execução, 1 executante. Todos são estimativa do PCM (a calibrar com a medição real)."
+   "Homem-minutos por execução, incluindo preparação, bloqueio e registro. Todos são estimativa do PCM (não há tabela de tempo de fabricante), a calibrar com as primeiras execuções."
   ],
   [
    "Por condição",
@@ -46,6 +46,10 @@
   [
    "Cronograma",
    "Marcas: D = diária, S = 2 a 7 dias, X = maior que 7 dias. A coluna BJ dá as execuções por marca. A semana inicial (coluna H, amarela) pode ser editada para escalonar."
+  ],
+  [
+   "Células editáveis",
+   "Fonte azul em fundo amarelo: parâmetros (horas/dia, dias/semana, lotes por dia), tempo estimado (Plano Mestre, coluna O) e semana inicial (Cronograma, coluna H). Os demais campos do Plano Mestre podem ser editados; as visões se atualizam."
   ],
   [
    "Segurança",
@@ -99,7 +103,7 @@
    "executante": "Operador",
    "tempo_min": 3,
    "materiais": "—",
-   "seguranca": "Observar sem tocar em partes girantes e sem retirar proteções; EPI conforme FISPQ do produto (óculos, luvas).",
+   "seguranca": "Observar pelo lado de fora das proteções, sem tocar em partes girantes e sem retirar ou burlar proteções com o equipamento em operação; EPI conforme FISPQ do produto (óculos, luvas).",
    "ref": "Manual NETZSCH NEMO; Fotos 4–6"
   },
   {
@@ -118,7 +122,7 @@
    "executante": "Operador",
    "tempo_min": 3,
    "materiais": "—",
-   "seguranca": "Observar sem tocar em partes girantes e sem retirar proteções; EPI conforme FISPQ do produto (óculos, luvas).",
+   "seguranca": "Observar pelo lado de fora das proteções, sem tocar em partes girantes e sem retirar ou burlar proteções com o equipamento em operação; EPI conforme FISPQ do produto (óculos, luvas).",
    "ref": "Vídeo"
   },
   {
@@ -137,7 +141,7 @@
    "executante": "Operador",
    "tempo_min": 5,
    "materiais": "Juntas de vedação conforme bitola (cód. a levantar)",
-   "seguranca": "Observar sem tocar em partes girantes e sem retirar proteções; EPI conforme FISPQ do produto (óculos, luvas).",
+   "seguranca": "Observar pelo lado de fora das proteções, sem tocar em partes girantes e sem retirar ou burlar proteções com o equipamento em operação; EPI conforme FISPQ do produto (óculos, luvas).",
    "ref": "Fotos 4–6"
   },
   {
@@ -156,7 +160,7 @@
    "executante": "Operador",
    "tempo_min": 5,
    "materiais": "—",
-   "seguranca": "Observar sem tocar em partes girantes e sem retirar proteções; EPI conforme FISPQ do produto (óculos, luvas).",
+   "seguranca": "Observar pelo lado de fora das proteções, sem tocar em partes girantes e sem retirar ou burlar proteções com o equipamento em operação; EPI conforme FISPQ do produto (óculos, luvas).",
    "ref": "Fotos 1–3, 7"
   },
   {
@@ -175,7 +179,7 @@
    "executante": "Mecânico",
    "tempo_min": 15,
    "materiais": "Coletor/analisador de vibração",
-   "seguranca": "Observar sem tocar em partes girantes e sem retirar proteções; EPI conforme FISPQ do produto (óculos, luvas).",
+   "seguranca": "Observar pelo lado de fora das proteções, sem tocar em partes girantes e sem retirar ou burlar proteções com o equipamento em operação; EPI conforme FISPQ do produto (óculos, luvas).",
    "ref": "ISO 20816-1/-3"
   },
   {
@@ -194,7 +198,7 @@
    "executante": "Mecânico",
    "tempo_min": 15,
    "materiais": "Estator e rotor NETZSCH conforme placa (cód. a levantar)",
-   "seguranca": "Observar sem tocar em partes girantes e sem retirar proteções; EPI conforme FISPQ do produto (óculos, luvas).",
+   "seguranca": "Observar pelo lado de fora das proteções, sem tocar em partes girantes e sem retirar ou burlar proteções com o equipamento em operação; EPI conforme FISPQ do produto (óculos, luvas).",
    "ref": "ISO 17359"
   },
   {
@@ -213,7 +217,7 @@
    "executante": "Operador",
    "tempo_min": 3,
    "materiais": "—",
-   "seguranca": "Observar sem tocar em partes girantes e sem retirar proteções; EPI conforme FISPQ do produto (óculos, luvas).",
+   "seguranca": "Observar pelo lado de fora das proteções, sem tocar em partes girantes e sem retirar ou burlar proteções com o equipamento em operação; EPI conforme FISPQ do produto (óculos, luvas).",
    "ref": "ISO 8573-1"
   },
   {
@@ -232,7 +236,7 @@
    "executante": "Mecânico",
    "tempo_min": 60,
    "materiais": "Conexões instantâneas e mangueira PU (cód. a levantar)",
-   "seguranca": "Observar sem tocar em partes girantes e sem retirar proteções; EPI conforme FISPQ do produto (óculos, luvas).",
+   "seguranca": "Observar pelo lado de fora das proteções, sem tocar em partes girantes e sem retirar ou burlar proteções com o equipamento em operação; EPI conforme FISPQ do produto (óculos, luvas).",
    "ref": "ISO 8573-1"
   },
   {
@@ -251,7 +255,7 @@
    "executante": "Eletricista",
    "tempo_min": 20,
    "materiais": "Sensor de proteção contra marcha a seco (modelo a definir)",
-   "seguranca": "Equipamento energizado, sem produto e fora de ciclo; só o executante comanda (supervisório/painel); intervenção elétrica só por profissional habilitado (NR-10).",
+   "seguranca": "Equipamento energizado, sem produto e fora de ciclo; ninguém na área de risco; só o executante comanda (supervisório/painel); elétrica só por profissional habilitado (NR-10).",
    "ref": "Manual NETZSCH; RCM (falha oculta)"
   },
   {
@@ -270,7 +274,7 @@
    "executante": "Eletricista",
    "tempo_min": 30,
    "materiais": "Pressostato/transmissor de pressão sanitário (modelo a definir)",
-   "seguranca": "Equipamento energizado, sem produto e fora de ciclo; só o executante comanda (supervisório/painel); intervenção elétrica só por profissional habilitado (NR-10).",
+   "seguranca": "Equipamento energizado, sem produto e fora de ciclo; ninguém na área de risco; só o executante comanda (supervisório/painel); elétrica só por profissional habilitado (NR-10).",
    "ref": "Manual NETZSCH; NR-12"
   },
   {
@@ -289,7 +293,7 @@
    "executante": "Eletricista",
    "tempo_min": 5,
    "materiais": "—",
-   "seguranca": "Equipamento energizado, sem produto e fora de ciclo; só o executante comanda (supervisório/painel); intervenção elétrica só por profissional habilitado (NR-10).",
+   "seguranca": "Equipamento energizado, sem produto e fora de ciclo; ninguém na área de risco; só o executante comanda (supervisório/painel); elétrica só por profissional habilitado (NR-10).",
    "ref": "Data sheet V3; VDI/VDE 3845"
   },
   {
@@ -308,7 +312,7 @@
    "executante": "Eletricista",
    "tempo_min": 10,
    "materiais": "—",
-   "seguranca": "Equipamento energizado, sem produto e fora de ciclo; só o executante comanda (supervisório/painel); intervenção elétrica só por profissional habilitado (NR-10).",
+   "seguranca": "Equipamento energizado, sem produto e fora de ciclo; ninguém na área de risco; só o executante comanda (supervisório/painel); elétrica só por profissional habilitado (NR-10).",
    "ref": "NR-12; Foto 7"
   },
   {
@@ -327,7 +331,7 @@
    "executante": "Eletricista",
    "tempo_min": 10,
    "materiais": "Alicate amperímetro",
-   "seguranca": "Observar sem tocar em partes girantes e sem retirar proteções; EPI conforme FISPQ do produto (óculos, luvas).",
+   "seguranca": "Observar pelo lado de fora das proteções, sem tocar em partes girantes e sem retirar ou burlar proteções com o equipamento em operação; EPI conforme FISPQ do produto (óculos, luvas).",
    "ref": "IEC 60034"
   },
   {
@@ -346,7 +350,7 @@
    "executante": "Eletricista",
    "tempo_min": 20,
    "materiais": "Câmera termográfica",
-   "seguranca": "Observar sem tocar em partes girantes e sem retirar proteções; EPI conforme FISPQ do produto (óculos, luvas).",
+   "seguranca": "Observar pelo lado de fora das proteções, sem tocar em partes girantes e sem retirar ou burlar proteções com o equipamento em operação; EPI conforme FISPQ do produto (óculos, luvas).",
    "ref": "ISO 18434-1; NR-10"
   },
   {
@@ -365,7 +369,7 @@
    "executante": "Operador",
    "tempo_min": 15,
    "materiais": "Cesto/tela reserva (cód. a levantar); junta da tampa",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "Foto 1"
   },
   {
@@ -384,7 +388,7 @@
    "executante": "Operador",
    "tempo_min": 2,
    "materiais": "Tampa transparente reserva (cód. a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "Foto 1"
   },
   {
@@ -403,7 +407,7 @@
    "executante": "Mecânico",
    "tempo_min": 10,
    "materiais": "—",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "FSA Technical Handbook (fontes secundárias); Fotos 4–5"
   },
   {
@@ -422,7 +426,7 @@
    "executante": "Mecânico",
    "tempo_min": 30,
    "materiais": "Parafusos e porcas inox A2/A4 (bitola a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "Fotos 4–5"
   },
   {
@@ -441,7 +445,7 @@
    "executante": "Mecânico",
    "tempo_min": 10,
    "materiais": "Mangote metálico inox (DN e comprimento a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "ISO 10380; Foto 6"
   },
   {
@@ -460,7 +464,7 @@
    "executante": "Mecânico",
    "tempo_min": 20,
    "materiais": "—",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "ISO 5208"
   },
   {
@@ -479,7 +483,7 @@
    "executante": "Mecânico",
    "tempo_min": 10,
    "materiais": "—",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "ISO 5211"
   },
   {
@@ -498,7 +502,7 @@
    "executante": "Mecânico",
    "tempo_min": 30,
    "materiais": "—",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "ASTM A380/A967; Fotos 1, 7"
   },
   {
@@ -517,7 +521,7 @@
    "executante": "Mecânico",
    "tempo_min": 20,
    "materiais": "—",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "Fotos 1–3"
   },
   {
@@ -555,7 +559,7 @@
    "executante": "Mecânico",
    "tempo_min": 15,
    "materiais": "Junta da boca de visita (cód. a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "Foto 7"
   },
   {
@@ -574,7 +578,7 @@
    "executante": "Mecânico",
    "tempo_min": 5,
    "materiais": "—",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "NR-12; Fotos 4–5"
   },
   {
@@ -650,7 +654,7 @@
    "executante": "Eletricista",
    "tempo_min": 15,
    "materiais": "Caixa NTS-C10 (2 microchaves SPDT) – reserva",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "Data sheet V3; VDI/VDE 3845"
   },
   {
@@ -669,7 +673,7 @@
    "executante": "Eletricista",
    "tempo_min": 5,
    "materiais": "Silenciadores; bobina reserva (tensão a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "VDI/VDE 3845"
   },
   {
@@ -688,7 +692,7 @@
    "executante": "Eletricista",
    "tempo_min": 30,
    "materiais": "Caixa de passagem inox/poliéster IP65",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "NR-10; Fotos 1–2"
   },
   {
@@ -707,7 +711,7 @@
    "executante": "Eletricista",
    "tempo_min": 120,
    "materiais": "Pesos padrão / calibrador",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "RDC 47/2013"
   },
   {
@@ -726,7 +730,7 @@
    "executante": "Mecânico",
    "tempo_min": 5,
    "materiais": "Óleo conforme placa de cada redutor",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "Manual do redutor"
   },
   {
@@ -745,7 +749,7 @@
    "executante": "Mecânico",
    "tempo_min": 60,
    "materiais": "Óleo conforme placa; frasco de amostra",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "Manual do redutor"
   },
   {
@@ -764,7 +768,7 @@
    "executante": "Mecânico",
    "tempo_min": 60,
    "materiais": "Anéis de gaxeta (cód. a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "Manual NETZSCH"
   },
   {
@@ -783,7 +787,7 @@
    "executante": "Mecânico",
    "tempo_min": 240,
    "materiais": "Estator, rotor, kit de juntas e luvas NETZSCH (cód. a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "Manual NETZSCH"
   },
   {
@@ -802,7 +806,7 @@
    "executante": "Mecânico",
    "tempo_min": 60,
    "materiais": "Juntas clamp/DIN 11851 por bitola (cód. a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "EHEDG Doc 48; ISO 2852/DIN 32676"
   },
   {
@@ -821,7 +825,7 @@
    "executante": "Mecânico",
    "tempo_min": 120,
    "materiais": "Junta de expansão (DN, PN e elastômero a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "FSA (fontes secundárias)"
   },
   {
@@ -840,7 +844,7 @@
    "executante": "Mecânico",
    "tempo_min": 60,
    "materiais": "Kit de sedes e vedações por DN (cód. a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "Manuais de fabricantes de válvulas"
   },
   {
@@ -859,7 +863,7 @@
    "executante": "Mecânico",
    "tempo_min": 15,
    "materiais": "Elemento filtrante (modelo do FRL a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "ISO 8573-1"
   },
   {
@@ -878,7 +882,7 @@
    "executante": "Mecânico",
    "tempo_min": 120,
    "materiais": "Tinta epóxi/poliuretano",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "ISO 12944; ISO 8501-1"
   },
   {
@@ -897,7 +901,7 @@
    "executante": "Mecânico",
    "tempo_min": 60,
    "materiais": "Pasta/gel de passivação para inox",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "ASTM A380/A967"
   },
   {
@@ -916,7 +920,7 @@
    "executante": "Mecânico",
    "tempo_min": 20,
    "materiais": "Mangueira PU e conexões (cód. a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "Fotos 1–3"
   },
   {
@@ -935,7 +939,7 @@
    "executante": "Eletricista",
    "tempo_min": 60,
    "materiais": "—",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "NR-10"
   },
   {
@@ -954,7 +958,7 @@
    "executante": "Eletricista",
    "tempo_min": 15,
    "materiais": "Bobina (tensão a levantar)",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "—"
   },
   {
@@ -973,13 +977,146 @@
    "executante": "Eletricista",
    "tempo_min": 30,
    "materiais": "—",
-   "seguranca": "LOTO: bloquear a chave elétrica e a válvula de ar com cadeado; drenar e despressurizar a linha antes de abrir; EPI conforme FISPQ do produto (NR-12).",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
    "ref": "NR-12"
+  },
+  {
+   "id": "IMR-09",
+   "topico": "1. Inspeção mecânica – máquina rodando",
+   "sistema": "Manifold de distribuição LL (MD-01)",
+   "atividade": "Percorrer o manifold procurando vazamento nas uniões clamp das 5 descidas (LL-Original, Neutro, Clear, Coco, Bicarbonato), no coletor inferior e nas válvulas",
+   "padrao": "Sem vazamento e sem produto escorrido no piso sob o coletor",
+   "acao": "Vazamento: conter, identificar a linha e abrir OS (junta/clamp – PM-03).",
+   "periodicidade": "Diário",
+   "gatilho": "Calendário",
+   "intervalo_dias": 1,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (BPF – RDC 47/2013)",
+   "condicao": "Rodando",
+   "executante": "Operador",
+   "tempo_min": 5,
+   "materiais": "Juntas clamp por bitola (cód. a levantar)",
+   "seguranca": "Observar pelo lado de fora das proteções, sem tocar em partes girantes e sem retirar ou burlar proteções com o equipamento em operação; EPI conforme FISPQ do produto (óculos, luvas).",
+   "ref": "Foto do manifold"
+  },
+  {
+   "id": "IMR-10",
+   "topico": "1. Inspeção mecânica – máquina rodando",
+   "sistema": "Manifold de distribuição LL (MD-01)",
+   "atividade": "Conferir as etiquetas de identificação de cada linha de produto e o sentido de fluxo",
+   "padrao": "Etiqueta legível, no tubo certo, com nome do produto",
+   "acao": "Etiqueta apagada ou faltando: refazer antes de liberar a linha (risco de troca de produto).",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-26 / ABNT NBR 6493 – identificação de tubulações)",
+   "condicao": "Rodando",
+   "executante": "Operador",
+   "tempo_min": 5,
+   "materiais": "Etiquetas de identificação de linha",
+   "seguranca": "Observar pelo lado de fora das proteções, sem tocar em partes girantes e sem retirar ou burlar proteções com o equipamento em operação; EPI conforme FISPQ do produto (óculos, luvas).",
+   "ref": "NR-26; NBR 6493"
+  },
+  {
+   "id": "IER-07",
+   "topico": "2. Inspeção elétrica – máquina rodando",
+   "sistema": "Manifold de distribuição LL (MD-01) – intertravamento entre linhas",
+   "atividade": "Em modo manutenção, tentar comandar duas linhas de produto abertas ao mesmo tempo para o coletor e conferir o bloqueio; conferir que o fim de curso de cada válvula confirma 'fechada' antes de liberar outra linha",
+   "padrao": "O sistema não permite duas linhas abertas no coletor; posição real = posição no supervisório",
+   "acao": "Sem intertravamento: P1 – risco de mistura de produtos (contaminação cruzada). Avisar Qualidade e Automação.",
+   "periodicidade": "Trimestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 91,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (BPF – RDC 47/2013, contaminação cruzada)",
+   "condicao": "Energizada",
+   "executante": "Eletricista",
+   "tempo_min": 30,
+   "materiais": "—",
+   "seguranca": "Equipamento energizado, sem produto e fora de ciclo; ninguém na área de risco; só o executante comanda (supervisório/painel); elétrica só por profissional habilitado (NR-10).",
+   "ref": "RDC 47/2013"
+  },
+  {
+   "id": "IMP-16",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Manifold de distribuição LL (MD-01) – válvulas de amostragem",
+   "atividade": "Verificar em cada descida a válvula/ponto de amostragem com clamp: tampa cega, junta e abraçadeira presentes e fechadas",
+   "padrao": "Tampa e junta no lugar, abraçadeira travada, sem resíduo de produto",
+   "acao": "Junta danificada ou ausente: trocar. Resíduo: limpar e avisar Qualidade.",
+   "periodicidade": "Semanal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 7,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (BPF – RDC 47/2013)",
+   "condicao": "Parada",
+   "executante": "Operador",
+   "tempo_min": 5,
+   "materiais": "Tampa cega, junta e abraçadeira clamp (bitola a levantar)",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
+   "ref": "Foto do manifold"
+  },
+  {
+   "id": "IMP-17",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Manifold de distribuição LL (MD-01) – coletor e pontos mortos",
+   "atividade": "Abrir as extremidades/tampas cegas do coletor e as derivações sem fluxo e verificar acúmulo de produto entre trocas",
+   "padrao": "Sem produto acumulado nem crosta nas derivações",
+   "acao": "Acúmulo: revisar o procedimento de limpeza/drenagem entre produtos com a Qualidade; avaliar eliminar o ponto morto.",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (EHEDG – projeto higiênico; RDC 47/2013)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 20,
+   "materiais": "Juntas clamp (cód. a levantar)",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
+   "ref": "EHEDG Doc 8"
+  },
+  {
+   "id": "IMP-18",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Manifold de distribuição LL (MD-01) – suportes e guarda",
+   "atividade": "Verificar os suportes do coletor e das descidas e a guarda metálica (perfis verdes) na frente do manifold",
+   "padrao": "Suportes firmes, sem tubo tensionando válvulas; guarda fixa e sem corrosão",
+   "acao": "Ajustar/acrescentar suporte; tratar corrosão.",
+   "periodicidade": "Trimestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 91,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 15,
+   "materiais": "—",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
+   "ref": "Foto do manifold"
+  },
+  {
+   "id": "IEP-05",
+   "topico": "4. Inspeção elétrica – máquina parada",
+   "sistema": "Manifold de distribuição LL (MD-01) – caixas de junção",
+   "atividade": "Abrir as caixas de junção das válvulas do manifold: umidade, bornes, prensa-cabos e vedação da tampa",
+   "padrao": "Sem umidade nem oxidação; prensa-cabos apertados",
+   "acao": "Umidade: trocar vedação/prensa-cabo; secar e reapertar bornes.",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-10)",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 20,
+   "materiais": "Prensa-cabos e vedação da caixa (cód. a levantar)",
+   "seguranca": "LOTO: chave elétrica e válvula de ar bloqueadas com cadeado e etiqueta (garra multicadeado se mais de um executante); linha drenada e despressurizada antes de abrir; EPI conforme FISPQ (NR-12).",
+   "ref": "Foto do manifold"
   }
  ],
  "referencias": {
   "titulo": "Referências do plano",
-  "subtitulo": "Normas, documentos de fabricante e achados de campo usados no plano. Manuais dos fabricantes ainda não recebidos.",
+  "subtitulo": "Normas, documentos de fabricante e achados de campo usados no plano (fotos de 15 e 17/12/2026). Manuais dos fabricantes ainda não recebidos.",
   "secoes": [
    {
     "titulo": "Ativos e TAGs provisórios",
@@ -1049,6 +1186,53 @@
       "Mezanino, escadas e guarda-corpos",
       "Estrutura, piso xadrez, leitos de cabos",
       "Vídeo"
+     ],
+     [
+      "MD-01",
+      "Manifold de distribuição LL",
+      "5 descidas (Original, Neutro, Clear, Coco, Bicarbonato), válvulas automáticas, pontos de amostragem clamp, coletor comum, caixas de junção",
+      "Foto do manifold"
+     ]
+    ]
+   },
+   {
+    "titulo": "Linhas de produto do manifold",
+    "cabecalho": [
+     "Linha",
+     "Componentes por descida",
+     "Risco principal",
+     "Atividades"
+    ],
+    "linhas": [
+     [
+      "LL-Original",
+      "Válvula esfera automática + ponto de amostragem com clamp + união para o coletor",
+      "Mistura com outro produto se a válvula passar ou o intertravamento falhar",
+      "IMR-09, IMR-10, IER-03, IER-07, IMP-06, IMP-16"
+     ],
+     [
+      "LL-Neutro",
+      "Válvula esfera automática + ponto de amostragem com clamp + união para o coletor",
+      "Mistura com outro produto se a válvula passar ou o intertravamento falhar",
+      "IMR-09, IMR-10, IER-03, IER-07, IMP-06, IMP-16"
+     ],
+     [
+      "LL-Clear",
+      "Válvula esfera automática + ponto de amostragem com clamp + união para o coletor",
+      "Mistura com outro produto se a válvula passar ou o intertravamento falhar",
+      "IMR-09, IMR-10, IER-03, IER-07, IMP-06, IMP-16"
+     ],
+     [
+      "LL-Coco",
+      "Válvula esfera automática + ponto de amostragem com clamp + união para o coletor",
+      "Mistura com outro produto se a válvula passar ou o intertravamento falhar",
+      "IMR-09, IMR-10, IER-03, IER-07, IMP-06, IMP-16"
+     ],
+     [
+      "LL-Bicarbonato",
+      "Válvula esfera automática + ponto de amostragem com clamp + união para o coletor",
+      "Mistura com outro produto se a válvula passar ou o intertravamento falhar",
+      "IMR-09, IMR-10, IER-03, IER-07, IMP-06, IMP-16"
      ]
     ]
    },
@@ -1203,6 +1387,18 @@
       "Mezanino",
       "Pontos de corrosão em colunas e vigas",
       "Plano de pintura; conferir guarda-corpos"
+     ],
+     [
+      "AN-14 · P2",
+      "Piso sob o coletor do manifold (lado esquerdo)",
+      "Manchas de produto no piso",
+      "Rastrear vazamento nas uniões do coletor (IMR-09)"
+     ],
+     [
+      "AN-15 · P3",
+      "Atrás das descidas do manifold",
+      "Mangueiras pneumáticas e cabos das válvulas sem fixação, cruzando as linhas",
+      "Organizar em suporte/eletrocalha e identificar por válvula"
      ]
     ]
    },
@@ -1214,7 +1410,9 @@
      "2. Tanques considerados atmosféricos; se houver pressão de projeto, incluir NR-13.",
      "3. Material da tampa do filtro (acrílico?) e elastômero do estator não confirmados.",
      "4. Quantidade de válvulas pneumáticas não levantada – as atividades VA valem para cada uma.",
-     "5. Critério de 10% de queda de vazão para o estator é sugestão do PCM, não do fabricante."
+     "5. Critério de 10% de queda de vazão para o estator é sugestão do PCM, não do fabricante.",
+     "6. O quadro de receitas cita Enzimas e Air Fryer, que não aparecem nas etiquetas do manifold – confirmar por qual linha esses produtos passam.",
+     "7. Não se sabe se existe intertravamento entre as linhas de produto no CLP – IER-07 confirma; se não existir, é P1."
     ]
    }
   ]
