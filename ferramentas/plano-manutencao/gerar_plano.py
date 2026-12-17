@@ -227,7 +227,10 @@ def aba_plano_mestre(wb, d, ativs, unidades):
            "Fonte azul/amarelo = entrada. Coluna Origem: amarelo = frequência sugerida pelo PCM; "
            "vermelho-claro = atividade sugerida pelo PCM (fora do manual).")
     larguras(ws, LARG_PM)
-    cabecalho(ws, 4, COLS_PM, 42)
+    cols = list(COLS_PM)
+    if d.get("rotulo_intervalo_uso"):
+        cols[9] = d["rotulo_intervalo_uso"]
+    cabecalho(ws, 4, cols, 42)
     for k, a in enumerate(ativs):
         r = 5 + k
         vals = [a["id"], a["topico"], a["sistema"], a["atividade"], a["padrao"], a["acao"],

@@ -12,6 +12,22 @@ Não montar planilha "na mão" nem mudar a estrutura sem o usuário pedir.
 Exemplo completo: `planos-manutencao/manipulacao/dados.json` →
 `Plano_Manutencao_Setor_Manipulacao.xlsx`.
 
+Planos de referência do layout (feitos pelo usuário – abrir antes de montar um plano novo
+para copiar o nível de detalhe, a redação e as seções de Referências):
+`planos-manutencao/referencias-layout/` – Paletizador FORCE EVO, Envolvedora ROTOPLAT 3000 HD,
+Empacotadora TC 300 W e Posicionador de frascos PFT 15000.
+
+Variações aceitas entre os planos de referência (manter o resto igual):
+- Título da coluna J conforme o contador do manual: "Intervalo (horas de ciclo ou ciclos)",
+  "Intervalo (horas de trabalho)", "Intervalo (horas de serviço)",
+  "Contador do manual (h / ciclos / rotações)" – no JSON: `"rotulo_intervalo_uso"`.
+- Linhas extras no Leia-me quando o manual pede: "A cada turno", "Atividades de 10 h",
+  "Horas de serviço", "Periodicidade em calendário", "Células editáveis".
+- Seções de Referências conforme os documentos recebidos (tabela de lubrificantes,
+  tabelas de manutenção ordinária/TPM, funções de segurança do fabricante, dados técnicos e
+  valores de regulagem, peças de 1ª necessidade, componentes com código, divergências e lacunas).
+- Revisão no subtítulo ("Rev. 03 – dd/mm/aaaa (motivo)") quando o plano é reemitido.
+
 ## Fluxo
 
 1. Ler TODOS os documentos recebidos (manual técnico, diagrama de lubrificação,
