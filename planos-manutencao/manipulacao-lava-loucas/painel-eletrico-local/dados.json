@@ -1,0 +1,292 @@
+{
+ "titulo": "Plano de manutenção – Painel local e instalação elétrica da manipulação",
+ "subtitulo": "Burn – Manipulação (linha Lava Louças) · Elaborado por PCM – Manutenção · Rev. 00 – 18/12/2026 (plano por equipamento, padrão sensitivo)",
+ "equipamento": "Painel local e instalação elétrica da manipulação",
+ "leia_me": [
+  [
+   "Objetivo",
+   "Reunir numa base única, no layout do PCM para importação no Sankhya, as atividades de manutenção do equipamento Painel local e instalação elétrica da manipulação – com periodicidade, critério, ação, executante, tempo, materiais e segurança – e gerar as visões por tópico, por periodicidade e o cronograma de 52 semanas. Faz parte do conjunto de planos por equipamento da manipulação Lava Louças."
+  ],
+  [
+   "Configuração identificada",
+   "Painel local da manipulação (com inversor da bomba – a confirmar), caixas de passagem, eletrodutos, leitos de cabos e dispositivos de segurança (emergências e sensores de proteção). TAGs provisórios (confirmar no cadastro)."
+  ],
+  [
+   "Abas",
+   "Parâmetros · Plano Mestre (base única e editável) · Por Tópico e Por Periodicidade (visões ligadas por fórmula) · Cronograma 52 sem · Resumo · Referências."
+  ],
+  [
+   "Tópicos",
+   "1. IMR · 2. IER · 3. IMP · 4. IEP · 5. LUB · 6. PM · 7. PEL. O pneumático entra na parte mecânica. Testes funcionais e de segurança com o equipamento energizado ficam na inspeção elétrica rodando (condição \"Energizada\"). Tópicos sem atividade ficam zerados no Resumo."
+  ],
+  [
+   "Origem – o que é do manual e o que é sugestão",
+   "Os manuais dos fabricantes NÃO foram fornecidos; nenhuma linha está como \"Manual\". \"Sugerida PCM (…)\" = atividade prevista pelo fabricante do componente, frequência proposta pelo PCM (fundo amarelo) – 0 atividade(s). \"Sugestão PCM – atividade não prevista no manual (…)\" = proposta do PCM com base em norma ou boa prática (fundo vermelho-claro) – 5 atividade(s). Ao receber os manuais, revisar e reclassificar."
+  ],
+  [
+   "Horas e ciclos → calendário",
+   "Todas as atividades estão em calendário; não há conversão de horas ou ciclos."
+  ],
+  [
+   "Tempo estimado",
+   "Minutos por execução, 1 executante, incluindo preparação e registro. Estimativa do PCM, a calibrar com as primeiras execuções."
+  ],
+  [
+   "Executante",
+   "Inspeções e preventivas por Mecânico ou Eletricista (padrão sensitivo)."
+  ],
+  [
+   "Por condição",
+   "Atividades disparadas por evento (desgaste encontrado na inspeção, falha, vazamento). Não entram no cronograma; abrir OS quando o gatilho ocorrer."
+  ],
+  [
+   "Linha de base (preditiva)",
+   "Nas medições de vibração, temperatura, corrente e desempenho, fazer 3 a 5 leituras iniciais no mesmo ponto marcado, mesmo produto e mesma rotação, com o equipamento em bom estado. A média é a linha de base; os limites são percentuais ou acréscimos sobre ela (ver Referências). Registrar sempre o valor medido."
+  ],
+  [
+   "Materiais e códigos",
+   "Códigos ERP e do fabricante não levantados (\"cód. a levantar\"). Levantar na placa do equipamento e no almoxarifado."
+  ],
+  [
+   "Lubrificantes",
+   "Não há pontos de lubrificação neste equipamento."
+  ],
+  [
+   "Cronograma",
+   "Marcas: D = diária, S = 2 a 7 dias, X = maior que 7 dias. A coluna BJ dá as execuções por marca. A semana inicial (coluna H, amarela) pode ser editada para escalonar."
+  ],
+  [
+   "Células editáveis",
+   "Fonte azul em fundo amarelo: parâmetros, tempo estimado (Plano Mestre, coluna O) e semana inicial (Cronograma, coluna H). Os demais campos do Plano Mestre podem ser editados; as visões se atualizam."
+  ],
+  [
+   "Segurança",
+   "Rodando: só observação e medição sem contato (termômetro IR), nunca pelo toque. Energizada: equipamento fora de produção, em modo manutenção, ninguém na área de risco. Parada: LOTO de energia elétrica e ar comprimido, linha drenada e despressurizada (NR-12); elétrica só por profissional habilitado, com teste de ausência de tensão (NR-10); interior do tanque só com PET (NR-33). EPI conforme FISPQ do produto."
+  ]
+ ],
+ "parametros": {
+  "horas_dia": 24,
+  "dias_semana": 7,
+  "data_inicio": "2027-01-04",
+  "fracao_ciclo": 1,
+  "obs_horas_dia": "ESTIMATIVA – confirmar o regime do setor.",
+  "obs_dias_semana": "ESTIMATIVA – confirmar.",
+  "extras": [],
+  "unidades_ciclo": []
+ },
+ "atividades": [
+  {
+   "id": "IER-01",
+   "topico": "2. Inspeção elétrica – máquina rodando",
+   "sistema": "Painel local da manipulação – porta (preditiva)",
+   "atividade": "Medir a temperatura externa da porta do painel. Ponto de medição: porta, na altura do inversor da bomba, ponto marcado. Como: Com a linha em produção, medir com termômetro IR o ponto marcado; registrar °C e a temperatura ambiente; ouvir os ventiladores do painel (sem abrir a porta).",
+   "padrao": "Linha de base em dia quente e frio. Normal: até linha de base +5 °C. ALERTA: +5 a +10 °C. CRÍTICO: > +10 °C. Ventiladores com ruído contínuo, sem raspar.",
+   "acao": "ALERTA: dobrar a frequência de medição e programar inspeção no D-6 da próxima preventiva. CRÍTICO: abrir OS P1/P2 e avaliar parada com a Produção. Registrar sempre o valor medido (tendência).",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (padrão sensitivo/preditivo do PCM – tendência de temperatura do painel)",
+   "condicao": "Rodando",
+   "executante": "Eletricista",
+   "tempo_min": 5,
+   "materiais": "Termômetro IR",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 18434-1 (princípio de tendência)"
+  },
+  {
+   "id": "IER-02",
+   "topico": "2. Inspeção elétrica – máquina rodando",
+   "sistema": "Painel local – bornes de força (termografia, preditiva)",
+   "atividade": "Fazer termografia dos bornes e dispositivos de força do painel. Como: Com carga ≥ 40 % da nominal, por profissional habilitado com EPI NR-10 (ou por visor infravermelho, se houver), registrar imagens dos bornes de entrada, disjuntores, contatores e inversor; comparar fases e componentes semelhantes; anotar carga e temperatura ambiente.",
+   "padrao": "ΔT entre componentes semelhantes: até 3 °C normal; 4 a 15 °C programar correção; > 15 °C corrigir de imediato (referência NETA MTS – validar no procedimento da empresa).",
+   "acao": "ΔT acima de 3 °C: reapertar/substituir a conexão (PEL-01) no D-6; acima de 15 °C: P1.",
+   "periodicidade": "Trimestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 91,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (ISO 18434-1)",
+   "condicao": "Rodando",
+   "executante": "Eletricista",
+   "tempo_min": 20,
+   "materiais": "Câmera termográfica",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 18434-1; NETA MTS; NR-10"
+  },
+  {
+   "id": "IEP-01",
+   "topico": "4. Inspeção elétrica – máquina parada",
+   "sistema": "Caixas de passagem, eletrodutos e leitos da manipulação",
+   "atividade": "Inspecionar caixas de passagem, eletrodutos e leitos de cabos. Como: Com os circuitos envolvidos desenergizados quando for abrir caixa, verificar corrosão e vedação das caixas, tampas das eletrocalhas, cabos fora do leito ou no piso e pontas soltas.",
+   "padrao": "Caixas íntegras e vedadas (IP65 ou maior); cabos dentro do leito; nenhuma ponta solta ou cabo no piso.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Caixa corroída: trocar por inox/poliéster. Cabo solto: acomodar ou retirar.",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-10; NBR 5410)",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 30,
+   "materiais": "Caixa de passagem inox/poliéster IP65",
+   "seguranca": "Desenergizar, bloquear e etiquetar (LOTO) e testar ausência de tensão; somente profissional habilitado e autorizado (NR-10); atenção a capacitores do inversor da bomba.",
+   "ref": "NR-10; Fotos 1–2"
+  },
+  {
+   "id": "PEL-01",
+   "topico": "7. Preventiva elétrica – máquina parada",
+   "sistema": "Painel local e caixas de ligação",
+   "atividade": "Reapertar bornes e conexões de força e comando. Como: Com o painel desenergizado, bloqueado e com ausência de tensão confirmada, reapertar bornes de força e comando com chave adequada ao torque do fabricante do borne; procurar escurecimento e isolação danificada.",
+   "padrao": "Nenhum borne frouxo; sem escurecimento nem isolação danificada.",
+   "acao": "Conexão escurecida: trocar o terminal/borne.",
+   "periodicidade": "Anual",
+   "gatilho": "Calendário",
+   "intervalo_dias": 364,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-10)",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 60,
+   "materiais": "—",
+   "seguranca": "Desenergizar, bloquear e etiquetar (LOTO) e testar ausência de tensão; somente profissional habilitado e autorizado (NR-10); atenção a capacitores do inversor da bomba.",
+   "ref": "NR-10"
+  },
+  {
+   "id": "PEL-02",
+   "topico": "7. Preventiva elétrica – máquina parada",
+   "sistema": "Dispositivos de segurança (emergência e sensores de proteção)",
+   "atividade": "Substituir dispositivo de segurança com defeito. Como: Com o circuito bloqueado, substituir o dispositivo pelo mesmo modelo/categoria, refazer a ligação conforme o esquema e testar (IER-01 do plano tanque TQ-01).",
+   "padrao": "Dispositivo instalado e aprovado no teste funcional.",
+   "acao": "O equipamento não opera sem o dispositivo.",
+   "periodicidade": "Por condição",
+   "gatilho": "Condição",
+   "intervalo_dias": null,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-12)",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 30,
+   "materiais": "—",
+   "seguranca": "Desenergizar, bloquear e etiquetar (LOTO) e testar ausência de tensão; somente profissional habilitado e autorizado (NR-10); atenção a capacitores do inversor da bomba.",
+   "ref": "NR-12"
+  }
+ ],
+ "referencias": {
+  "titulo": "Referências",
+  "subtitulo": "Normas, achados de campo (fotos de 15 e 17/12/2026) e rastreabilidade em relação ao plano da área. Manuais dos fabricantes ainda não recebidos.",
+  "secoes": [
+   {
+    "titulo": "Ativo e componentes",
+    "cabecalho": [
+     "TAG",
+     "Ativo",
+     "Componentes",
+     "Evidência"
+    ],
+    "linhas": [
+     [
+      "QD-MANIP (a definir)",
+      "Painel local e instalação elétrica da manipulação",
+      "Painel local da manipulação (com inversor da bomba – a confirmar), caixas de passagem, eletrodutos, leitos de cabos e di…",
+      "Fotos/vídeo"
+     ]
+    ]
+   },
+   {
+    "titulo": "Critérios da preditiva (sobre a linha de base)",
+    "cabecalho": [
+     "Medição",
+     "Normal",
+     "Alerta",
+     "Crítico"
+    ],
+    "linhas": [
+     [
+      "Temperatura da porta do painel – IR (IER-01)",
+      "até linha de base +5 °C",
+      "+5 a +10 °C",
+      "> +10 °C"
+     ],
+     [
+      "Termografia – ΔT entre componentes semelhantes (IER-02)",
+      "até 3 °C",
+      "4 a 15 °C (programar)",
+      "> 15 °C (imediato) – referência NETA MTS"
+     ]
+    ]
+   },
+   {
+    "titulo": "Rastreabilidade – atividades vindas do plano da área (Manipulação Lava Louças Rev. 02)",
+    "cabecalho": [
+     "ID neste plano",
+     "ID no plano da área",
+     "Atividade",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "IER-01",
+      "IER-08",
+      "Medir a temperatura externa da porta do painel. Ponto de medição: porta, na altura do inversor da bomba, ponto marcado",
+      "—"
+     ],
+     [
+      "IER-02",
+      "IER-06",
+      "Fazer termografia dos bornes e dispositivos de força do painel",
+      "Termografia dividida entre motorredutores e painel"
+     ],
+     [
+      "IEP-01",
+      "IEP-03",
+      "Inspecionar caixas de passagem, eletrodutos e leitos de cabos",
+      "—"
+     ],
+     [
+      "PEL-01",
+      "PEL-01",
+      "Reapertar bornes e conexões de força e comando",
+      "—"
+     ],
+     [
+      "PEL-02",
+      "PEL-03",
+      "Substituir dispositivo de segurança com defeito",
+      "—"
+     ]
+    ]
+   },
+   {
+    "titulo": "Anomalias vistas nas fotos – abrir OS corretiva (confirmar em campo)",
+    "cabecalho": [
+     "ID / prioridade",
+     "Onde",
+     "O que foi visto",
+     "Ação"
+    ],
+    "linhas": [
+     [
+      "AN-03 · P1",
+      "Ao lado do filtro em linha",
+      "Cabo azul solto no piso com ponta sem terminação",
+      "Verificar se está energizado; retirar ou terminar e acomodar"
+     ],
+     [
+      "AN-09 · P2",
+      "Caixa de passagem ao lado da V3",
+      "Ferrugem e sujeira",
+      "Trocar por caixa inox/poliéster IP65"
+     ]
+    ]
+   },
+   {
+    "titulo": "Divergências e premissas (confirmar no local ou com o fabricante)",
+    "cabecalho": null,
+    "linhas": [
+     "1. Regime de operação (24 h × 7 dias) é estimativa – ajustar na aba Parâmetros.",
+     "2. TAG e localização do painel a definir; existência de visor infravermelho para termografia a confirmar."
+    ]
+   }
+  ]
+ }
+}

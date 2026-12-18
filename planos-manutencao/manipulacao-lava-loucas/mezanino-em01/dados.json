@@ -1,0 +1,184 @@
+{
+ "titulo": "Plano de manutenção – Mezanino, escadas e guarda-corpos – EM-01",
+ "subtitulo": "Burn – Manipulação (linha Lava Louças) · Elaborado por PCM – Manutenção · Rev. 00 – 18/12/2026 (plano por equipamento, padrão sensitivo)",
+ "equipamento": "Mezanino, escadas e guarda-corpos – EM-01",
+ "leia_me": [
+  [
+   "Objetivo",
+   "Reunir numa base única, no layout do PCM para importação no Sankhya, as atividades de manutenção do equipamento Mezanino, escadas e guarda-corpos – EM-01 – com periodicidade, critério, ação, executante, tempo, materiais e segurança – e gerar as visões por tópico, por periodicidade e o cronograma de 52 semanas. Faz parte do conjunto de planos por equipamento da manipulação Lava Louças."
+  ],
+  [
+   "Configuração identificada",
+   "Mezanino metálico com piso xadrez, escadas, guarda-corpos e leitos de cabos, sobre o qual ficam os agitadores e o topo do tanque. TAGs provisórios (confirmar no cadastro)."
+  ],
+  [
+   "Abas",
+   "Parâmetros · Plano Mestre (base única e editável) · Por Tópico e Por Periodicidade (visões ligadas por fórmula) · Cronograma 52 sem · Resumo · Referências."
+  ],
+  [
+   "Tópicos",
+   "1. IMR · 2. IER · 3. IMP · 4. IEP · 5. LUB · 6. PM · 7. PEL. O pneumático entra na parte mecânica. Testes funcionais e de segurança com o equipamento energizado ficam na inspeção elétrica rodando (condição \"Energizada\"). Tópicos sem atividade ficam zerados no Resumo."
+  ],
+  [
+   "Origem – o que é do manual e o que é sugestão",
+   "Os manuais dos fabricantes NÃO foram fornecidos; nenhuma linha está como \"Manual\". \"Sugerida PCM (…)\" = atividade prevista pelo fabricante do componente, frequência proposta pelo PCM (fundo amarelo) – 0 atividade(s). \"Sugestão PCM – atividade não prevista no manual (…)\" = proposta do PCM com base em norma ou boa prática (fundo vermelho-claro) – 2 atividade(s). Ao receber os manuais, revisar e reclassificar."
+  ],
+  [
+   "Horas e ciclos → calendário",
+   "Todas as atividades estão em calendário; não há conversão de horas ou ciclos."
+  ],
+  [
+   "Tempo estimado",
+   "Minutos por execução, 1 executante, incluindo preparação e registro. Estimativa do PCM, a calibrar com as primeiras execuções."
+  ],
+  [
+   "Executante",
+   "Inspeções e preventivas por Mecânico ou Eletricista (padrão sensitivo)."
+  ],
+  [
+   "Por condição",
+   "Atividades disparadas por evento (desgaste encontrado na inspeção, falha, vazamento). Não entram no cronograma; abrir OS quando o gatilho ocorrer."
+  ],
+  [
+   "Materiais e códigos",
+   "Códigos ERP e do fabricante não levantados (\"cód. a levantar\"). Levantar na placa do equipamento e no almoxarifado."
+  ],
+  [
+   "Lubrificantes",
+   "Não há pontos de lubrificação neste equipamento."
+  ],
+  [
+   "Cronograma",
+   "Marcas: D = diária, S = 2 a 7 dias, X = maior que 7 dias. A coluna BJ dá as execuções por marca. A semana inicial (coluna H, amarela) pode ser editada para escalonar."
+  ],
+  [
+   "Células editáveis",
+   "Fonte azul em fundo amarelo: parâmetros, tempo estimado (Plano Mestre, coluna O) e semana inicial (Cronograma, coluna H). Os demais campos do Plano Mestre podem ser editados; as visões se atualizam."
+  ],
+  [
+   "Segurança",
+   "Rodando: só observação e medição sem contato (termômetro IR), nunca pelo toque. Energizada: equipamento fora de produção, em modo manutenção, ninguém na área de risco. Parada: LOTO de energia elétrica e ar comprimido, linha drenada e despressurizada (NR-12); elétrica só por profissional habilitado, com teste de ausência de tensão (NR-10); interior do tanque só com PET (NR-33). EPI conforme FISPQ do produto."
+  ]
+ ],
+ "parametros": {
+  "horas_dia": 24,
+  "dias_semana": 7,
+  "data_inicio": "2027-01-04",
+  "fracao_ciclo": 1,
+  "obs_horas_dia": "ESTIMATIVA – confirmar o regime do setor.",
+  "obs_dias_semana": "ESTIMATIVA – confirmar.",
+  "extras": [],
+  "unidades_ciclo": []
+ },
+ "atividades": [
+  {
+   "id": "IMP-01",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Mezanino – EM-01 (guarda-corpos, escadas e piso)",
+   "atividade": "Verificar guarda-corpos, escadas e piso do mezanino. Como: Percorrer o mezanino verificando fixação e corrosão de travessão superior, intermediário e rodapé, degraus e corrimãos das escadas e piso xadrez; medir as alturas onde houver dúvida.",
+   "padrao": "Conforme NR-12 Anexo III (travessão superior de 1,10 a 1,20 m, travessão intermediário, rodapé ≥ 0,20 m); nada solto, sem corrosão com perda de seção.",
+   "acao": "Peça solta ou faltando: isolar o trecho e abrir OS P1.",
+   "periodicidade": "Trimestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 91,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-12 Anexo III)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 30,
+   "materiais": "—",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "NR-12 Anexo III; Vídeo"
+  },
+  {
+   "id": "IMP-02",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Mezanino – EM-01 (estrutura metálica)",
+   "atividade": "Inspecionar corrosão e deformações da estrutura. Como: Percorrer colunas, vigas e chumbadores procurando corrosão (anotar o grau), pintura soltando, deformações e chumbador frouxo; fotografar os pontos.",
+   "padrao": "Sem corrosão com perda de seção, sem deformação, chumbadores firmes.",
+   "acao": "Programar tratamento e pintura (ISO 12944) e registrar os pontos.",
+   "periodicidade": "Anual",
+   "gatilho": "Calendário",
+   "intervalo_dias": 364,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 60,
+   "materiais": "—",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 12944; Vídeo"
+  }
+ ],
+ "referencias": {
+  "titulo": "Referências",
+  "subtitulo": "Normas, achados de campo (fotos de 15 e 17/12/2026) e rastreabilidade em relação ao plano da área. Manuais dos fabricantes ainda não recebidos.",
+  "secoes": [
+   {
+    "titulo": "Ativo e componentes",
+    "cabecalho": [
+     "TAG",
+     "Ativo",
+     "Componentes",
+     "Evidência"
+    ],
+    "linhas": [
+     [
+      "EM-01",
+      "Mezanino, escadas e guarda-corpos",
+      "Estrutura, piso xadrez, leitos de cabos",
+      "Vídeo"
+     ]
+    ]
+   },
+   {
+    "titulo": "Rastreabilidade – atividades vindas do plano da área (Manipulação Lava Louças Rev. 02)",
+    "cabecalho": [
+     "ID neste plano",
+     "ID no plano da área",
+     "Atividade",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "IMP-01",
+      "IMP-13",
+      "Verificar guarda-corpos, escadas e piso do mezanino",
+      "—"
+     ],
+     [
+      "IMP-02",
+      "IMP-14",
+      "Inspecionar corrosão e deformações da estrutura",
+      "—"
+     ]
+    ]
+   },
+   {
+    "titulo": "Anomalias vistas nas fotos – abrir OS corretiva (confirmar em campo)",
+    "cabecalho": [
+     "ID / prioridade",
+     "Onde",
+     "O que foi visto",
+     "Ação"
+    ],
+    "linhas": [
+     [
+      "AN-13 · P3",
+      "Mezanino",
+      "Pontos de corrosão em colunas e vigas",
+      "Plano de pintura; conferir guarda-corpos"
+     ]
+    ]
+   },
+   {
+    "titulo": "Divergências e premissas (confirmar no local ou com o fabricante)",
+    "cabecalho": null,
+    "linhas": [
+     "1. Regime de operação (24 h × 7 dias) é estimativa – ajustar na aba Parâmetros.",
+     "2. Trabalho acima de 2 m fora da área protegida por guarda-corpo exige NR-35."
+    ]
+   }
+  ]
+ }
+}

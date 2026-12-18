@@ -1,0 +1,388 @@
+{
+ "titulo": "Plano de manutenção – Bomba helicoidal NETZSCH NEMO – BH-01",
+ "subtitulo": "Burn – Manipulação (linha Lava Louças) · Elaborado por PCM – Manutenção · Rev. 00 – 18/12/2026 (plano por equipamento, padrão sensitivo)",
+ "equipamento": "Bomba helicoidal NETZSCH NEMO – BH-01",
+ "leia_me": [
+  [
+   "Objetivo",
+   "Reunir numa base única, no layout do PCM para importação no Sankhya, as atividades de manutenção do equipamento Bomba helicoidal NETZSCH NEMO – BH-01 – com periodicidade, critério, ação, executante, tempo, materiais e segurança – e gerar as visões por tópico, por periodicidade e o cronograma de 52 semanas. Faz parte do conjunto de planos por equipamento da manipulação Lava Louças."
+  ],
+  [
+   "Configuração identificada",
+   "Bomba helicoidal (cavidade progressiva) NETZSCH NEMO, acionada por motorredutor (plano próprio), com vedação do eixo (gaxeta ou selo – confirmar), base e proteção do acoplamento. Recebe o produto do fundo do tanque pelo mangote metálico e descarrega para o filtro em linha e o manifold. Modelo, série e elastômero do estator a levantar na placa. TAGs provisórios (confirmar no cadastro)."
+  ],
+  [
+   "Abas",
+   "Parâmetros · Plano Mestre (base única e editável) · Por Tópico e Por Periodicidade (visões ligadas por fórmula) · Cronograma 52 sem · Resumo · Referências."
+  ],
+  [
+   "Tópicos",
+   "1. IMR · 2. IER · 3. IMP · 4. IEP · 5. LUB · 6. PM · 7. PEL. O pneumático entra na parte mecânica. Testes funcionais e de segurança com o equipamento energizado ficam na inspeção elétrica rodando (condição \"Energizada\"). Tópicos sem atividade ficam zerados no Resumo."
+  ],
+  [
+   "Origem – o que é do manual e o que é sugestão",
+   "Os manuais dos fabricantes NÃO foram fornecidos; nenhuma linha está como \"Manual\". \"Sugerida PCM (…)\" = atividade prevista pelo fabricante do componente, frequência proposta pelo PCM (fundo amarelo) – 6 atividade(s). \"Sugestão PCM – atividade não prevista no manual (…)\" = proposta do PCM com base em norma ou boa prática (fundo vermelho-claro) – 3 atividade(s). Ao receber os manuais, revisar e reclassificar."
+  ],
+  [
+   "Horas e ciclos → calendário",
+   "Todas as atividades estão em calendário; não há conversão de horas ou ciclos."
+  ],
+  [
+   "Tempo estimado",
+   "Minutos por execução, 1 executante, incluindo preparação e registro. Estimativa do PCM, a calibrar com as primeiras execuções."
+  ],
+  [
+   "Executante",
+   "Inspeções e preventivas por Mecânico ou Eletricista (padrão sensitivo)."
+  ],
+  [
+   "Por condição",
+   "Atividades disparadas por evento (desgaste encontrado na inspeção, falha, vazamento). Não entram no cronograma; abrir OS quando o gatilho ocorrer."
+  ],
+  [
+   "Linha de base (preditiva)",
+   "Nas medições de vibração, temperatura, corrente e desempenho, fazer 3 a 5 leituras iniciais no mesmo ponto marcado, mesmo produto e mesma rotação, com o equipamento em bom estado. A média é a linha de base; os limites são percentuais ou acréscimos sobre ela (ver Referências). Registrar sempre o valor medido."
+  ],
+  [
+   "Materiais e códigos",
+   "Códigos ERP e do fabricante não levantados (\"cód. a levantar\"). Levantar na placa do equipamento e no almoxarifado."
+  ],
+  [
+   "Lubrificantes",
+   "Não há pontos de lubrificação neste equipamento."
+  ],
+  [
+   "Cronograma",
+   "Marcas: D = diária, S = 2 a 7 dias, X = maior que 7 dias. A coluna BJ dá as execuções por marca. A semana inicial (coluna H, amarela) pode ser editada para escalonar."
+  ],
+  [
+   "Células editáveis",
+   "Fonte azul em fundo amarelo: parâmetros, tempo estimado (Plano Mestre, coluna O) e semana inicial (Cronograma, coluna H). Os demais campos do Plano Mestre podem ser editados; as visões se atualizam."
+  ],
+  [
+   "Segurança",
+   "Rodando: só observação e medição sem contato (termômetro IR), nunca pelo toque. Energizada: equipamento fora de produção, em modo manutenção, ninguém na área de risco. Parada: LOTO de energia elétrica e ar comprimido, linha drenada e despressurizada (NR-12); elétrica só por profissional habilitado, com teste de ausência de tensão (NR-10); interior do tanque só com PET (NR-33). EPI conforme FISPQ do produto."
+  ]
+ ],
+ "parametros": {
+  "horas_dia": 24,
+  "dias_semana": 7,
+  "data_inicio": "2027-01-04",
+  "fracao_ciclo": 1,
+  "obs_horas_dia": "ESTIMATIVA – confirmar o regime do setor.",
+  "obs_dias_semana": "ESTIMATIVA – confirmar.",
+  "extras": [],
+  "unidades_ciclo": []
+ },
+ "atividades": [
+  {
+   "id": "IMR-01",
+   "topico": "1. Inspeção mecânica – máquina rodando",
+   "sistema": "Bomba helicoidal NETZSCH NEMO – BH-01 (motorredutor, corpo e vedação do eixo)",
+   "atividade": "Verificar ruído, vibração, odor e vazamento na vedação do eixo com a bomba em operação. Como: Com a bomba bombeando produto, aproximar-se pelo lado protegido. Ouvir motor, redutor e corpo da bomba procurando batida, chiado ou ronco diferente do habitual; observar se a bomba ou a base vibram mais que a tubulação vizinha; sentir odor de queimado; olhar a vedação do eixo (gaxeta ou selo) e o piso sob ela.",
+   "padrao": "Ruído uniforme, sem batida nem chiado; sem vibração visível na base; sem odor de queimado; gaxeta com gotejamento leve e regular ou selo mecânico sem vazamento visível; piso seco sob a vedação.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Gaxeta pingando em fio: ajustar (PM-01). Selo vazando: OS para troca.",
+   "periodicidade": "Diário",
+   "gatilho": "Calendário",
+   "intervalo_dias": 1,
+   "intervalo_uso": null,
+   "origem": "Sugerida PCM (manual NETZSCH – inspeção de rotina, frequência PCM)",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 3,
+   "materiais": "—",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual NETZSCH NEMO (não recebido); Fotos 4–6"
+  },
+  {
+   "id": "IMR-02",
+   "topico": "1. Inspeção mecânica – máquina rodando",
+   "sistema": "Bomba BH-01 – desempenho do conjunto rotor/estator (preditiva)",
+   "atividade": "Registrar o desempenho da bomba para acompanhar o desgaste de rotor e estator. Como: No mesmo produto e na mesma frequência do inversor, registrar: tempo de esvaziamento do lote (ou vazão), pressão de descarga, frequência/rotação e corrente do motor. Comparar com a linha de base do mesmo produto.",
+   "padrao": "Linha de base por produto com a bomba em bom estado. ALERTA: tempo de transferência ≥ 10 % maior na mesma rotação e pressão. CRÍTICO: ≥ 20 % ou queda contínua (critério do PCM – validar com a NETZSCH).",
+   "acao": "ALERTA: programar abertura da bomba (PM-02) e comprar o estator. CRÍTICO: OS P2. Registrar o valor (tendência).",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (ISO 17359 – tendência de desempenho)",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 15,
+   "materiais": "Estator e rotor NETZSCH conforme placa (cód. a levantar)",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 17359"
+  },
+  {
+   "id": "IER-01",
+   "topico": "2. Inspeção elétrica – máquina rodando",
+   "sistema": "Bomba BH-01 – proteção contra marcha a seco",
+   "atividade": "Testar a proteção contra marcha a seco (sensor de fluxo/temperatura do estator ou nível mínimo do tanque). Como: Em modo manutenção, simular a condição de falta de produto (atuar o sensor, ou baixar o nível com o tanque vazio, conforme o projeto) e comandar a partida da bomba pelo supervisório; observar se a bomba é impedida de partir ou desliga e se o alarme aparece.",
+   "padrao": "A bomba não parte (ou desliga) sem produto e o alarme é exibido; rearme só manual.",
+   "acao": "Proteção inexistente ou que não atua: NÃO operar no automático; P1 para instalar/corrigir e comunicar a supervisão.",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugerida PCM (manual NETZSCH – proteção contra marcha a seco; teste de falha oculta, frequência PCM)",
+   "condicao": "Energizada",
+   "executante": "Eletricista",
+   "tempo_min": 20,
+   "materiais": "Sensor de proteção contra marcha a seco (modelo a definir)",
+   "seguranca": "Equipamento fora de produção, em modo manual/manutenção pelo supervisório; ninguém na área de risco; só o executante comanda; avisar a Produção antes do teste (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual NETZSCH; RCM (falha oculta)"
+  },
+  {
+   "id": "IER-02",
+   "topico": "2. Inspeção elétrica – máquina rodando",
+   "sistema": "Bomba BH-01 – proteção contra sobrepressão na descarga",
+   "atividade": "Testar o pressostato/transmissor de descarga intertravado com a bomba. Como: Em modo manutenção, simular a pressão de atuação no pressostato (ou ajustar o set-point de teste no transmissor) com a bomba em teste; observar o desligamento e o alarme; voltar o set-point ao valor de projeto e registrar.",
+   "padrao": "A bomba desliga no set-point de projeto (≤ pressão máxima da bomba e da linha) e o alarme é exibido; set-point devolvido e registrado.",
+   "acao": "Inexistente ou não atua: P1 – bomba de deslocamento positivo contra válvula fechada rompe junta e mangote.",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugerida PCM (manual NETZSCH – proteção de sobrepressão; frequência PCM)",
+   "condicao": "Energizada",
+   "executante": "Eletricista",
+   "tempo_min": 30,
+   "materiais": "Pressostato/transmissor de pressão sanitário (modelo a definir)",
+   "seguranca": "Equipamento fora de produção, em modo manual/manutenção pelo supervisório; ninguém na área de risco; só o executante comanda; avisar a Produção antes do teste (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual NETZSCH; NR-12"
+  },
+  {
+   "id": "IMP-01",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Bomba BH-01 – proteção do acoplamento e base",
+   "atividade": "Verificar a proteção do acoplamento e a base da bomba. Como: Com a bomba bloqueada, conferir se a proteção do acoplamento está completa e fixada por ferramenta, sem fresta para partes girantes; verificar chumbadores e corrosão da base.",
+   "padrao": "Proteção completa e fixa por ferramenta, sem fresta; chumbadores firmes; base sem corrosão ativa.",
+   "acao": "Proteção solta ou faltando: a bomba NÃO volta a operar (P1). Corrosão: PM-03.",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-12)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 5,
+   "materiais": "—",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "NR-12; Fotos 4–5"
+  },
+  {
+   "id": "IMP-02",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Bomba BH-01 – compatibilidade do estator e das vedações",
+   "atividade": "Confirmar a compatibilidade do elastômero do estator e das vedações com cada produto. Como: Levantar a lista de produtos bombeados e o elastômero do estator/vedações (placa e nota fiscal); obter do fabricante/fornecedor a confirmação por escrito para cada produto (tensoativos, enzimas, fragrâncias, temperatura) e arquivar.",
+   "padrao": "Documento do fabricante arquivado para todos os produtos da linha.",
+   "acao": "Produto novo sem confirmação: consultar a NETZSCH antes de produzir.",
+   "periodicidade": "Anual",
+   "gatilho": "Calendário",
+   "intervalo_dias": 364,
+   "intervalo_uso": null,
+   "origem": "Sugerida PCM (manual NETZSCH – consultar o fabricante sobre a durabilidade do estator)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 60,
+   "materiais": "—",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual NETZSCH; EHEDG Doc 48"
+  },
+  {
+   "id": "PM-01",
+   "topico": "6. Preventiva mecânica – máquina parada",
+   "sistema": "Bomba BH-01 – gaxeta (se houver)",
+   "atividade": "Ajustar a sobreposta e trocar os anéis da gaxeta. Como: Com a bomba bloqueada, apertar as porcas da sobreposta por igual, ⅙ de volta por vez; quando não houver mais curso, retirar os anéis antigos, limpar a caixa, instalar anéis novos com as emendas defasadas e apertar só até o gotejamento leve na partida.",
+   "padrao": "Aperto uniforme; gotejamento leve na operação (não apertar até zerar – queima a gaxeta e marca a luva).",
+   "acao": "Registrar a troca e o estado da luva; luva marcada: OS.",
+   "periodicidade": "Por condição",
+   "gatilho": "Condição",
+   "intervalo_dias": null,
+   "intervalo_uso": null,
+   "origem": "Sugerida PCM (manual NETZSCH – ajuste da gaxeta)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 60,
+   "materiais": "Anéis de gaxeta (cód. a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual NETZSCH"
+  },
+  {
+   "id": "PM-02",
+   "topico": "6. Preventiva mecânica – máquina parada",
+   "sistema": "Bomba BH-01 – rotor, estator e juntas",
+   "atividade": "Abrir a bomba e inspecionar rotor, estator, juntas pino/cardan e luvas. Como: Com a bomba bloqueada, drenada e lavada, desmontar conforme o manual NETZSCH; inspecionar estator (inchaço, endurecimento, rasgos), rotor (riscos, perda de cromo), juntas e luvas de proteção; trocar os itens fora do padrão; registrar as horas de operação.",
+   "padrao": "Itens fora do padrão trocados; bomba montada sem vazamento e com desempenho na linha de base (IMR-02).",
+   "acao": "Usar o histórico para definir o intervalo real; registrar o modo de falha das peças retiradas.",
+   "periodicidade": "Anual",
+   "gatilho": "Calendário",
+   "intervalo_dias": 364,
+   "intervalo_uso": null,
+   "origem": "Sugerida PCM (manual NETZSCH – intervalo do estator definido pelo operador)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 240,
+   "materiais": "Estator, rotor, kit de juntas e luvas NETZSCH (cód. a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual NETZSCH"
+  },
+  {
+   "id": "PM-03",
+   "topico": "6. Preventiva mecânica – máquina parada",
+   "sistema": "Bomba BH-01 – base/chassi",
+   "atividade": "Tratar e pintar a base da bomba. Como: Com a bomba bloqueada, limpar a base, remover a corrosão até St 3 (ou Sa 2½ quando possível), aplicar o sistema de pintura especificado e reapertar os chumbadores.",
+   "padrao": "Sem corrosão ativa; preparo e pintura conforme ISO 12944; chumbadores firmes.",
+   "acao": "Antes, achar e eliminar o vazamento que causou a corrosão.",
+   "periodicidade": "Por condição",
+   "gatilho": "Condição",
+   "intervalo_dias": null,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 120,
+   "materiais": "Tinta epóxi/poliuretano",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 12944; ISO 8501-1"
+  }
+ ],
+ "referencias": {
+  "titulo": "Referências",
+  "subtitulo": "Normas, achados de campo (fotos de 15 e 17/12/2026) e rastreabilidade em relação ao plano da área. Manuais dos fabricantes ainda não recebidos.",
+  "secoes": [
+   {
+    "titulo": "Ativo e componentes",
+    "cabecalho": [
+     "TAG",
+     "Ativo",
+     "Componentes",
+     "Evidência"
+    ],
+    "linhas": [
+     [
+      "BH-01",
+      "Bomba helicoidal NETZSCH NEMO + motorredutor",
+      "Rotor, estator, juntas pino/cardan, vedação, base",
+      "Fotos 4–6"
+     ]
+    ]
+   },
+   {
+    "titulo": "Critérios da preditiva (sobre a linha de base)",
+    "cabecalho": [
+     "Medição",
+     "Normal",
+     "Alerta",
+     "Crítico"
+    ],
+    "linhas": [
+     [
+      "Desempenho da bomba – tempo de transferência (IMR-02)",
+      "< +10 % na mesma rotação e pressão",
+      "+10 a +20 %",
+      "> +20 % ou queda contínua"
+     ]
+    ]
+   },
+   {
+    "titulo": "Rastreabilidade – atividades vindas do plano da área (Manipulação Lava Louças Rev. 02)",
+    "cabecalho": [
+     "ID neste plano",
+     "ID no plano da área",
+     "Atividade",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "IMR-01",
+      "IMR-01",
+      "Verificar ruído, vibração, odor e vazamento na vedação do eixo com a bomba em operação",
+      "—"
+     ],
+     [
+      "IMR-02",
+      "IMR-06",
+      "Registrar o desempenho da bomba para acompanhar o desgaste de rotor e estator",
+      "—"
+     ],
+     [
+      "IER-01",
+      "IER-01",
+      "Testar a proteção contra marcha a seco (sensor de fluxo/temperatura do estator ou nível mínimo do tanque)",
+      "—"
+     ],
+     [
+      "IER-02",
+      "IER-02",
+      "Testar o pressostato/transmissor de descarga intertravado com a bomba",
+      "—"
+     ],
+     [
+      "IMP-01",
+      "IMP-12",
+      "Verificar a proteção do acoplamento e a base da bomba",
+      "—"
+     ],
+     [
+      "IMP-02",
+      "IMP-15",
+      "Confirmar a compatibilidade do elastômero do estator e das vedações com cada produto",
+      "—"
+     ],
+     [
+      "PM-01",
+      "PM-01",
+      "Ajustar a sobreposta e trocar os anéis da gaxeta",
+      "—"
+     ],
+     [
+      "PM-02",
+      "PM-02",
+      "Abrir a bomba e inspecionar rotor, estator, juntas pino/cardan e luvas",
+      "—"
+     ],
+     [
+      "PM-03",
+      "PM-07",
+      "Tratar e pintar a base da bomba",
+      "—"
+     ]
+    ]
+   },
+   {
+    "titulo": "Anomalias vistas nas fotos – abrir OS corretiva (confirmar em campo)",
+    "cabecalho": [
+     "ID / prioridade",
+     "Onde",
+     "O que foi visto",
+     "Ação"
+    ],
+    "linhas": [
+     [
+      "AN-02 · P1",
+      "Bomba helicoidal",
+      "Não é visível proteção contra marcha a seco nem contra sobrepressão",
+      "Confirmar no painel/projeto; instalar e intertravar se faltar"
+     ],
+     [
+      "AN-05 · P2",
+      "Base da bomba",
+      "Corrosão e acúmulo de produto/óleo",
+      "Achar o vazamento; tratar e pintar (PM-03)"
+     ]
+    ]
+   },
+   {
+    "titulo": "Divergências e premissas (confirmar no local ou com o fabricante)",
+    "cabecalho": null,
+    "linhas": [
+     "1. Regime de operação (24 h × 7 dias) é estimativa – ajustar na aba Parâmetros.",
+     "2. Modelo, série, tipo de vedação (gaxeta ou selo) e elastômero do estator não confirmados: levantar na placa e pedir o manual à NETZSCH pelo nº de série.",
+     "3. Não se sabe se existem as proteções contra marcha a seco e sobrepressão (AN-02): IER-01 e IER-02 confirmam; se faltarem, é P1.",
+     "4. Critério de desempenho (+10 %/+20 % no tempo de transferência) é do PCM; validar com a NETZSCH."
+    ]
+   }
+  ]
+ }
+}

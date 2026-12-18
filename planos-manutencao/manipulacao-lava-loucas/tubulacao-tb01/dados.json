@@ -1,0 +1,390 @@
+{
+ "titulo": "Plano de manutenção – Tubulação sanitária e acessórios – TB-01 (junta de expansão JE-01 e mangote MF-01)",
+ "subtitulo": "Burn – Manipulação (linha Lava Louças) · Elaborado por PCM – Manutenção · Rev. 00 – 18/12/2026 (plano por equipamento, padrão sensitivo)",
+ "equipamento": "Tubulação sanitária e acessórios – TB-01 (junta de expansão JE-01 e mangote MF-01)",
+ "leia_me": [
+  [
+   "Objetivo",
+   "Reunir numa base única, no layout do PCM para importação no Sankhya, as atividades de manutenção do equipamento Tubulação sanitária e acessórios – TB-01 (junta de expansão JE-01 e mangote MF-01) – com periodicidade, critério, ação, executante, tempo, materiais e segurança – e gerar as visões por tópico, por periodicidade e o cronograma de 52 semanas. Faz parte do conjunto de planos por equipamento da manipulação Lava Louças."
+  ],
+  [
+   "Configuração identificada",
+   "Tubulação sanitária inox com clamps, uniões DIN 11851, juntas e suportes; junta de expansão de borracha flangeada (JE-01) na sucção da bomba; mangote metálico trançado (MF-01) entre o tanque e a bomba. TAGs provisórios (confirmar no cadastro)."
+  ],
+  [
+   "Abas",
+   "Parâmetros · Plano Mestre (base única e editável) · Por Tópico e Por Periodicidade (visões ligadas por fórmula) · Cronograma 52 sem · Resumo · Referências."
+  ],
+  [
+   "Tópicos",
+   "1. IMR · 2. IER · 3. IMP · 4. IEP · 5. LUB · 6. PM · 7. PEL. O pneumático entra na parte mecânica. Testes funcionais e de segurança com o equipamento energizado ficam na inspeção elétrica rodando (condição \"Energizada\"). Tópicos sem atividade ficam zerados no Resumo."
+  ],
+  [
+   "Origem – o que é do manual e o que é sugestão",
+   "Os manuais dos fabricantes NÃO foram fornecidos; nenhuma linha está como \"Manual\". \"Sugerida PCM (…)\" = atividade prevista pelo fabricante do componente, frequência proposta pelo PCM (fundo amarelo) – 0 atividade(s). \"Sugestão PCM – atividade não prevista no manual (…)\" = proposta do PCM com base em norma ou boa prática (fundo vermelho-claro) – 9 atividade(s). Ao receber os manuais, revisar e reclassificar."
+  ],
+  [
+   "Horas e ciclos → calendário",
+   "Todas as atividades estão em calendário; não há conversão de horas ou ciclos."
+  ],
+  [
+   "Tempo estimado",
+   "Minutos por execução, 1 executante, incluindo preparação e registro. Estimativa do PCM, a calibrar com as primeiras execuções."
+  ],
+  [
+   "Executante",
+   "Inspeções e preventivas por Mecânico ou Eletricista (padrão sensitivo)."
+  ],
+  [
+   "Por condição",
+   "Atividades disparadas por evento (desgaste encontrado na inspeção, falha, vazamento). Não entram no cronograma; abrir OS quando o gatilho ocorrer."
+  ],
+  [
+   "Materiais e códigos",
+   "Códigos ERP e do fabricante não levantados (\"cód. a levantar\"). Levantar na placa do equipamento e no almoxarifado."
+  ],
+  [
+   "Lubrificantes",
+   "Não há pontos de lubrificação neste equipamento."
+  ],
+  [
+   "Cronograma",
+   "Marcas: D = diária, S = 2 a 7 dias, X = maior que 7 dias. A coluna BJ dá as execuções por marca. A semana inicial (coluna H, amarela) pode ser editada para escalonar."
+  ],
+  [
+   "Células editáveis",
+   "Fonte azul em fundo amarelo: parâmetros, tempo estimado (Plano Mestre, coluna O) e semana inicial (Cronograma, coluna H). Os demais campos do Plano Mestre podem ser editados; as visões se atualizam."
+  ],
+  [
+   "Segurança",
+   "Rodando: só observação e medição sem contato (termômetro IR), nunca pelo toque. Energizada: equipamento fora de produção, em modo manutenção, ninguém na área de risco. Parada: LOTO de energia elétrica e ar comprimido, linha drenada e despressurizada (NR-12); elétrica só por profissional habilitado, com teste de ausência de tensão (NR-10); interior do tanque só com PET (NR-33). EPI conforme FISPQ do produto."
+  ]
+ ],
+ "parametros": {
+  "horas_dia": 24,
+  "dias_semana": 7,
+  "data_inicio": "2027-01-04",
+  "fracao_ciclo": 1,
+  "obs_horas_dia": "ESTIMATIVA – confirmar o regime do setor.",
+  "obs_dias_semana": "ESTIMATIVA – confirmar.",
+  "extras": [],
+  "unidades_ciclo": []
+ },
+ "atividades": [
+  {
+   "id": "IMR-01",
+   "topico": "1. Inspeção mecânica – máquina rodando",
+   "sistema": "Tubulação sanitária – TB-01 (clamps, uniões DIN 11851, válvulas manuais e piso)",
+   "atividade": "Procurar vazamento de produto na tubulação e no piso. Como: Com a linha em operação, percorrer o trajeto do tanque à bomba e da bomba ao manifold; olhar cada clamp, união e haste de válvula manual; verificar o piso e as bandejas sob a linha; seguir o rastro de qualquer poça até a origem.",
+   "padrao": "Sem gotejamento em clamps, uniões e hastes; sem produto seco escorrido; piso sem poça.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Conter o vazamento e identificar a junta (PM-01).",
+   "periodicidade": "Diário",
+   "gatilho": "Calendário",
+   "intervalo_dias": 1,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (BPF – RDC 47/2013)",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 5,
+   "materiais": "Juntas de vedação conforme bitola (cód. a levantar)",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Fotos 4–6"
+  },
+  {
+   "id": "IMP-01",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Junta de expansão de borracha – JE-01 (fole)",
+   "atividade": "Inspecionar o fole da junta de expansão. Como: Com a linha parada e despressurizada, olhar o fole em toda a volta (usar espelho atrás) procurando tecido/reforço aparente, bolhas, fissuras e deformação permanente; pressionar levemente com a mão enluvada para sentir amolecimento ou ressecamento.",
+   "padrao": "Sem tecido aparente, bolha, fissura, amolecimento (\"pegajoso\") ou deformação permanente; sem vazamento pelo corpo.",
+   "acao": "Fora do padrão: trocar a junta (PM-02).",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (critérios FSA)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 10,
+   "materiais": "—",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "FSA Technical Handbook (fontes secundárias); Fotos 4–5"
+  },
+  {
+   "id": "IMP-02",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Junta de expansão – JE-01 (flanges e parafusos)",
+   "atividade": "Verificar parafusos, corrosão e alinhamento dos flanges da junta. Como: Com a linha parada, verificar se há parafuso frouxo, oxidado ou faltando; medir o comprimento da junta entre flanges e comparar com o comprimento de face a face de catálogo; observar desalinhamento entre os tubos.",
+   "padrao": "Todos os parafusos presentes, sem oxidação e apertados conforme o fabricante da junta (não exceder o torque); junta sem compressão ou estiramento visível; tubos alinhados.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Parafuso oxidado: trocar por inox A2/A4 na próxima parada.",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 30,
+   "materiais": "Parafusos e porcas inox A2/A4 (bitola a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Fotos 4–5"
+  },
+  {
+   "id": "IMP-03",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Mangote metálico trançado – MF-01",
+   "atividade": "Inspecionar trança, dobra, torção e terminais do mangote. Como: Com a linha parada e despressurizada, percorrer o mangote procurando fio da trança rompido, dobra ou amassamento, torção (linha da trança em espiral), corrosão e sinais de vazamento nos terminais; conferir o raio de curvatura.",
+   "padrao": "Sem fio rompido, dobra, torção ou vazamento; raio de curvatura maior que o mínimo do fabricante.",
+   "acao": "Fora do padrão: trocar o mangote (OS).",
+   "periodicidade": "Trimestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 91,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (ISO 10380)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 10,
+   "materiais": "Mangote metálico inox (DN e comprimento a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 10380; Foto 6"
+  },
+  {
+   "id": "IMP-04",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Tubulação inox – TB-01 (superfície, soldas e bocais do topo do tanque)",
+   "atividade": "Inspecionar manchas de ferrugem, pites e trincas. Como: Com a linha parada, percorrer tubos, soldas e bocais do topo com lanterna; procurar manchas marrons, pites (pontos escuros com cavidade) e trincas junto às soldas; fotografar cada ponto para comparação.",
+   "padrao": "Sem pite nem trinca; sem mancha nova em relação ao registro anterior.",
+   "acao": "Mancha: limpar, investigar a origem e passivar (PM-03). Pite ou trinca: OS para avaliar troca do trecho.",
+   "periodicidade": "Trimestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 91,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (ASTM A380/A967)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 30,
+   "materiais": "—",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ASTM A380/A967; Fotos 1, 7"
+  },
+  {
+   "id": "IMP-05",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Tubulação – TB-01 (suportes e abraçadeiras)",
+   "atividade": "Verificar suportes e esforço sobre os bocais. Como: Com a linha parada, conferir cada suporte e abraçadeira; observar se algum tubo está sem apoio, apoiado na bomba/válvula ou forçando o bocal (desalinhamento ao soltar a união).",
+   "padrao": "Suportes firmes, sem corrosão; nenhum tubo forçando bocais da bomba ou das válvulas.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Ajustar ou acrescentar suporte; trocar suporte de aço carbono por inox.",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 20,
+   "materiais": "—",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Fotos 1–3"
+  },
+  {
+   "id": "PM-01",
+   "topico": "6. Preventiva mecânica – máquina parada",
+   "sistema": "Juntas sanitárias de clamps e uniões",
+   "atividade": "Trocar as juntas dos pontos que se abrem com frequência. Como: Com a linha bloqueada e drenada, abrir filtro e uniões de manutenção, retirar as juntas, limpar as sedes e instalar juntas novas do material especificado; fechar e testar sem vazamento.",
+   "padrao": "Juntas novas de material compatível com produto e limpeza (EPDM/FKM/silicone); sem vazamento no teste.",
+   "acao": "Registrar a troca e o estado das juntas retiradas.",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (EHEDG Doc 48)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 60,
+   "materiais": "Juntas clamp/DIN 11851 por bitola (cód. a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "EHEDG Doc 48; ISO 2852/DIN 32676"
+  },
+  {
+   "id": "PM-02",
+   "topico": "6. Preventiva mecânica – máquina parada",
+   "sistema": "Junta de expansão de borracha – JE-01",
+   "atividade": "Substituir a junta de expansão. Como: Com a linha bloqueada, drenada e despressurizada, soltar os parafusos, retirar a junta, conferir o comprimento face a face, instalar a nova com parafusos inox e apertar em cruz até o torque do fabricante; testar sem vazamento.",
+   "padrao": "Junta nova instalada no comprimento correto, sem vazamento; data de instalação registrada.",
+   "acao": "Vida de referência 5–10 anos ou por condição (IMP-01), o que vier primeiro.",
+   "periodicidade": "Por condição",
+   "gatilho": "Condição",
+   "intervalo_dias": null,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (FSA – vida útil 5–10 anos)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 120,
+   "materiais": "Junta de expansão (DN, PN e elastômero a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "FSA (fontes secundárias)"
+  },
+  {
+   "id": "PM-03",
+   "topico": "6. Preventiva mecânica – máquina parada",
+   "sistema": "Tubulação inox – TB-01 (passivação)",
+   "atividade": "Limpar e passivar trechos com mancha de ferrugem. Como: Com a linha bloqueada e drenada, limpar o trecho, aplicar pasta/gel de passivação pelo tempo do fabricante, neutralizar e enxaguar.",
+   "padrao": "Superfície sem mancha após o tratamento.",
+   "acao": "Investigar a causa antes (ferramenta de aço carbono, respingo de esmerilhamento, cloretos).",
+   "periodicidade": "Por condição",
+   "gatilho": "Condição",
+   "intervalo_dias": null,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (ASTM A380/A967)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 60,
+   "materiais": "Pasta/gel de passivação para inox",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ASTM A380/A967"
+  }
+ ],
+ "referencias": {
+  "titulo": "Referências",
+  "subtitulo": "Normas, achados de campo (fotos de 15 e 17/12/2026) e rastreabilidade em relação ao plano da área. Manuais dos fabricantes ainda não recebidos.",
+  "secoes": [
+   {
+    "titulo": "Ativo e componentes",
+    "cabecalho": [
+     "TAG",
+     "Ativo",
+     "Componentes",
+     "Evidência"
+    ],
+    "linhas": [
+     [
+      "JE-01",
+      "Junta de expansão de borracha flangeada",
+      "Fole, flanges, parafusos",
+      "Fotos 4–5"
+     ],
+     [
+      "MF-01",
+      "Mangote metálico trançado",
+      "Mangueira corrugada inox, terminais",
+      "Foto 6"
+     ],
+     [
+      "TB-01",
+      "Tubulação sanitária inox",
+      "Tubos, clamps, uniões DIN 11851, juntas, suportes",
+      "Todas"
+     ]
+    ]
+   },
+   {
+    "titulo": "Rastreabilidade – atividades vindas do plano da área (Manipulação Lava Louças Rev. 02)",
+    "cabecalho": [
+     "ID neste plano",
+     "ID no plano da área",
+     "Atividade",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "IMR-01",
+      "IMR-03",
+      "Procurar vazamento de produto na tubulação e no piso",
+      "—"
+     ],
+     [
+      "IMP-01",
+      "IMP-03",
+      "Inspecionar o fole da junta de expansão",
+      "—"
+     ],
+     [
+      "IMP-02",
+      "IMP-04",
+      "Verificar parafusos, corrosão e alinhamento dos flanges da junta",
+      "—"
+     ],
+     [
+      "IMP-03",
+      "IMP-05",
+      "Inspecionar trança, dobra, torção e terminais do mangote",
+      "—"
+     ],
+     [
+      "IMP-04",
+      "IMP-08",
+      "Inspecionar manchas de ferrugem, pites e trincas",
+      "—"
+     ],
+     [
+      "IMP-05",
+      "IMP-09",
+      "Verificar suportes e esforço sobre os bocais",
+      "—"
+     ],
+     [
+      "PM-01",
+      "PM-03",
+      "Trocar as juntas dos pontos que se abrem com frequência",
+      "—"
+     ],
+     [
+      "PM-02",
+      "PM-04",
+      "Substituir a junta de expansão",
+      "—"
+     ],
+     [
+      "PM-03",
+      "PM-08",
+      "Limpar e passivar trechos com mancha de ferrugem",
+      "—"
+     ]
+    ]
+   },
+   {
+    "titulo": "Anomalias vistas nas fotos – abrir OS corretiva (confirmar em campo)",
+    "cabecalho": [
+     "ID / prioridade",
+     "Onde",
+     "O que foi visto",
+     "Ação"
+    ],
+    "linhas": [
+     [
+      "AN-01 · P1",
+      "Piso junto à bomba e sob o tanque",
+      "Poças de líquido, uma amarelada",
+      "Rastrear a origem com a linha em operação; conter; corrigir"
+     ],
+     [
+      "AN-06 · P2",
+      "Junta de expansão",
+      "Parafusos de aço carbono oxidados",
+      "Trocar por inox; inspecionar o fole (IMP-01)"
+     ],
+     [
+      "AN-07 · P2",
+      "Tubo abaixo do filtro e suporte",
+      "Pontos de ferrugem no inox",
+      "Limpar e passivar; trocar suporte por inox"
+     ],
+     [
+      "AN-11 · P2",
+      "Mangote metálico",
+      "Oxidação no tubo de chegada; poça próxima",
+      "Inspecionar trança e terminais"
+     ]
+    ]
+   },
+   {
+    "titulo": "Divergências e premissas (confirmar no local ou com o fabricante)",
+    "cabecalho": null,
+    "linhas": [
+     "1. Regime de operação (24 h × 7 dias) é estimativa – ajustar na aba Parâmetros.",
+     "2. DN, PN e elastômero da junta de expansão e DN/comprimento do mangote a levantar.",
+     "3. Vida de referência da junta de expansão (5–10 anos) é de fontes secundárias (FSA); registrar a data de instalação."
+    ]
+   }
+  ]
+ }
+}

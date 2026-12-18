@@ -1,0 +1,218 @@
+{
+ "titulo": "Plano de manutenção – Rede de ar de comando – PN-01",
+ "subtitulo": "Burn – Manipulação (linha Lava Louças) · Elaborado por PCM – Manutenção · Rev. 00 – 18/12/2026 (plano por equipamento, padrão sensitivo)",
+ "equipamento": "Rede de ar de comando – PN-01",
+ "leia_me": [
+  [
+   "Objetivo",
+   "Reunir numa base única, no layout do PCM para importação no Sankhya, as atividades de manutenção do equipamento Rede de ar de comando – PN-01 – com periodicidade, critério, ação, executante, tempo, materiais e segurança – e gerar as visões por tópico, por periodicidade e o cronograma de 52 semanas. Faz parte do conjunto de planos por equipamento da manipulação Lava Louças."
+  ],
+  [
+   "Configuração identificada",
+   "Rede de ar de comando da manipulação: filtro-regulador (FRL) com manômetro e dreno, mangueiras PU, conexões instantâneas; alimenta as solenoides e atuadores das válvulas. TAGs provisórios (confirmar no cadastro)."
+  ],
+  [
+   "Abas",
+   "Parâmetros · Plano Mestre (base única e editável) · Por Tópico e Por Periodicidade (visões ligadas por fórmula) · Cronograma 52 sem · Resumo · Referências."
+  ],
+  [
+   "Tópicos",
+   "1. IMR · 2. IER · 3. IMP · 4. IEP · 5. LUB · 6. PM · 7. PEL. O pneumático entra na parte mecânica. Testes funcionais e de segurança com o equipamento energizado ficam na inspeção elétrica rodando (condição \"Energizada\"). Tópicos sem atividade ficam zerados no Resumo."
+  ],
+  [
+   "Origem – o que é do manual e o que é sugestão",
+   "Os manuais dos fabricantes NÃO foram fornecidos; nenhuma linha está como \"Manual\". \"Sugerida PCM (…)\" = atividade prevista pelo fabricante do componente, frequência proposta pelo PCM (fundo amarelo) – 0 atividade(s). \"Sugestão PCM – atividade não prevista no manual (…)\" = proposta do PCM com base em norma ou boa prática (fundo vermelho-claro) – 4 atividade(s). Ao receber os manuais, revisar e reclassificar."
+  ],
+  [
+   "Horas e ciclos → calendário",
+   "Todas as atividades estão em calendário; não há conversão de horas ou ciclos."
+  ],
+  [
+   "Tempo estimado",
+   "Minutos por execução, 1 executante, incluindo preparação e registro. Estimativa do PCM, a calibrar com as primeiras execuções."
+  ],
+  [
+   "Executante",
+   "Inspeções e preventivas por Mecânico ou Eletricista (padrão sensitivo)."
+  ],
+  [
+   "Por condição",
+   "Atividades disparadas por evento (desgaste encontrado na inspeção, falha, vazamento). Não entram no cronograma; abrir OS quando o gatilho ocorrer."
+  ],
+  [
+   "Materiais e códigos",
+   "Códigos ERP e do fabricante não levantados (\"cód. a levantar\"). Levantar na placa do equipamento e no almoxarifado."
+  ],
+  [
+   "Lubrificantes",
+   "Não há pontos de lubrificação neste equipamento."
+  ],
+  [
+   "Cronograma",
+   "Marcas: D = diária, S = 2 a 7 dias, X = maior que 7 dias. A coluna BJ dá as execuções por marca. A semana inicial (coluna H, amarela) pode ser editada para escalonar."
+  ],
+  [
+   "Células editáveis",
+   "Fonte azul em fundo amarelo: parâmetros, tempo estimado (Plano Mestre, coluna O) e semana inicial (Cronograma, coluna H). Os demais campos do Plano Mestre podem ser editados; as visões se atualizam."
+  ],
+  [
+   "Segurança",
+   "Rodando: só observação e medição sem contato (termômetro IR), nunca pelo toque. Energizada: equipamento fora de produção, em modo manutenção, ninguém na área de risco. Parada: LOTO de energia elétrica e ar comprimido, linha drenada e despressurizada (NR-12); elétrica só por profissional habilitado, com teste de ausência de tensão (NR-10); interior do tanque só com PET (NR-33). EPI conforme FISPQ do produto."
+  ]
+ ],
+ "parametros": {
+  "horas_dia": 24,
+  "dias_semana": 7,
+  "data_inicio": "2027-01-04",
+  "fracao_ciclo": 1,
+  "obs_horas_dia": "ESTIMATIVA – confirmar o regime do setor.",
+  "obs_dias_semana": "ESTIMATIVA – confirmar.",
+  "extras": [],
+  "unidades_ciclo": []
+ },
+ "atividades": [
+  {
+   "id": "IMR-01",
+   "topico": "1. Inspeção mecânica – máquina rodando",
+   "sistema": "Rede de ar de comando – PN-01 (filtro-regulador)",
+   "atividade": "Verificar água no copo e a pressão de comando. Como: Purgar o copo do filtro-regulador pelo dreno manual e observar a quantidade de água; ler o manômetro com as válvulas paradas e durante uma comutação.",
+   "padrao": "Copo sem água acumulada; pressão no valor de projeto marcado no manômetro (valor a definir pela placa dos atuadores); sem queda forte de pressão na comutação.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Muita água a cada purga: avisar Utilidades (secador). Pressão baixa: verificar elemento filtrante (PM-01).",
+   "periodicidade": "Semanal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 7,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (ISO 8573-1)",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 3,
+   "materiais": "—",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 8573-1"
+  },
+  {
+   "id": "IMR-02",
+   "topico": "1. Inspeção mecânica – máquina rodando",
+   "sistema": "Rede de ar de comando – PN-01 (conexões, mangueiras PU, solenoides e atuadores)",
+   "atividade": "Varrer vazamentos de ar com detector ultrassônico. Como: Com a rede pressurizada, passar o detector ultrassônico em cada conexão, mangueira, solenoide e atuador; marcar com etiqueta cada vazamento encontrado e anotar o local.",
+   "padrao": "Nenhum vazamento detectado ou todos marcados e com OS aberta.",
+   "acao": "Marcar e eliminar os vazamentos encontrados (PM-02); registrar a quantidade por varredura.",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (eficiência energética)",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 60,
+   "materiais": "Detector ultrassônico de vazamento",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 8573-1"
+  },
+  {
+   "id": "PM-01",
+   "topico": "6. Preventiva mecânica – máquina parada",
+   "sistema": "Rede de ar – PN-01 (filtro-regulador)",
+   "atividade": "Trocar o elemento filtrante do filtro-regulador. Como: Com a rede da manipulação bloqueada e despressurizada, retirar o copo, trocar o elemento, limpar o copo e o dreno, montar e conferir a pressão de comando.",
+   "padrao": "Elemento novo; copo limpo; pressão estável no valor de projeto.",
+   "acao": "Trocar antes se o copo estiver sujo ou a pressão cair (IMR-01).",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (ISO 8573-1)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 15,
+   "materiais": "Elemento filtrante (modelo do FRL a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 8573-1"
+  },
+  {
+   "id": "PM-02",
+   "topico": "6. Preventiva mecânica – máquina parada",
+   "sistema": "Rede de ar – PN-01 (mangueiras pneumáticas)",
+   "atividade": "Trocar mangueiras PU danificadas e organizar o trajeto. Como: Com o ar bloqueado e despressurizado, trocar mangueiras ressecadas, dobradas ou com atrito e as conexões com vazamento; fixar o trajeto em suporte/eletrocalha e identificar por válvula.",
+   "padrao": "Sem dobra, atrito ou vazamento; trajeto fixado e identificado.",
+   "acao": "Registrar a troca.",
+   "periodicidade": "Por condição",
+   "gatilho": "Condição",
+   "intervalo_dias": null,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 20,
+   "materiais": "Mangueira PU e conexões (cód. a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Fotos 1–3"
+  }
+ ],
+ "referencias": {
+  "titulo": "Referências",
+  "subtitulo": "Normas, achados de campo (fotos de 15 e 17/12/2026) e rastreabilidade em relação ao plano da área. Manuais dos fabricantes ainda não recebidos.",
+  "secoes": [
+   {
+    "titulo": "Ativo e componentes",
+    "cabecalho": [
+     "TAG",
+     "Ativo",
+     "Componentes",
+     "Evidência"
+    ],
+    "linhas": [
+     [
+      "PN-01",
+      "Rede de ar de comando",
+      "Filtro-regulador, mangueiras PU, conexões",
+      "Fotos 1–3, 7"
+     ]
+    ]
+   },
+   {
+    "titulo": "Rastreabilidade – atividades vindas do plano da área (Manipulação Lava Louças Rev. 02)",
+    "cabecalho": [
+     "ID neste plano",
+     "ID no plano da área",
+     "Atividade",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "IMR-01",
+      "IMR-07",
+      "Verificar água no copo e a pressão de comando",
+      "—"
+     ],
+     [
+      "IMR-02",
+      "IMR-08",
+      "Varrer vazamentos de ar com detector ultrassônico",
+      "—"
+     ],
+     [
+      "PM-01",
+      "PM-06",
+      "Trocar o elemento filtrante do filtro-regulador",
+      "—"
+     ],
+     [
+      "PM-02",
+      "PM-09",
+      "Trocar mangueiras PU danificadas e organizar o trajeto",
+      "—"
+     ]
+    ]
+   },
+   {
+    "titulo": "Divergências e premissas (confirmar no local ou com o fabricante)",
+    "cabecalho": null,
+    "linhas": [
+     "1. Regime de operação (24 h × 7 dias) é estimativa – ajustar na aba Parâmetros.",
+     "2. Pressão de comando de projeto e modelo do FRL a levantar na placa dos atuadores e do regulador.",
+     "3. Qualidade do ar (classe ISO 8573-1) e existência de secador a confirmar com Utilidades."
+    ]
+   }
+  ]
+ }
+}

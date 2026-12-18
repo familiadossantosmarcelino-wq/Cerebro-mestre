@@ -1,0 +1,979 @@
+{
+ "titulo": "Plano de manutenção – Válvulas esfera automáticas – VA-01..n",
+ "subtitulo": "Burn – Manipulação (linha Lava Louças) · Elaborado por PCM – Manutenção · Rev. 00 – 18/12/2026 (plano por equipamento, padrão sensitivo)",
+ "equipamento": "Válvulas esfera automáticas – VA-01..n",
+ "leia_me": [
+  [
+   "Objetivo",
+   "Reunir numa base única, no layout do PCM para importação no Sankhya, as atividades de manutenção do equipamento Válvulas esfera automáticas – VA-01..n – com periodicidade, critério, ação, executante, tempo, materiais e segurança – e gerar as visões por tópico, por periodicidade e o cronograma de 52 semanas. Faz parte do conjunto de planos por equipamento da manipulação Lava Louças."
+  ],
+  [
+   "Configuração identificada",
+   "Válvulas esfera tripartidas em inox com atuador pneumático pinhão-cremalheira MGA (montagem ISO 5211/NAMUR), solenoide NAMUR e caixa de fim de curso NTS-C10 (2 microchaves SPDT). Há também atuadores de outro modelo com indicador amarelo (modelo a levantar). Locais: V3 e vizinha (linha do filtro), fundo do tanque, 5 descidas do manifold e dosagem no topo do tanque. Cada atividade vale para CADA válvula. TAGs provisórios (confirmar no cadastro)."
+  ],
+  [
+   "Abas",
+   "Parâmetros · Plano Mestre (base única e editável) · Por Tópico e Por Periodicidade (visões ligadas por fórmula) · Cronograma 52 sem · Resumo · Referências."
+  ],
+  [
+   "Tópicos",
+   "1. IMR · 2. IER · 3. IMP · 4. IEP · 5. LUB · 6. PM · 7. PEL. O pneumático entra na parte mecânica. Testes funcionais e de segurança com o equipamento energizado ficam na inspeção elétrica rodando (condição \"Energizada\"). Tópicos sem atividade ficam zerados no Resumo."
+  ],
+  [
+   "Origem – o que é do manual e o que é sugestão",
+   "Os manuais dos fabricantes NÃO foram fornecidos; nenhuma linha está como \"Manual\". \"Sugerida PCM (…)\" = atividade prevista pelo fabricante do componente, frequência proposta pelo PCM (fundo amarelo) – 1 atividade(s). \"Sugestão PCM – atividade não prevista no manual (…)\" = proposta do PCM com base em norma ou boa prática (fundo vermelho-claro) – 22 atividade(s). Ao receber os manuais, revisar e reclassificar."
+  ],
+  [
+   "Horas e ciclos → calendário",
+   "Todas as atividades estão em calendário; não há conversão de horas ou ciclos."
+  ],
+  [
+   "Tempo estimado",
+   "Minutos por execução, 1 executante, incluindo preparação e registro – POR UNIDADE (multiplicar pela quantidade da aba Parâmetros). Estimativa do PCM, a calibrar com as primeiras execuções."
+  ],
+  [
+   "Executante",
+   "Inspeções e preventivas por Mecânico ou Eletricista (padrão sensitivo)."
+  ],
+  [
+   "Por condição",
+   "Atividades disparadas por evento (desgaste encontrado na inspeção, falha, vazamento). Não entram no cronograma; abrir OS quando o gatilho ocorrer."
+  ],
+  [
+   "Linha de base",
+   "Na 1ª execução da IER-01, registrar o tempo de abertura e fechamento de cada válvula. É a referência para detectar desgaste nas execuções seguintes."
+  ],
+  [
+   "Materiais e códigos",
+   "Códigos ERP e do fabricante não levantados (\"cód. a levantar\"). Levantar na placa do equipamento e no almoxarifado."
+  ],
+  [
+   "Lubrificantes",
+   "Atuador: graxa do fabricante só na revisão (LUB-01); não usar óleo no ar de comando se o atuador veio lubrificado de fábrica."
+  ],
+  [
+   "Cronograma",
+   "Marcas: D = diária, S = 2 a 7 dias, X = maior que 7 dias. A coluna BJ dá as execuções por marca. A semana inicial (coluna H, amarela) pode ser editada para escalonar."
+  ],
+  [
+   "Células editáveis",
+   "Fonte azul em fundo amarelo: parâmetros, tempo estimado (Plano Mestre, coluna O) e semana inicial (Cronograma, coluna H). Os demais campos do Plano Mestre podem ser editados; as visões se atualizam."
+  ],
+  [
+   "Segurança",
+   "Rodando: só observação e medição sem contato (termômetro IR), nunca pelo toque. Energizada: equipamento fora de produção, em modo manutenção, ninguém na área de risco. Parada: LOTO de energia elétrica e ar comprimido, linha drenada e despressurizada (NR-12); elétrica só por profissional habilitado, com teste de ausência de tensão (NR-10); interior do tanque só com PET (NR-33). EPI conforme FISPQ do produto."
+  ]
+ ],
+ "parametros": {
+  "horas_dia": 24,
+  "dias_semana": 7,
+  "data_inicio": "2027-01-04",
+  "fracao_ciclo": 1,
+  "obs_horas_dia": "ESTIMATIVA – confirmar o regime do setor.",
+  "obs_dias_semana": "ESTIMATIVA – confirmar.",
+  "extras": [
+   {
+    "nome": "Quantidade de válvulas automáticas",
+    "valor": 12,
+    "obs": "ESTIMATIVA – levantar em campo (V3 e vizinha, fundo do tanque, 5 do manifold, dosagem no topo).",
+    "entrada": true
+   }
+  ],
+  "unidades_ciclo": []
+ },
+ "atividades": [
+  {
+   "sistema": "Válvula – corpo tripartido, haste e uniões clamp",
+   "atividade": "Verificar vazamento de produto no corpo, na haste e nas uniões. Como: Com a linha em operação, olhar as juntas entre as três peças do corpo, a haste logo abaixo do atuador e as uniões clamp de entrada e saída; verificar o piso e a tubulação sob a válvula.",
+   "padrao": "Sem gotejamento no corpo, na haste e nas uniões; sem produto seco escorrido.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Haste pingando: reapertar a porca da gaxeta ¼ de volta na próxima parada; persistindo ou vazamento no corpo: PM-01 do plano bomba BH-01.",
+   "periodicidade": "Diário",
+   "gatilho": "Calendário",
+   "intervalo_dias": 1,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (BPF – RDC 47/2013)",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 2,
+   "materiais": "—",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Fotos V3 e manifold",
+   "id": "IMR-01",
+   "topico": "1. Inspeção mecânica – máquina rodando"
+  },
+  {
+   "sistema": "Atuador pinhão-cremalheira e solenoide NAMUR",
+   "atividade": "Verificar escape de ar no atuador, nas conexões e na solenoide. Como: Com a válvula parada em uma posição, ouvir junto ao atuador, às conexões instantâneas e ao silenciador de escape da solenoide; com a válvula parada não deve haver escape contínuo.",
+   "padrao": "Sem som de escape contínuo de ar com a válvula em repouso.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Escape no silenciador: vedação interna da solenoide ou dos pistões do atuador (PM-02 do plano bomba BH-01).",
+   "periodicidade": "Semanal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 7,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 2,
+   "materiais": "—",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "VDI/VDE 3845",
+   "id": "IMR-02",
+   "topico": "1. Inspeção mecânica – máquina rodando"
+  },
+  {
+   "sistema": "Atuador – movimento e indicador de posição",
+   "atividade": "Observar abertura e fechamento da válvula durante a operação. Como: Acompanhar uma manobra comandada pelo processo: observar se o indicador (cúpula) gira junto com o comando, se o movimento é contínuo, sem tranco, e se a válvula não para no meio do curso.",
+   "padrao": "Curso completo de 90°, contínuo e sem tranco; indicador na posição comandada.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Tranco ou curso incompleto: IER-01 do plano bomba BH-01 e verificar a pressão de comando no plano da rede de ar.",
+   "periodicidade": "Semanal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 7,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 2,
+   "materiais": "—",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Data sheet V3",
+   "id": "IMR-03",
+   "topico": "1. Inspeção mecânica – máquina rodando"
+  },
+  {
+   "sistema": "Válvula + atuador – teste funcional (tempo de curso)",
+   "atividade": "Medir o tempo de abertura e de fechamento. Como: Em modo manutenção, abrir e fechar a válvula pelo supervisório e cronometrar o tempo entre o comando e o sinal de fim de curso, nas duas direções; registrar por TAG.",
+   "padrao": "Tempo dentro de ±20 % da linha de base registrada na 1ª execução (critério PCM a validar).",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Tempo maior: verificar pressão de comando, solenoide, atrito de esfera/sedes ou vedação do atuador.",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (falha oculta – dosagem)",
+   "condicao": "Energizada",
+   "executante": "Eletricista",
+   "tempo_min": 5,
+   "materiais": "Cronômetro",
+   "seguranca": "Equipamento fora de produção, em modo manual/manutenção pelo supervisório; ninguém na área de risco; só o executante comanda; avisar a Produção antes do teste (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "RCM – SAE JA1011",
+   "id": "IER-01",
+   "topico": "2. Inspeção elétrica – máquina rodando"
+  },
+  {
+   "sistema": "Caixa de fim de curso NTS-C10 – sinais de posição",
+   "atividade": "Conferir os sinais \"aberta\" e \"fechada\" contra a posição real. Como: Em modo manutenção, comandar a válvula para cada posição e comparar o sinal no CLP/supervisório com a posição real da haste; interromper o curso no meio (ar reduzido) e verificar o alarme de discrepância.",
+   "padrao": "Sinal correto nas duas posições; nunca os dois sinais ao mesmo tempo; alarme de discrepância atua quando o curso não completa.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Sinal errado: ajustar cames (IEP-01). Sem alarme de discrepância: avisar a Automação.",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (falha oculta)",
+   "condicao": "Energizada",
+   "executante": "Eletricista",
+   "tempo_min": 5,
+   "materiais": "—",
+   "seguranca": "Equipamento fora de produção, em modo manual/manutenção pelo supervisório; ninguém na área de risco; só o executante comanda; avisar a Produção antes do teste (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Data sheet V3",
+   "id": "IER-02",
+   "topico": "2. Inspeção elétrica – máquina rodando"
+  },
+  {
+   "sistema": "Atuador – posição de segurança (falta de ar e de energia)",
+   "atividade": "Verificar a posição que a válvula assume na falta de ar e de energia. Como: Em modo manutenção, com a linha sem produto, cortar o ar de comando e depois a energia da solenoide; observar e registrar a posição final de cada válvula por TAG.",
+   "padrao": "Simples ação (mola): vai para a posição de falha definida no projeto; dupla ação: permanece parada. Posição registrada por TAG.",
+   "acao": "Posição diferente do projeto: avaliar com Processo e Qualidade (válvula de dosagem deve falhar fechada) e abrir OS.",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-12 – falha segura)",
+   "condicao": "Energizada",
+   "executante": "Eletricista",
+   "tempo_min": 10,
+   "materiais": "—",
+   "seguranca": "Equipamento fora de produção, em modo manual/manutenção pelo supervisório; ninguém na área de risco; só o executante comanda; avisar a Produção antes do teste (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "NR-12",
+   "id": "IER-03",
+   "topico": "2. Inspeção elétrica – máquina rodando"
+  },
+  {
+   "sistema": "Válvula – estanqueidade da sede",
+   "atividade": "Testar a passagem de produto com a válvula fechada. Como: Com a válvula fechada, pressurizar o lado a montante com água ou solução de limpeza na pressão de trabalho e observar o lado a jusante pelo dreno ou ponto de amostragem durante 1 min.",
+   "padrao": "Nenhuma passagem a jusante.",
+   "acao": "Passagem em válvula de dosagem ou do manifold: P1 – trocar sedes (PM-01 do plano bomba BH-01).",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (ISO 5208 adaptada)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 20,
+   "materiais": "—",
+   "seguranca": "LOTO do ar de comando (válvula com cadeado, linha despressurizada) e da solenoide; linha de produto drenada e despressurizada; atuador simples ação tem mola carregada – não desmontar a mola sem dispositivo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 5208",
+   "id": "IMP-01",
+   "topico": "3. Inspeção mecânica – máquina parada"
+  },
+  {
+   "sistema": "Atuador – fixação na válvula (ISO 5211)",
+   "atividade": "Verificar fixação do suporte e folga no acoplamento atuador–haste. Como: Com o ar bloqueado e despressurizado, conferir os parafusos do suporte e da flange ISO 5211 e procurar trinca no suporte; tentar girar levemente a haste com a mão para sentir folga angular.",
+   "padrao": "Parafusos presentes e firmes; suporte sem trinca; sem folga angular perceptível.",
+   "acao": "Parafuso frouxo: reapertar e registrar. Folga: trocar acoplamento/adaptador da haste (OS).",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (ISO 5211)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 10,
+   "materiais": "Acoplamento/adaptador da haste (medida a levantar)",
+   "seguranca": "LOTO do ar de comando (válvula com cadeado, linha despressurizada) e da solenoide; linha de produto drenada e despressurizada; atuador simples ação tem mola carregada – não desmontar a mola sem dispositivo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 5211",
+   "id": "IMP-02",
+   "topico": "3. Inspeção mecânica – máquina parada"
+  },
+  {
+   "sistema": "Válvula – parafusos passantes do corpo tripartido",
+   "atividade": "Verificar aperto e corrosão dos parafusos do corpo. Como: Com a linha despressurizada, verificar cada parafuso passante: presença, oxidação e aperto (sem girar além do torque do fabricante).",
+   "padrao": "Parafusos inox, sem oxidação, todos presentes e com aperto uniforme.",
+   "acao": "Parafuso oxidado ou frouxo: trocar/reapertar em cruz no torque do fabricante (OS).",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 10,
+   "materiais": "Parafusos inox A2/A4 (medida a levantar)",
+   "seguranca": "LOTO do ar de comando (válvula com cadeado, linha despressurizada) e da solenoide; linha de produto drenada e despressurizada; atuador simples ação tem mola carregada – não desmontar a mola sem dispositivo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "—",
+   "id": "IMP-03",
+   "topico": "3. Inspeção mecânica – máquina parada"
+  },
+  {
+   "sistema": "Atuador – margem de torque",
+   "atividade": "Verificar se o atuador ainda move a válvula com pressão de comando reduzida. Como: Com a linha cheia e em modo manutenção, reduzir a pressão de comando em degraus de 0,5 bar, sem ficar abaixo da pressão mínima da placa do atuador, e comandar a válvula a cada degrau; anotar a menor pressão que ainda completa o curso.",
+   "padrao": "Completa o curso com margem em relação à pressão normal de operação (margem mínima a definir com a placa do atuador – critério PCM).",
+   "acao": "Sem margem: esfera/sedes travando (PM-01 do plano bomba BH-01) ou atuador desgastado (PM-02 do plano bomba BH-01); avaliar atuador maior.",
+   "periodicidade": "Anual",
+   "gatilho": "Calendário",
+   "intervalo_dias": 364,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (margem de torque do atuador)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 20,
+   "materiais": "Regulador de pressão e manômetro de teste",
+   "seguranca": "LOTO do ar de comando (válvula com cadeado, linha despressurizada) e da solenoide; linha de produto drenada e despressurizada; atuador simples ação tem mola carregada – não desmontar a mola sem dispositivo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Data sheet V3",
+   "id": "IMP-04",
+   "topico": "3. Inspeção mecânica – máquina parada"
+  },
+  {
+   "sistema": "Válvula – mangueiras de comando e cabos",
+   "atividade": "Verificar mangueiras pneumáticas e cabos da válvula. Como: Com o ar bloqueado, verificar as mangueiras PU da válvula (ressecamento, dobra, atrito), as conexões instantâneas e a fixação do cabo da caixa de fim de curso e da solenoide.",
+   "padrao": "Mangueiras sem dobra, fixadas; cabo preso em suporte/eletroduto, sem laço solto.",
+   "acao": "Organizar e fixar; mangueira danificada: trocar (plano da rede de ar).",
+   "periodicidade": "Trimestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 91,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 10,
+   "materiais": "Mangueira PU, conexões instantâneas, abraçadeiras",
+   "seguranca": "LOTO do ar de comando (válvula com cadeado, linha despressurizada) e da solenoide; linha de produto drenada e despressurizada; atuador simples ação tem mola carregada – não desmontar a mola sem dispositivo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Fotos V3",
+   "id": "IMP-05",
+   "topico": "3. Inspeção mecânica – máquina parada"
+  },
+  {
+   "sistema": "Válvula e atuador – estado externo e identificação",
+   "atividade": "Verificar corrosão, placa de identificação e TAG. Como: Com a válvula fora de operação, limpar respingos de produto; verificar a placa do atuador e a gravação do corpo (legíveis), a etiqueta de TAG e corrosão nos suportes.",
+   "padrao": "Placa e gravação legíveis; TAG marcado; sem corrosão ativa nos suportes.",
+   "acao": "Placa ilegível: registrar os dados no cadastro antes de perder. Suporte de aço carbono corroído: trocar por inox.",
+   "periodicidade": "Trimestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 91,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 10,
+   "materiais": "Etiqueta de TAG",
+   "seguranca": "LOTO do ar de comando (válvula com cadeado, linha despressurizada) e da solenoide; linha de produto drenada e despressurizada; atuador simples ação tem mola carregada – não desmontar a mola sem dispositivo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Fotos V3",
+   "id": "IMP-06",
+   "topico": "3. Inspeção mecânica – máquina parada"
+  },
+  {
+   "sistema": "Caixa de fim de curso NTS-C10",
+   "atividade": "Inspecionar o interior da caixa de fim de curso. Como: Com o circuito desenergizado e o ar bloqueado, abrir a tampa; procurar umidade e oxidação nos bornes e microchaves; conferir prensa-cabo, vedação da tampa e aperto dos cames.",
+   "padrao": "Sem umidade nem oxidação; prensa-cabo apertado; vedação íntegra; cames firmes.",
+   "acao": "Umidade: trocar vedação/prensa-cabo e secar. Came solto: ajustar e repetir IER-02 do plano bomba BH-01.",
+   "periodicidade": "Trimestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 91,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 15,
+   "materiais": "Caixa NTS-C10 (2 microchaves SPDT, 16 A 125/250 Vca) – reserva",
+   "seguranca": "Desenergizar, bloquear e etiquetar (LOTO) e testar ausência de tensão; somente profissional habilitado e autorizado (NR-10); atenção a capacitores do inversor.",
+   "ref": "Data sheet V3; VDI/VDE 3845",
+   "id": "IEP-01",
+   "topico": "4. Inspeção elétrica – máquina parada"
+  },
+  {
+   "sistema": "Solenoide NAMUR – bobina e conector",
+   "atividade": "Medir a resistência da bobina e inspecionar o conector. Como: Com o circuito desenergizado, retirar o conector, medir a resistência da bobina com multímetro e comparar com a nominal (placa ou 1ª medição); verificar junta do conector e sinais de aquecimento.",
+   "padrao": "Resistência dentro de ±10 % da nominal ou da 1ª medição (critério PCM); conector vedado; bobina sem descoloração.",
+   "acao": "Fora: trocar a bobina (PEL-02).",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 10,
+   "materiais": "Multímetro; bobina reserva (tensão a levantar)",
+   "seguranca": "Desenergizar, bloquear e etiquetar (LOTO) e testar ausência de tensão; somente profissional habilitado e autorizado (NR-10); atenção a capacitores do inversor.",
+   "ref": "—",
+   "id": "IEP-02",
+   "topico": "4. Inspeção elétrica – máquina parada"
+  },
+  {
+   "sistema": "Caixas de junção das válvulas (manifold e V3)",
+   "atividade": "Inspecionar as caixas de junção das válvulas. Como: Com o circuito desenergizado, abrir cada caixa; procurar umidade e oxidação nos bornes; conferir prensa-cabos, vedação da tampa e corrosão da caixa.",
+   "padrao": "Sem umidade nem oxidação; prensa-cabos apertados; caixa íntegra, IP65 ou maior.",
+   "acao": "Caixa corroída: trocar por inox/poliéster IP65. Umidade: trocar vedação/prensa-cabo, secar e reapertar bornes.",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-10)",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 20,
+   "materiais": "Caixa inox/poliéster IP65; prensa-cabos",
+   "seguranca": "Desenergizar, bloquear e etiquetar (LOTO) e testar ausência de tensão; somente profissional habilitado e autorizado (NR-10); atenção a capacitores do inversor.",
+   "ref": "NR-10; Foto do manifold",
+   "id": "IEP-03",
+   "topico": "4. Inspeção elétrica – máquina parada"
+  },
+  {
+   "sistema": "Atuador pinhão-cremalheira – cremalheiras, pinhão e o-rings",
+   "atividade": "Lubrificar o atuador na revisão. Como: Com o atuador desmontado na revisão (PM-02 do plano bomba BH-01), limpar a graxa velha e aplicar a graxa indicada pelo fabricante nas cremalheiras, no pinhão e nos o-rings; não colocar óleo no ar de comando se o atuador veio lubrificado de fábrica.",
+   "padrao": "Graxa nova em todas as vedações; movimento suave em todo o curso.",
+   "acao": "Se já houver lubrificador na linha de ar, mantê-lo sempre (o óleo lava a graxa original).",
+   "periodicidade": "Por condição",
+   "gatilho": "Condição",
+   "intervalo_dias": null,
+   "intervalo_uso": null,
+   "origem": "Sugerida PCM (fabricantes de atuadores pinhão-cremalheira – lubrificação na revisão)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 15,
+   "materiais": "Graxa do fabricante do atuador (tipo a confirmar com a MGA)",
+   "seguranca": "LOTO do ar de comando (válvula com cadeado, linha despressurizada) e da solenoide; linha de produto drenada e despressurizada; atuador simples ação tem mola carregada – não desmontar a mola sem dispositivo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual do atuador (não recebido)",
+   "id": "LUB-01",
+   "topico": "5. Lubrificação"
+  },
+  {
+   "sistema": "Válvula – kit de sedes e vedações",
+   "atividade": "Trocar sedes PTFE, juntas do corpo e gaxeta da haste. Como: Seguir o procedimento em Referências: liberar, marcar a posição, retirar o atuador, abrir o corpo, trocar sedes e vedações, montar com aperto em cruz, recolocar o atuador e testar (IER-01 do plano bomba BH-01, IER-02 do plano bomba BH-01 e IMP-01 do plano filtro FL-01).",
+   "padrao": "Válvula estanque no teste de passagem, sem vazamento externo e com tempo de curso na linha de base.",
+   "acao": "Esfera riscada ou corpo corroído: PM-02 do plano tubulação TB-01. Referência inicial: 2 anos; ajustar pelo histórico. Registrar o estado das sedes retiradas.",
+   "periodicidade": "Por condição",
+   "gatilho": "Condição",
+   "intervalo_dias": null,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (referência de fabricantes de válvulas)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 90,
+   "materiais": "Kit de sedes e vedações por DN (cód. a levantar)",
+   "seguranca": "LOTO do ar de comando (válvula com cadeado, linha despressurizada) e da solenoide; linha de produto drenada e despressurizada; atuador simples ação tem mola carregada – não desmontar a mola sem dispositivo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Procedimento PM-01 do plano bomba BH-01 (Referências)",
+   "id": "PM-01",
+   "topico": "6. Preventiva mecânica – máquina parada"
+  },
+  {
+   "sistema": "Atuador – revisão",
+   "atividade": "Revisar o atuador pinhão-cremalheira. Como: Com o atuador retirado, desmontar; trocar o-rings dos pistões e do eixo, mancais/guias e molas (simples ação, com dispositivo); lubrificar (LUB-01 do plano motorredutores); montar e ajustar os batentes de 0° e 90°.",
+   "padrao": "Sem vazamento interno; tempo de curso na linha de base; curso exato de 90°.",
+   "acao": "Corpo riscado ou pinhão gasto: trocar o atuador. Registrar o modo de falha.",
+   "periodicidade": "Por condição",
+   "gatilho": "Condição",
+   "intervalo_dias": null,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (referência de fabricantes de atuadores)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 90,
+   "materiais": "Kit de reparo do atuador MGA (modelo a levantar)",
+   "seguranca": "LOTO do ar de comando (válvula com cadeado, linha despressurizada) e da solenoide; linha de produto drenada e despressurizada; atuador simples ação tem mola carregada – não desmontar a mola sem dispositivo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual do atuador (não recebido)",
+   "id": "PM-02",
+   "topico": "6. Preventiva mecânica – máquina parada"
+  },
+  {
+   "sistema": "Solenoide – silenciadores de escape",
+   "atividade": "Trocar os silenciadores de escape da solenoide. Como: Com o ar bloqueado, retirar os silenciadores, limpar as roscas e instalar silenciadores novos; comandar a válvula e conferir o escape livre.",
+   "padrao": "Escape livre; tempo de curso normal.",
+   "acao": "Registrar a troca.",
+   "periodicidade": "Anual",
+   "gatilho": "Calendário",
+   "intervalo_dias": 364,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 5,
+   "materiais": "Silenciadores (rosca a levantar)",
+   "seguranca": "LOTO do ar de comando (válvula com cadeado, linha despressurizada) e da solenoide; linha de produto drenada e despressurizada; atuador simples ação tem mola carregada – não desmontar a mola sem dispositivo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "—",
+   "id": "PM-03",
+   "topico": "6. Preventiva mecânica – máquina parada"
+  },
+  {
+   "sistema": "Válvula completa",
+   "atividade": "Substituir a válvula mantendo o atuador. Como: Com a linha bloqueada, drenada e despressurizada, retirar o atuador, trocar a válvula (esfera riscada, corpo corroído, haste empenada), remontar o atuador alinhado e ajustar o fim de curso; testar (IER-01 do plano bomba BH-01, IER-02 do plano bomba BH-01, IMP-01 do plano filtro FL-01).",
+   "padrao": "Válvula nova estanque; atuador alinhado; fim de curso ajustado.",
+   "acao": "Conferir material (CF8M/316), DN, classe e furação ISO 5211 antes de comprar.",
+   "periodicidade": "Por condição",
+   "gatilho": "Condição",
+   "intervalo_dias": null,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 120,
+   "materiais": "Válvula esfera tripartida inox (DN/extremidade a levantar)",
+   "seguranca": "LOTO do ar de comando (válvula com cadeado, linha despressurizada) e da solenoide; linha de produto drenada e despressurizada; atuador simples ação tem mola carregada – não desmontar a mola sem dispositivo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Data sheet V3",
+   "id": "PM-04",
+   "topico": "6. Preventiva mecânica – máquina parada"
+  },
+  {
+   "sistema": "Caixa de fim de curso – microchaves",
+   "atividade": "Trocar microchave com falha ou a caixa completa. Como: Com o circuito desenergizado e bloqueado, trocar a microchave (ou a caixa inteira), refazer a ligação conforme o esquema, ajustar os cames e testar (IER-02 do plano bomba BH-01).",
+   "padrao": "Sinais corretos nas duas posições.",
+   "acao": "Registrar a troca e a causa provável.",
+   "periodicidade": "Por condição",
+   "gatilho": "Condição",
+   "intervalo_dias": null,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 30,
+   "materiais": "Caixa NTS-C10 ou microchaves SPDT",
+   "seguranca": "Desenergizar, bloquear e etiquetar (LOTO) e testar ausência de tensão; somente profissional habilitado e autorizado (NR-10); atenção a capacitores do inversor.",
+   "ref": "Data sheet V3",
+   "id": "PEL-01",
+   "topico": "7. Preventiva elétrica – máquina parada"
+  },
+  {
+   "sistema": "Solenoide – bobina",
+   "atividade": "Trocar bobina queimada ou fora da resistência nominal. Como: Com o circuito desenergizado e bloqueado, trocar a bobina pela de mesma tensão e potência, conferir o conector e testar a comutação (IER-01 do plano bomba BH-01).",
+   "padrao": "Válvula comuta no teste funcional.",
+   "acao": "Conferir a tensão (24 Vcc ou 220 Vca) antes de instalar.",
+   "periodicidade": "Por condição",
+   "gatilho": "Condição",
+   "intervalo_dias": null,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 15,
+   "materiais": "Bobina (tensão a levantar)",
+   "seguranca": "Desenergizar, bloquear e etiquetar (LOTO) e testar ausência de tensão; somente profissional habilitado e autorizado (NR-10); atenção a capacitores do inversor.",
+   "ref": "—",
+   "id": "PEL-02",
+   "topico": "7. Preventiva elétrica – máquina parada"
+  },
+  {
+   "sistema": "Bornes das caixas de fim de curso, solenoides e caixas de junção",
+   "atividade": "Reapertar bornes e conexões. Como: Com o circuito desenergizado, bloqueado e com ausência de tensão confirmada, reapertar os bornes com chave adequada, sem exceder o torque do borne; procurar escurecimento e isolação danificada.",
+   "padrao": "Nenhum borne frouxo; sem escurecimento nem isolação danificada.",
+   "acao": "Conexão escurecida: trocar terminal/borne.",
+   "periodicidade": "Anual",
+   "gatilho": "Calendário",
+   "intervalo_dias": 364,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-10)",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 30,
+   "materiais": "—",
+   "seguranca": "Desenergizar, bloquear e etiquetar (LOTO) e testar ausência de tensão; somente profissional habilitado e autorizado (NR-10); atenção a capacitores do inversor.",
+   "ref": "NR-10",
+   "id": "PEL-03",
+   "topico": "7. Preventiva elétrica – máquina parada"
+  }
+ ],
+ "referencias": {
+  "titulo": "Referências",
+  "subtitulo": "Normas, achados de campo (fotos de 15 e 17/12/2026) e rastreabilidade em relação ao plano da área. Manuais dos fabricantes ainda não recebidos.",
+  "secoes": [
+   {
+    "titulo": "Válvulas identificadas (levantar TAG, DN e placa de cada uma)",
+    "cabecalho": [
+     "Local",
+     "Válvula / atuador",
+     "Função",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "V3 e vizinha – linha do filtro em linha",
+      "Esfera tripartida inox + MGA + NTS-C10",
+      "Bloqueio/direcionamento de produto",
+      "Cabos de fim de curso soltos; caixa de passagem enferrujada ao lado"
+     ],
+     [
+      "Fundo do tanque",
+      "Esfera tripartida inox + MGA + caixa preta",
+      "Descarga do tanque para a bomba helicoidal",
+      "Ligada ao mangote metálico"
+     ],
+     [
+      "Manifold – LL-Original",
+      "Esfera tripartida + atuador (modelo a levantar)",
+      "Liberação da linha para o coletor",
+      "Intertravamento entre linhas (IER-01 do plano manifold MD-01)"
+     ],
+     [
+      "Manifold – LL-Neutro",
+      "Idem",
+      "Idem",
+      "Idem"
+     ],
+     [
+      "Manifold – LL-Clear",
+      "Idem",
+      "Idem",
+      "Idem"
+     ],
+     [
+      "Manifold – LL-Coco",
+      "Idem",
+      "Idem",
+      "Idem"
+     ],
+     [
+      "Manifold – LL-Bicarbonato",
+      "Idem",
+      "Idem",
+      "Idem"
+     ],
+     [
+      "Topo do tanque – dosagem",
+      "Esfera tripartida + MGA",
+      "Entrada de matérias-primas",
+      "Quantidade a levantar"
+     ]
+    ]
+   },
+   {
+    "titulo": "Data sheet resumido – V3",
+    "cabecalho": [
+     "Item",
+     "Valor",
+     "Status",
+     ""
+    ],
+    "linhas": [
+     [
+      "Válvula",
+      "Esfera tripartida inox, sedes PTFE, extremidades soldadas/clamp",
+      "Visual – confirmar gravação",
+      ""
+     ],
+     [
+      "Atuador",
+      "MGA pinhão-cremalheira 90°, alumínio anodizado, ISO 5211/NAMUR",
+      "Visual – ação (dupla/simples) a levantar",
+      ""
+     ],
+     [
+      "Pressão de comando",
+      "Faixa e pressão de operação na placa do atuador e no regulador",
+      "A levantar",
+      ""
+     ],
+     [
+      "Caixa de fim de curso",
+      "NTS-C10 – 2 microchaves SPDT, 16 A 125/250 Vca",
+      "Lido na etiqueta",
+      ""
+     ],
+     [
+      "Solenoide",
+      "NAMUR, 5/2 (dupla ação) ou 3/2 (simples ação)",
+      "Tensão da bobina a levantar",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Procedimento – troca do kit de sedes e vedações (PM-01)",
+    "cabecalho": [
+     "Passo",
+     "O que fazer",
+     "Critério",
+     "Cuidado"
+    ],
+    "linhas": [
+     [
+      "1",
+      "Liberar: LOTO no ar e na solenoide; drenar e despressurizar a linha",
+      "Manômetro zerado; dreno aberto sem saída de produto",
+      "Produto químico: EPI da FISPQ"
+     ],
+     [
+      "2",
+      "Marcar a posição do atuador e conferir o TAG",
+      "Marca visível atuador/válvula",
+      "—"
+     ],
+     [
+      "3",
+      "Soltar os 4 parafusos ISO 5211 e retirar o atuador com a caixa de fim de curso montada",
+      "Atuador apoiado, sem forçar a haste",
+      "Atuador simples ação: mola carregada – não desmontar"
+     ],
+     [
+      "4",
+      "Soltar os parafusos passantes e girar/retirar o corpo central da tripartida (as pontas soldadas ficam na linha)",
+      "Corpo central livre",
+      "Não forçar a tubulação"
+     ],
+     [
+      "5",
+      "Retirar esfera, sedes e gaxeta; inspecionar esfera e haste",
+      "Esfera sem risco/pite; haste reta",
+      "Esfera riscada: PM-04"
+     ],
+     [
+      "6",
+      "Montar sedes, juntas do corpo e gaxeta novas; aperto em cruz no torque do fabricante",
+      "Esfera gira à mão com torque uniforme",
+      "Não usar graxa incompatível com o produto"
+     ],
+     [
+      "7",
+      "Recolocar o atuador na mesma posição; conferir batentes 0° e 90°",
+      "Esfera alinhada ao furo na posição aberta",
+      "—"
+     ],
+     [
+      "8",
+      "Ajustar cames do fim de curso; teste funcional (IER-01/02) e de passagem (IMP-01); registrar na OS",
+      "Sinais certos, sem passagem, tempo na linha de base",
+      "Liberar a linha só após teste"
+     ]
+    ]
+   },
+   {
+    "titulo": "Plano de ação – problemas já encontrados nas válvulas",
+    "cabecalho": [
+     "Ação (prioridade)",
+     "Por quê",
+     "Quem / prazo",
+     "Como"
+    ],
+    "linhas": [
+     [
+      "Confirmar intertravamento entre as linhas do manifold (P1)",
+      "Sem ele, duas linhas abertas misturam produtos",
+      "Automação + Eletricista / 7 dias",
+      "Executar IER-01 do plano manifold MD-01; se faltar, programar no CLP"
+     ],
+     [
+      "Levantar inventário de todas as válvulas (P2)",
+      "Quantidade, DN, modelo e posição de falha não conhecidos",
+      "PCM + Mecânico / 30 dias",
+      "Foto da placa de cada atuador e do corpo; cadastrar TAG"
+     ],
+     [
+      "Definir a posição de falha de cada válvula (P2)",
+      "Válvula de dosagem deve fechar na falta de ar",
+      "Processo + PCM / 30 dias",
+      "Executar IER-03 e registrar por TAG"
+     ],
+     [
+      "Registrar a linha de base de tempo de curso (P2)",
+      "Sem referência não se detecta desgaste",
+      "Eletricista / 30 dias",
+      "1ª execução da IER-01"
+     ],
+     [
+      "Trocar caixa de passagem enferrujada ao lado da V3 (P2)",
+      "Entrada de umidade nos bornes",
+      "Eletricista / 30 dias",
+      "Caixa inox/poliéster IP65 (IEP-03)"
+     ],
+     [
+      "Montar estoque mínimo de peças (P2)",
+      "Revisões por condição sem peça = válvula parada",
+      "PCM + Almoxarifado / 60 dias",
+      "Lista abaixo, por DN e modelo"
+     ],
+     [
+      "Organizar cabos e mangueiras da V3 e do manifold (P3)",
+      "Laços soltos rompem por atrito e dificultam a limpeza",
+      "Mecânico + Eletricista / próxima parada",
+      "Suporte/eletroduto, cortar excesso, identificar por válvula"
+     ],
+     [
+      "Levantar o modelo do atuador com indicador amarelo (P3)",
+      "Peças e manual diferentes do MGA",
+      "PCM / 30 dias",
+      "Foto da placa; pedir manual ao fabricante"
+     ]
+    ]
+   },
+   {
+    "titulo": "Estoque mínimo sugerido (ajustar ao inventário)",
+    "cabecalho": [
+     "Item",
+     "Quantidade sugerida",
+     "Base",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "Kit de sedes e vedações da válvula",
+      "1 por DN instalado",
+      "PM-01",
+      "Por DN e fabricante"
+     ],
+     [
+      "Kit de reparo do atuador MGA",
+      "1 por modelo",
+      "PM-02",
+      "—"
+     ],
+     [
+      "Caixa de fim de curso NTS-C10",
+      "1",
+      "PEL-01",
+      "Troca rápida da caixa inteira"
+     ],
+     [
+      "Bobina de solenoide",
+      "1 por tensão",
+      "PEL-02",
+      "24 Vcc / 220 Vca – confirmar"
+     ],
+     [
+      "Silenciadores de escape",
+      "4",
+      "PM-03",
+      "Rosca a levantar"
+     ],
+     [
+      "Elemento filtrante do FRL",
+      "1",
+      "Plano da rede de ar PN-01",
+      "—"
+     ],
+     [
+      "Juntas clamp",
+      "5 por bitola",
+      "PM-01",
+      "EPDM/FKM conforme produto"
+     ],
+     [
+      "Válvula completa com atuador",
+      "1 do DN mais usado",
+      "PM-04",
+      "Para troca rápida em falha"
+     ]
+    ]
+   },
+   {
+    "titulo": "Rastreabilidade – IDs do plano anterior das válvulas (Rev. 00)",
+    "cabecalho": [
+     "ID neste plano",
+     "ID anterior",
+     "Atividade",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "IMR-01",
+      "IMR-01",
+      "Verificar vazamento de produto no corpo, na haste e nas uniões",
+      "—"
+     ],
+     [
+      "IMR-02",
+      "IMR-02",
+      "Verificar escape de ar no atuador, nas conexões e na solenoide",
+      "—"
+     ],
+     [
+      "IMR-03",
+      "IMR-03",
+      "Observar abertura e fechamento da válvula durante a operação",
+      "—"
+     ],
+     [
+      "IER-01",
+      "IER-01",
+      "Medir o tempo de abertura e de fechamento",
+      "—"
+     ],
+     [
+      "IER-02",
+      "IER-02",
+      "Conferir os sinais \"aberta\" e \"fechada\" contra a posição real",
+      "—"
+     ],
+     [
+      "IER-03",
+      "IER-04",
+      "Verificar a posição que a válvula assume na falta de ar e de energia",
+      "—"
+     ],
+     [
+      "IMP-01",
+      "IMP-01",
+      "Testar a passagem de produto com a válvula fechada",
+      "—"
+     ],
+     [
+      "IMP-02",
+      "IMP-02",
+      "Verificar fixação do suporte e folga no acoplamento atuador–haste",
+      "—"
+     ],
+     [
+      "IMP-03",
+      "IMP-03",
+      "Verificar aperto e corrosão dos parafusos do corpo",
+      "—"
+     ],
+     [
+      "IMP-04",
+      "IMP-04",
+      "Verificar se o atuador ainda move a válvula com pressão de comando reduzida",
+      "—"
+     ],
+     [
+      "IMP-05",
+      "IMP-05",
+      "Verificar mangueiras pneumáticas e cabos da válvula",
+      "—"
+     ],
+     [
+      "IMP-06",
+      "IMP-06",
+      "Verificar corrosão, placa de identificação e TAG",
+      "—"
+     ],
+     [
+      "IEP-01",
+      "IEP-01",
+      "Inspecionar o interior da caixa de fim de curso",
+      "—"
+     ],
+     [
+      "IEP-02",
+      "IEP-02",
+      "Medir a resistência da bobina e inspecionar o conector",
+      "—"
+     ],
+     [
+      "IEP-03",
+      "IEP-03",
+      "Inspecionar as caixas de junção das válvulas",
+      "—"
+     ],
+     [
+      "LUB-01",
+      "LUB-01",
+      "Lubrificar o atuador na revisão",
+      "—"
+     ],
+     [
+      "PM-01",
+      "PM-01",
+      "Trocar sedes PTFE, juntas do corpo e gaxeta da haste",
+      "—"
+     ],
+     [
+      "PM-02",
+      "PM-02",
+      "Revisar o atuador pinhão-cremalheira",
+      "—"
+     ],
+     [
+      "PM-03",
+      "PM-03",
+      "Trocar os silenciadores de escape da solenoide",
+      "—"
+     ],
+     [
+      "PM-04",
+      "PM-06",
+      "Substituir a válvula mantendo o atuador",
+      "—"
+     ],
+     [
+      "PEL-01",
+      "PEL-01",
+      "Trocar microchave com falha ou a caixa completa",
+      "—"
+     ],
+     [
+      "PEL-02",
+      "PEL-02",
+      "Trocar bobina queimada ou fora da resistência nominal",
+      "—"
+     ],
+     [
+      "PEL-03",
+      "PEL-03",
+      "Reapertar bornes e conexões",
+      "—"
+     ],
+     [
+      "—",
+      "IMR-04, IMR-05, PM-04, PM-05",
+      "Ar de comando (FRL, vazamentos, elemento filtrante, mangueiras)",
+      "Transferidas para o plano da rede de ar PN-01"
+     ],
+     [
+      "—",
+      "IER-03",
+      "Intertravamento entre linhas do manifold",
+      "Transferida para o plano do manifold MD-01"
+     ]
+    ]
+   },
+   {
+    "titulo": "Divergências e premissas (confirmar no local ou com o fabricante)",
+    "cabecalho": null,
+    "linhas": [
+     "1. Quantidade de válvulas (12) é estimativa – ajustar em Parâmetros após o inventário.",
+     "2. Ação do atuador (dupla ou simples) não confirmada – define se há posição de falha e se a revisão tem mola.",
+     "3. Pressão de comando e torque do atuador a levantar na placa MGA (o valor \"típico 5–6 bar\" da Rev. 00 foi retirado).",
+     "4. Critérios de ±20 % no tempo de curso, ±10 % na resistência da bobina e a margem de torque são sugestões do PCM, a validar.",
+     "5. Intervalo de 2 anos para o kit de sedes é referência de mercado; ajustar pelo histórico.",
+     "6. Regime de operação (24 h × 7 dias) é estimativa – ajustar na aba Parâmetros."
+    ]
+   }
+  ]
+ }
+}

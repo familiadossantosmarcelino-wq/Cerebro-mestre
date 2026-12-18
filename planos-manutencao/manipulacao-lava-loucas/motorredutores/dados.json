@@ -1,0 +1,421 @@
+{
+ "titulo": "Plano de manutenção – Motorredutores – agitador AG-01 e bomba BH-01",
+ "subtitulo": "Burn – Manipulação (linha Lava Louças) · Elaborado por PCM – Manutenção · Rev. 00 – 18/12/2026 (plano por equipamento, padrão sensitivo)",
+ "equipamento": "Motorredutores – agitador AG-01 e bomba BH-01",
+ "leia_me": [
+  [
+   "Objetivo",
+   "Reunir numa base única, no layout do PCM para importação no Sankhya, as atividades de manutenção do equipamento Motorredutores – agitador AG-01 e bomba BH-01 – com periodicidade, critério, ação, executante, tempo, materiais e segurança – e gerar as visões por tópico, por periodicidade e o cronograma de 52 semanas. Faz parte do conjunto de planos por equipamento da manipulação Lava Louças."
+  ],
+  [
+   "Configuração identificada",
+   "Dois motorredutores: o do agitador do tanque (AG-01) e o da bomba helicoidal (BH-01). Motor elétrico trifásico com redutor; fabricante, tipo de redutor, óleo (mineral ou sintético), volume e potência a levantar nas placas. Cada atividade vale para CADA motorredutor (tempo por unidade). TAGs provisórios (confirmar no cadastro)."
+  ],
+  [
+   "Abas",
+   "Parâmetros · Plano Mestre (base única e editável) · Por Tópico e Por Periodicidade (visões ligadas por fórmula) · Cronograma 52 sem · Resumo · Referências."
+  ],
+  [
+   "Tópicos",
+   "1. IMR · 2. IER · 3. IMP · 4. IEP · 5. LUB · 6. PM · 7. PEL. O pneumático entra na parte mecânica. Testes funcionais e de segurança com o equipamento energizado ficam na inspeção elétrica rodando (condição \"Energizada\"). Tópicos sem atividade ficam zerados no Resumo."
+  ],
+  [
+   "Origem – o que é do manual e o que é sugestão",
+   "Os manuais dos fabricantes NÃO foram fornecidos; nenhuma linha está como \"Manual\". \"Sugerida PCM (…)\" = atividade prevista pelo fabricante do componente, frequência proposta pelo PCM (fundo amarelo) – 2 atividade(s). \"Sugestão PCM – atividade não prevista no manual (…)\" = proposta do PCM com base em norma ou boa prática (fundo vermelho-claro) – 8 atividade(s). Ao receber os manuais, revisar e reclassificar."
+  ],
+  [
+   "Horas e ciclos → calendário",
+   "Todas as atividades estão em calendário; não há conversão de horas ou ciclos."
+  ],
+  [
+   "Tempo estimado",
+   "Minutos por execução, 1 executante, incluindo preparação e registro – POR UNIDADE (multiplicar pela quantidade da aba Parâmetros). Estimativa do PCM, a calibrar com as primeiras execuções."
+  ],
+  [
+   "Executante",
+   "Inspeções e preventivas por Mecânico ou Eletricista (padrão sensitivo)."
+  ],
+  [
+   "Por condição",
+   "Atividades disparadas por evento (desgaste encontrado na inspeção, falha, vazamento). Não entram no cronograma; abrir OS quando o gatilho ocorrer."
+  ],
+  [
+   "Linha de base (preditiva)",
+   "Nas medições de vibração, temperatura, corrente e desempenho, fazer 3 a 5 leituras iniciais no mesmo ponto marcado, mesmo produto e mesma rotação, com o equipamento em bom estado. A média é a linha de base; os limites são percentuais ou acréscimos sobre ela (ver Referências). Registrar sempre o valor medido."
+  ],
+  [
+   "Materiais e códigos",
+   "Códigos ERP e do fabricante não levantados (\"cód. a levantar\"). Levantar na placa do equipamento e no almoxarifado."
+  ],
+  [
+   "Lubrificantes",
+   "Redutores: tipo (mineral ou sintético – não misturar), viscosidade e volume de óleo na placa de cada redutor; conferir com o manual."
+  ],
+  [
+   "Cronograma",
+   "Marcas: D = diária, S = 2 a 7 dias, X = maior que 7 dias. A coluna BJ dá as execuções por marca. A semana inicial (coluna H, amarela) pode ser editada para escalonar."
+  ],
+  [
+   "Células editáveis",
+   "Fonte azul em fundo amarelo: parâmetros, tempo estimado (Plano Mestre, coluna O) e semana inicial (Cronograma, coluna H). Os demais campos do Plano Mestre podem ser editados; as visões se atualizam."
+  ],
+  [
+   "Segurança",
+   "Rodando: só observação e medição sem contato (termômetro IR), nunca pelo toque. Energizada: equipamento fora de produção, em modo manutenção, ninguém na área de risco. Parada: LOTO de energia elétrica e ar comprimido, linha drenada e despressurizada (NR-12); elétrica só por profissional habilitado, com teste de ausência de tensão (NR-10); interior do tanque só com PET (NR-33). EPI conforme FISPQ do produto."
+  ]
+ ],
+ "parametros": {
+  "horas_dia": 24,
+  "dias_semana": 7,
+  "data_inicio": "2027-01-04",
+  "fracao_ciclo": 1,
+  "obs_horas_dia": "ESTIMATIVA – confirmar o regime do setor.",
+  "obs_dias_semana": "ESTIMATIVA – confirmar.",
+  "extras": [
+   {
+    "nome": "Quantidade de motorredutores",
+    "valor": 2,
+    "obs": "AG-01 (agitador) e BH-01 (bomba). Multiplicar os tempos pela quantidade.",
+    "entrada": true
+   }
+  ],
+  "unidades_ciclo": []
+ },
+ "atividades": [
+  {
+   "sistema": "Motorredutor – motor e redutor (ruído, vazamento, temperatura)",
+   "atividade": "Verificar ruído, vazamento de óleo e temperatura do motorredutor. Como: Com o equipamento em operação, ouvir motor e redutor de fora da proteção procurando uivo, moagem ou batida; procurar óleo escorrendo por retentores, bujões e respiro; medir a carcaça do redutor com termômetro IR no ponto marcado e comparar com a leitura anterior (sem tocar).",
+   "padrao": "Ruído constante, sem uivo, moagem ou batida; sem óleo escorrendo; temperatura IR sem aumento em relação à última leitura (critério numérico na preditiva de temperatura).",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Óleo vazando ou temperatura subindo: conferir nível (LUB-01).",
+   "periodicidade": "Diário",
+   "gatilho": "Calendário",
+   "intervalo_dias": 1,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (linha contínua – inspeção sensitiva)",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 3,
+   "materiais": "—",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Vídeo; Fotos 4–6",
+   "id": "IMR-01",
+   "topico": "1. Inspeção mecânica – máquina rodando"
+  },
+  {
+   "id": "IMR-02",
+   "topico": "1. Inspeção mecânica – máquina rodando",
+   "sistema": "Bomba BH-01 e agitador AG-01 – mancais do motor e do redutor (preditiva)",
+   "atividade": "Medir a vibração global dos mancais. Ponto de medição: mancais do motor e do redutor, direções horizontal, vertical e axial, pontos marcados com tinta. Como: Com o equipamento em regime estável (mesmo produto e mesma rotação), encostar o sensor do medidor de vibração em cada ponto marcado; registrar mm/s RMS em planilha por ponto e direção.",
+   "padrao": "Linha de base = média das 3 a 5 primeiras medições com o equipamento em bom estado. Normal: < 130 % da linha de base. ALERTA: ≥ 130 %. CRÍTICO: ≥ 150 % ou salto brusco entre medições. Referência de severidade: zonas da ISO 20816-3 (classe da máquina a definir).",
+   "acao": "ALERTA: dobrar a frequência de medição e programar inspeção no D-6 da próxima preventiva. CRÍTICO: abrir OS P1/P2 e avaliar parada com a Produção. Registrar sempre o valor medido (tendência).",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (monitoramento de condição – ISO 17359)",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 15,
+   "materiais": "Medidor/coletor de vibração portátil",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 20816-1/-3; ISO 17359"
+  },
+  {
+   "id": "IMR-03",
+   "topico": "1. Inspeção mecânica – máquina rodando",
+   "sistema": "Redutores da bomba BH-01 e do agitador AG-01 – carcaça (preditiva)",
+   "atividade": "Medir a temperatura da carcaça dos redutores. Ponto de medição: carcaça do lado de saída de cada redutor, ponto marcado. Como: Com o equipamento em operação há pelo menos 20 min, no mesmo produto, medir com termômetro IR o ponto marcado; registrar °C e a temperatura ambiente.",
+   "padrao": "Linha de base = média de 5 leituras. Normal: até linha de base +10 °C. ALERTA: +10 a +20 °C. CRÍTICO: > +20 °C ou acima do limite da placa/manual do redutor.",
+   "acao": "ALERTA: dobrar a frequência de medição e programar inspeção no D-6 da próxima preventiva. CRÍTICO: abrir OS P1/P2 e avaliar parada com a Produção. Registrar sempre o valor medido (tendência).",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (monitoramento de condição – ISO 17359; substitui o limite fixo de ~80 °C da Rev. 01)",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 5,
+   "materiais": "Termômetro IR",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 18434-1 (princípio de tendência)"
+  },
+  {
+   "id": "IER-01",
+   "topico": "2. Inspeção elétrica – máquina rodando",
+   "sistema": "Motores da bomba BH-01 e do agitador AG-01 – corrente (preditiva)",
+   "atividade": "Medir a corrente por fase dos motores. Como: Com o equipamento em regime estável (mesmo produto e mesma rotação), medir com alicate amperímetro true RMS cada fase no painel, com a porta fechada quando houver ponto de medição externo, ou por profissional habilitado com EPI NR-10; registrar os três valores e a corrente de placa.",
+   "padrao": "Corrente ≤ nominal de placa. Linha de base por produto: Normal até +10 %; ALERTA +10 a +20 %; CRÍTICO > +20 % sem mudança de produto/rotação. Desbalanço entre fases a avaliar com a linha de base.",
+   "acao": "ALERTA: dobrar a frequência de medição e programar inspeção no D-6 da próxima preventiva. CRÍTICO: abrir OS P1/P2 e avaliar parada com a Produção. Registrar sempre o valor medido (tendência). Corrente subindo na bomba: verificar viscosidade do produto e estator (IMR-02 do plano bomba BH-01).",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Rodando",
+   "executante": "Eletricista",
+   "tempo_min": 10,
+   "materiais": "Alicate amperímetro true RMS",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "IEC 60034"
+  },
+  {
+   "id": "IER-02",
+   "topico": "2. Inspeção elétrica – máquina rodando",
+   "sistema": "Motor elétrico e caixa de ligação – termografia (preditiva)",
+   "atividade": "Fazer termografia do motor e da caixa de ligação. Como: Com carga ≥ 40 % da nominal, registrar imagens térmicas da carcaça do motor e da caixa de ligação (fechada); comparar com a imagem anterior e com o outro motorredutor sob carga semelhante; anotar carga e temperatura ambiente.",
+   "padrao": "ΔT entre componentes semelhantes: até 3 °C normal; 4 a 15 °C programar correção; > 15 °C corrigir de imediato (referência NETA MTS – validar no procedimento da empresa).",
+   "acao": "ΔT acima de 3 °C: reapertar/substituir a conexão (PEL-01 do plano painel/instalação elétrica) no D-6; acima de 15 °C: P1.",
+   "periodicidade": "Trimestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 91,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (ISO 18434-1)",
+   "condicao": "Rodando",
+   "executante": "Eletricista",
+   "tempo_min": 20,
+   "materiais": "Câmera termográfica",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 18434-1; NETA MTS; NR-10"
+  },
+  {
+   "sistema": "Motorredutor – ventilação do motor e fixação na base",
+   "atividade": "Verificar a ventilação do motor e a fixação do motorredutor. Como: Com o equipamento bloqueado, conferir se a tampa defletora do ventilador está inteira e fixa, se as aletas e a entrada de ar estão livres de produto e sujeira, e se os parafusos de fixação do motorredutor e do motor no redutor estão firmes.",
+   "padrao": "Tampa defletora inteira e fixa; aletas e entrada de ar limpas; parafusos de fixação firmes.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Aletas com crosta de produto: limpar (sem jato direto no motor) e registrar.",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (boa prática – refrigeração do motor)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 10,
+   "materiais": "—",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "IEC 60034 (refrigeração do motor)",
+   "id": "IMP-01",
+   "topico": "3. Inspeção mecânica – máquina parada"
+  },
+  {
+   "sistema": "Motor elétrico – caixa de ligação, prensa-cabo e aterramento",
+   "atividade": "Inspecionar a caixa de ligação e o aterramento do motor. Como: Com o motor desenergizado, bloqueado e com ausência de tensão confirmada, abrir a caixa de ligação; procurar umidade, oxidação e escurecimento nos bornes; conferir prensa-cabo, vedação da tampa e o condutor de terra preso à carcaça.",
+   "padrao": "Sem umidade, oxidação ou escurecimento; prensa-cabo apertado; vedação íntegra; terra firme e sem corrosão.",
+   "acao": "Umidade: trocar vedação/prensa-cabo e secar. Borne escurecido: PEL-01 do plano painel/instalação elétrica.",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-10)",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 20,
+   "materiais": "Prensa-cabo e vedação da caixa (cód. a levantar)",
+   "seguranca": "Desenergizar, bloquear e etiquetar (LOTO) e testar ausência de tensão; somente profissional habilitado e autorizado (NR-10); atenção a capacitores do inversor.",
+   "ref": "NR-10; IEC 60034",
+   "id": "IEP-01",
+   "topico": "4. Inspeção elétrica – máquina parada"
+  },
+  {
+   "id": "LUB-01",
+   "topico": "5. Lubrificação",
+   "sistema": "Redutores da bomba BH-01 e do agitador AG-01 – óleo",
+   "atividade": "Conferir o nível de óleo, retentores e respiro. Como: Com o equipamento parado há pelo menos 10 min, ler o nível no visor ou vareta; procurar óleo em retentores e bujões; verificar se o respiro está desobstruído; completar se necessário.",
+   "padrao": "Nível entre as marcas; respiro livre; sem vazamento por retentores e bujões.",
+   "acao": "Completar com o óleo da placa (mineral ou sintético – não misturar) e registrar a quantidade. Vazamento: OS para trocar retentor.",
+   "periodicidade": "Semanal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 7,
+   "intervalo_uso": null,
+   "origem": "Sugerida PCM (manual do redutor – nível de óleo; frequência PCM)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 5,
+   "materiais": "Óleo conforme placa de cada redutor",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual do redutor"
+  },
+  {
+   "id": "LUB-02",
+   "topico": "5. Lubrificação",
+   "sistema": "Redutores da bomba BH-01 e do agitador AG-01 – troca de óleo",
+   "atividade": "Trocar o óleo dos redutores. Como: Com o redutor ainda morno e bloqueado, drenar pelo bujão inferior em recipiente; olhar o óleo drenado e o ímã do bujão (partículas); coletar amostra na 1ª troca; fechar e encher pelo bujão de enchimento com o óleo da placa até o nível.",
+   "padrao": "Óleo novo no nível; ímã sem partículas grossas; amostra enviada (1ª troca).",
+   "acao": "Partículas grossas no ímã ou óleo queimado: OS para inspeção do redutor. Intervalo: o do manual; referência de mercado mineral ~10.000 h, sintético ~20.000 h; teto anual PCM.",
+   "periodicidade": "Anual (teto PCM)",
+   "gatilho": "Calendário",
+   "intervalo_dias": 364,
+   "intervalo_uso": null,
+   "origem": "Sugerida PCM (manual do redutor – troca por horas; teto anual PCM)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 60,
+   "materiais": "Óleo conforme placa; frasco de amostra",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual do redutor"
+  },
+  {
+   "sistema": "Motor elétrico – bornes da caixa de ligação",
+   "atividade": "Reapertar os bornes da caixa de ligação do motor. Como: Com o motor desenergizado, bloqueado e com ausência de tensão confirmada, reapertar os bornes sem exceder o torque do fabricante; conferir terminais e isolação; fechar a caixa com a vedação.",
+   "padrao": "Nenhum borne frouxo; terminais sem escurecimento; caixa fechada e vedada.",
+   "acao": "Terminal escurecido: trocar.",
+   "periodicidade": "Anual",
+   "gatilho": "Calendário",
+   "intervalo_dias": 364,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-10)",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 20,
+   "materiais": "—",
+   "seguranca": "Desenergizar, bloquear e etiquetar (LOTO) e testar ausência de tensão; somente profissional habilitado e autorizado (NR-10); atenção a capacitores do inversor.",
+   "ref": "NR-10",
+   "id": "PEL-01",
+   "topico": "7. Preventiva elétrica – máquina parada"
+  }
+ ],
+ "referencias": {
+  "titulo": "Referências",
+  "subtitulo": "Normas, achados de campo (fotos de 15 e 17/12/2026) e rastreabilidade em relação ao plano da área. Manuais dos fabricantes ainda não recebidos.",
+  "secoes": [
+   {
+    "titulo": "Ativo e componentes",
+    "cabecalho": [
+     "TAG",
+     "Ativo",
+     "Componentes",
+     "Evidência"
+    ],
+    "linhas": [
+     [
+      "AG-01",
+      "Agitador – motorredutor",
+      "Motor, redutor, vedação do eixo, pás",
+      "Vídeo"
+     ],
+     [
+      "BH-01",
+      "Bomba helicoidal NETZSCH NEMO + motorredutor",
+      "Rotor, estator, juntas pino/cardan, vedação, base",
+      "Fotos 4–6"
+     ]
+    ]
+   },
+   {
+    "titulo": "Critérios da preditiva (sobre a linha de base)",
+    "cabecalho": [
+     "Medição",
+     "Normal",
+     "Alerta",
+     "Crítico"
+    ],
+    "linhas": [
+     [
+      "Vibração global – mancais da bomba e do agitador (IMR-02)",
+      "< 130 % da linha de base",
+      "≥ 130 %",
+      "≥ 150 % ou salto brusco; zonas ISO 20816-3 como referência"
+     ],
+     [
+      "Temperatura da carcaça dos redutores – IR (IMR-03)",
+      "até linha de base +10 °C",
+      "+10 a +20 °C",
+      "> +20 °C ou acima do limite da placa/manual"
+     ],
+     [
+      "Corrente dos motores (IER-01)",
+      "até linha de base +10 % e ≤ nominal",
+      "+10 a +20 %",
+      "> +20 % sem mudança de produto/rotação ou acima da nominal"
+     ],
+     [
+      "Termografia – ΔT entre componentes semelhantes (IER-02)",
+      "até 3 °C",
+      "4 a 15 °C (programar)",
+      "> 15 °C (imediato) – referência NETA MTS"
+     ]
+    ]
+   },
+   {
+    "titulo": "Rastreabilidade – atividades vindas do plano da área (Manipulação Lava Louças Rev. 02)",
+    "cabecalho": [
+     "ID neste plano",
+     "ID no plano da área",
+     "Atividade",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "IMR-01",
+      "IMR-02",
+      "Verificar ruído, vazamento de óleo e temperatura do motorredutor",
+      "Texto ampliado para os dois motorredutores"
+     ],
+     [
+      "IMR-02",
+      "IMR-05",
+      "Medir a vibração global dos mancais. Ponto de medição: mancais do motor e do redutor, direções horizontal, vertical e axial, pontos marcados com tinta",
+      "—"
+     ],
+     [
+      "IMR-03",
+      "IMR-11",
+      "Medir a temperatura da carcaça dos redutores. Ponto de medição: carcaça do lado de saída de cada redutor, ponto marcado",
+      "—"
+     ],
+     [
+      "IER-01",
+      "IER-05",
+      "Medir a corrente por fase dos motores",
+      "—"
+     ],
+     [
+      "IER-02",
+      "IER-06",
+      "Fazer termografia do motor e da caixa de ligação",
+      "Termografia dividida entre motorredutores e painel"
+     ],
+     [
+      "IMP-01",
+      "nova",
+      "Verificar a ventilação do motor e a fixação do motorredutor",
+      "Atividade nova do plano por equipamento"
+     ],
+     [
+      "IEP-01",
+      "nova",
+      "Inspecionar a caixa de ligação e o aterramento do motor",
+      "Atividade nova do plano por equipamento"
+     ],
+     [
+      "LUB-01",
+      "LUB-01",
+      "Conferir o nível de óleo, retentores e respiro",
+      "—"
+     ],
+     [
+      "LUB-02",
+      "LUB-02",
+      "Trocar o óleo dos redutores",
+      "—"
+     ],
+     [
+      "PEL-01",
+      "nova",
+      "Reapertar os bornes da caixa de ligação do motor",
+      "Atividade nova do plano por equipamento"
+     ]
+    ]
+   },
+   {
+    "titulo": "Divergências e premissas (confirmar no local ou com o fabricante)",
+    "cabecalho": null,
+    "linhas": [
+     "1. Regime de operação (24 h × 7 dias) é estimativa – ajustar na aba Parâmetros.",
+     "2. Placas dos motores e redutores não levantadas: potência, corrente nominal, tipo e volume de óleo.",
+     "3. Intervalo de troca de óleo: o do manual do redutor; até receber, teto anual PCM.",
+     "4. Linha de base de vibração, temperatura e corrente a registrar nas 3 a 5 primeiras medições."
+    ]
+   }
+  ]
+ }
+}

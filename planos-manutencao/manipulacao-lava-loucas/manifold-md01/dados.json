@@ -1,0 +1,332 @@
+{
+ "titulo": "Plano de manutenção – Manifold de distribuição LL – MD-01",
+ "subtitulo": "Burn – Manipulação (linha Lava Louças) · Elaborado por PCM – Manutenção · Rev. 00 – 18/12/2026 (plano por equipamento, padrão sensitivo)",
+ "equipamento": "Manifold de distribuição LL – MD-01",
+ "leia_me": [
+  [
+   "Objetivo",
+   "Reunir numa base única, no layout do PCM para importação no Sankhya, as atividades de manutenção do equipamento Manifold de distribuição LL – MD-01 – com periodicidade, critério, ação, executante, tempo, materiais e segurança – e gerar as visões por tópico, por periodicidade e o cronograma de 52 semanas. Faz parte do conjunto de planos por equipamento da manipulação Lava Louças."
+  ],
+  [
+   "Configuração identificada",
+   "Manifold com 5 descidas identificadas (LL-Original, LL-Neutro, LL-Clear, LL-Coco, LL-Bicarbonato), cada uma com válvula automática (plano das válvulas) e ponto de amostragem com clamp, ligadas a um coletor comum; suportes e guarda metálica. TAGs provisórios (confirmar no cadastro)."
+  ],
+  [
+   "Abas",
+   "Parâmetros · Plano Mestre (base única e editável) · Por Tópico e Por Periodicidade (visões ligadas por fórmula) · Cronograma 52 sem · Resumo · Referências."
+  ],
+  [
+   "Tópicos",
+   "1. IMR · 2. IER · 3. IMP · 4. IEP · 5. LUB · 6. PM · 7. PEL. O pneumático entra na parte mecânica. Testes funcionais e de segurança com o equipamento energizado ficam na inspeção elétrica rodando (condição \"Energizada\"). Tópicos sem atividade ficam zerados no Resumo."
+  ],
+  [
+   "Origem – o que é do manual e o que é sugestão",
+   "Os manuais dos fabricantes NÃO foram fornecidos; nenhuma linha está como \"Manual\". \"Sugerida PCM (…)\" = atividade prevista pelo fabricante do componente, frequência proposta pelo PCM (fundo amarelo) – 0 atividade(s). \"Sugestão PCM – atividade não prevista no manual (…)\" = proposta do PCM com base em norma ou boa prática (fundo vermelho-claro) – 6 atividade(s). Ao receber os manuais, revisar e reclassificar."
+  ],
+  [
+   "Horas e ciclos → calendário",
+   "Todas as atividades estão em calendário; não há conversão de horas ou ciclos."
+  ],
+  [
+   "Tempo estimado",
+   "Minutos por execução, 1 executante, incluindo preparação e registro. Estimativa do PCM, a calibrar com as primeiras execuções."
+  ],
+  [
+   "Executante",
+   "Inspeções e preventivas por Mecânico ou Eletricista (padrão sensitivo)."
+  ],
+  [
+   "Por condição",
+   "Atividades disparadas por evento (desgaste encontrado na inspeção, falha, vazamento). Não entram no cronograma; abrir OS quando o gatilho ocorrer."
+  ],
+  [
+   "Materiais e códigos",
+   "Códigos ERP e do fabricante não levantados (\"cód. a levantar\"). Levantar na placa do equipamento e no almoxarifado."
+  ],
+  [
+   "Lubrificantes",
+   "Não há pontos de lubrificação neste equipamento."
+  ],
+  [
+   "Cronograma",
+   "Marcas: D = diária, S = 2 a 7 dias, X = maior que 7 dias. A coluna BJ dá as execuções por marca. A semana inicial (coluna H, amarela) pode ser editada para escalonar."
+  ],
+  [
+   "Células editáveis",
+   "Fonte azul em fundo amarelo: parâmetros, tempo estimado (Plano Mestre, coluna O) e semana inicial (Cronograma, coluna H). Os demais campos do Plano Mestre podem ser editados; as visões se atualizam."
+  ],
+  [
+   "Segurança",
+   "Rodando: só observação e medição sem contato (termômetro IR), nunca pelo toque. Energizada: equipamento fora de produção, em modo manutenção, ninguém na área de risco. Parada: LOTO de energia elétrica e ar comprimido, linha drenada e despressurizada (NR-12); elétrica só por profissional habilitado, com teste de ausência de tensão (NR-10); interior do tanque só com PET (NR-33). EPI conforme FISPQ do produto."
+  ]
+ ],
+ "parametros": {
+  "horas_dia": 24,
+  "dias_semana": 7,
+  "data_inicio": "2027-01-04",
+  "fracao_ciclo": 1,
+  "obs_horas_dia": "ESTIMATIVA – confirmar o regime do setor.",
+  "obs_dias_semana": "ESTIMATIVA – confirmar.",
+  "extras": [],
+  "unidades_ciclo": []
+ },
+ "atividades": [
+  {
+   "id": "IMR-01",
+   "topico": "1. Inspeção mecânica – máquina rodando",
+   "sistema": "Manifold de distribuição LL – MD-01 (5 descidas, coletor inferior e válvulas)",
+   "atividade": "Procurar vazamento de produto no manifold. Como: Com a linha em operação, percorrer as descidas LL-Original, Neutro, Clear, Coco e Bicarbonato olhando cada união clamp, válvula e ponto de amostragem; verificar o piso sob o coletor; seguir o rastro de qualquer mancha até a origem.",
+   "padrao": "Sem gotejamento nas uniões e válvulas; piso sob o coletor sem produto.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Conter, identificar a linha e trocar a junta/clamp (PM-01 do plano tubulação TB-01).",
+   "periodicidade": "Diário",
+   "gatilho": "Calendário",
+   "intervalo_dias": 1,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (BPF – RDC 47/2013)",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 5,
+   "materiais": "Juntas clamp por bitola (cód. a levantar)",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Foto do manifold"
+  },
+  {
+   "id": "IMR-02",
+   "topico": "1. Inspeção mecânica – máquina rodando",
+   "sistema": "Manifold de distribuição LL – MD-01 (identificação das linhas)",
+   "atividade": "Verificar a identificação de cada linha de produto e o sentido de fluxo. Como: Conferir em cada descida se a etiqueta está no tubo certo, legível e com o nome do produto e a seta de fluxo, comparando com a lista de linhas (Referências).",
+   "padrao": "Etiqueta legível, no tubo correto, com nome do produto e seta de fluxo em todas as 5 descidas.",
+   "acao": "Etiqueta apagada ou faltando: refazer antes de liberar a linha (risco de troca de produto) e registrar.",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-26 / ABNT NBR 6493 – identificação de tubulações)",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 5,
+   "materiais": "Etiquetas de identificação de linha",
+   "seguranca": "Observar de fora das proteções, sem abrir proteção, tampa ou boca de visita e sem burlar emergência ou intertravamento; não tocar em partes girantes nem em carcaças – temperatura só com termômetro IR (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "NR-26; NBR 6493"
+  },
+  {
+   "id": "IER-01",
+   "topico": "2. Inspeção elétrica – máquina rodando",
+   "sistema": "Manifold de distribuição LL – MD-01 (intertravamento entre linhas)",
+   "atividade": "Testar o intertravamento que impede duas linhas de produto abertas ao mesmo tempo. Como: Em modo manutenção, abrir uma linha pelo supervisório e tentar abrir outra; repetir para as 5 linhas; conferir que o fim de curso \"fechada\" de cada válvula é exigido antes de liberar outra linha.",
+   "padrao": "O sistema não permite duas linhas abertas para o coletor; a posição no supervisório é igual à posição real.",
+   "acao": "Sem intertravamento: P1 – risco de mistura de produtos. Avisar Qualidade e Automação.",
+   "periodicidade": "Trimestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 91,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (BPF – RDC 47/2013, contaminação cruzada)",
+   "condicao": "Energizada",
+   "executante": "Eletricista",
+   "tempo_min": 30,
+   "materiais": "—",
+   "seguranca": "Equipamento fora de produção, em modo manual/manutenção pelo supervisório; ninguém na área de risco; só o executante comanda; avisar a Produção antes do teste (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "RDC 47/2013"
+  },
+  {
+   "id": "IMP-01",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Manifold de distribuição LL – MD-01 (pontos de amostragem)",
+   "atividade": "Verificar os pontos de amostragem de cada descida. Como: Com a linha parada, conferir em cada uma das 5 descidas se a tampa cega, a junta e a abraçadeira estão presentes e travadas e se há resíduo de produto.",
+   "padrao": "Tampa, junta e abraçadeira presentes e travadas; sem resíduo de produto.",
+   "acao": "Junta danificada ou ausente: trocar. Resíduo: limpar e avisar a Qualidade.",
+   "periodicidade": "Semanal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 7,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (BPF – RDC 47/2013)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 5,
+   "materiais": "Tampa cega, junta e abraçadeira clamp (bitola a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Foto do manifold"
+  },
+  {
+   "id": "IMP-02",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Manifold de distribuição LL – MD-01 (coletor e pontos mortos)",
+   "atividade": "Verificar acúmulo de produto no coletor e nas derivações sem fluxo. Como: Com a linha parada, drenada e entre trocas de produto, abrir as extremidades e tampas cegas do coletor e das derivações; olhar o interior com lanterna.",
+   "padrao": "Sem produto acumulado nem crosta nas derivações.",
+   "acao": "Acúmulo: revisar com a Qualidade o procedimento de limpeza/drenagem entre produtos; avaliar eliminar o ponto morto.",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (EHEDG – projeto higiênico; RDC 47/2013)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 20,
+   "materiais": "Juntas clamp (cód. a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "EHEDG Doc 8"
+  },
+  {
+   "id": "IMP-03",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Manifold de distribuição LL – MD-01 (suportes e guarda)",
+   "atividade": "Verificar suportes do coletor e das descidas e a guarda metálica. Como: Com a linha parada, conferir fixação dos suportes, se algum tubo força válvula ou união, e a fixação e a corrosão da guarda (perfis verdes) à frente do manifold.",
+   "padrao": "Suportes firmes, sem tubo tensionando válvulas; guarda fixa e sem corrosão.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Ajustar/acrescentar suporte; tratar corrosão.",
+   "periodicidade": "Trimestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 91,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 15,
+   "materiais": "—",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Foto do manifold"
+  }
+ ],
+ "referencias": {
+  "titulo": "Referências",
+  "subtitulo": "Normas, achados de campo (fotos de 15 e 17/12/2026) e rastreabilidade em relação ao plano da área. Manuais dos fabricantes ainda não recebidos.",
+  "secoes": [
+   {
+    "titulo": "Ativo e componentes",
+    "cabecalho": [
+     "TAG",
+     "Ativo",
+     "Componentes",
+     "Evidência"
+    ],
+    "linhas": [
+     [
+      "MD-01",
+      "Manifold de distribuição LL",
+      "5 descidas (Original, Neutro, Clear, Coco, Bicarbonato), válvulas automáticas, pontos de amostragem clamp, coletor comum, caixas de junção",
+      "Foto do manifold"
+     ]
+    ]
+   },
+   {
+    "titulo": "Linhas de produto do manifold",
+    "cabecalho": [
+     "Linha",
+     "Componentes por descida",
+     "Risco principal",
+     "Atividades"
+    ],
+    "linhas": [
+     [
+      "LL-Original",
+      "Válvula esfera automática + ponto de amostragem com clamp + união para o coletor",
+      "Mistura com outro produto se a válvula passar ou o intertravamento falhar",
+      "IMR-01, IMR-02, IER-01 do plano válvulas, IER-01, IMP-01 do plano válvulas, IMP-01"
+     ],
+     [
+      "LL-Neutro",
+      "Válvula esfera automática + ponto de amostragem com clamp + união para o coletor",
+      "Mistura com outro produto se a válvula passar ou o intertravamento falhar",
+      "IMR-01, IMR-02, IER-01 do plano válvulas, IER-01, IMP-01 do plano válvulas, IMP-01"
+     ],
+     [
+      "LL-Clear",
+      "Válvula esfera automática + ponto de amostragem com clamp + união para o coletor",
+      "Mistura com outro produto se a válvula passar ou o intertravamento falhar",
+      "IMR-01, IMR-02, IER-01 do plano válvulas, IER-01, IMP-01 do plano válvulas, IMP-01"
+     ],
+     [
+      "LL-Coco",
+      "Válvula esfera automática + ponto de amostragem com clamp + união para o coletor",
+      "Mistura com outro produto se a válvula passar ou o intertravamento falhar",
+      "IMR-01, IMR-02, IER-01 do plano válvulas, IER-01, IMP-01 do plano válvulas, IMP-01"
+     ],
+     [
+      "LL-Bicarbonato",
+      "Válvula esfera automática + ponto de amostragem com clamp + união para o coletor",
+      "Mistura com outro produto se a válvula passar ou o intertravamento falhar",
+      "IMR-01, IMR-02, IER-01 do plano válvulas, IER-01, IMP-01 do plano válvulas, IMP-01"
+     ]
+    ]
+   },
+   {
+    "titulo": "Rastreabilidade – atividades vindas do plano da área (Manipulação Lava Louças Rev. 02)",
+    "cabecalho": [
+     "ID neste plano",
+     "ID no plano da área",
+     "Atividade",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "IMR-01",
+      "IMR-09",
+      "Procurar vazamento de produto no manifold",
+      "—"
+     ],
+     [
+      "IMR-02",
+      "IMR-10",
+      "Verificar a identificação de cada linha de produto e o sentido de fluxo",
+      "—"
+     ],
+     [
+      "IER-01",
+      "IER-07",
+      "Testar o intertravamento que impede duas linhas de produto abertas ao mesmo tempo",
+      "—"
+     ],
+     [
+      "IMP-01",
+      "IMP-16",
+      "Verificar os pontos de amostragem de cada descida",
+      "—"
+     ],
+     [
+      "IMP-02",
+      "IMP-17",
+      "Verificar acúmulo de produto no coletor e nas derivações sem fluxo",
+      "—"
+     ],
+     [
+      "IMP-03",
+      "IMP-18",
+      "Verificar suportes do coletor e das descidas e a guarda metálica",
+      "—"
+     ]
+    ]
+   },
+   {
+    "titulo": "Anomalias vistas nas fotos – abrir OS corretiva (confirmar em campo)",
+    "cabecalho": [
+     "ID / prioridade",
+     "Onde",
+     "O que foi visto",
+     "Ação"
+    ],
+    "linhas": [
+     [
+      "AN-14 · P2",
+      "Piso sob o coletor do manifold (lado esquerdo)",
+      "Manchas de produto no piso",
+      "Rastrear vazamento nas uniões do coletor (IMR-01)"
+     ],
+     [
+      "AN-15 · P3",
+      "Atrás das descidas do manifold",
+      "Mangueiras pneumáticas e cabos das válvulas sem fixação, cruzando as linhas",
+      "Organizar em suporte/eletrocalha e identificar por válvula"
+     ]
+    ]
+   },
+   {
+    "titulo": "Divergências e premissas (confirmar no local ou com o fabricante)",
+    "cabecalho": null,
+    "linhas": [
+     "1. Regime de operação (24 h × 7 dias) é estimativa – ajustar na aba Parâmetros.",
+     "2. Não se sabe se existe intertravamento entre as linhas no CLP – IER-01 deste plano confirma; se não existir, é P1.",
+     "3. O quadro de receitas cita Enzimas e Air Fryer, que não aparecem nas etiquetas do manifold – confirmar por qual linha passam."
+    ]
+   }
+  ]
+ }
+}

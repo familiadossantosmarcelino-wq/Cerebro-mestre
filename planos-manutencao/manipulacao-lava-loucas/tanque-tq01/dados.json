@@ -1,0 +1,248 @@
+{
+ "titulo": "Plano de manutenção – Tanque de manipulação – TQ-01 (com agitador AG-01)",
+ "subtitulo": "Burn – Manipulação (linha Lava Louças) · Elaborado por PCM – Manutenção · Rev. 00 – 18/12/2026 (plano por equipamento, padrão sensitivo)",
+ "equipamento": "Tanque de manipulação – TQ-01 (com agitador AG-01)",
+ "leia_me": [
+  [
+   "Objetivo",
+   "Reunir numa base única, no layout do PCM para importação no Sankhya, as atividades de manutenção do equipamento Tanque de manipulação – TQ-01 (com agitador AG-01) – com periodicidade, critério, ação, executante, tempo, materiais e segurança – e gerar as visões por tópico, por periodicidade e o cronograma de 52 semanas. Faz parte do conjunto de planos por equipamento da manipulação Lava Louças."
+  ],
+  [
+   "Configuração identificada",
+   "Tanque inox de fundo cônico, com manifold de dosagem no topo, boca de visita, respiro, botão de emergência e torre sinalizadora; agitador AG-01 (eixo e pás – o motorredutor tem plano próprio); instrumentos de peso/nível/temperatura (a confirmar). Considerado atmosférico. TAGs provisórios (confirmar no cadastro)."
+  ],
+  [
+   "Abas",
+   "Parâmetros · Plano Mestre (base única e editável) · Por Tópico e Por Periodicidade (visões ligadas por fórmula) · Cronograma 52 sem · Resumo · Referências."
+  ],
+  [
+   "Tópicos",
+   "1. IMR · 2. IER · 3. IMP · 4. IEP · 5. LUB · 6. PM · 7. PEL. O pneumático entra na parte mecânica. Testes funcionais e de segurança com o equipamento energizado ficam na inspeção elétrica rodando (condição \"Energizada\"). Tópicos sem atividade ficam zerados no Resumo."
+  ],
+  [
+   "Origem – o que é do manual e o que é sugestão",
+   "Os manuais dos fabricantes NÃO foram fornecidos; nenhuma linha está como \"Manual\". \"Sugerida PCM (…)\" = atividade prevista pelo fabricante do componente, frequência proposta pelo PCM (fundo amarelo) – 0 atividade(s). \"Sugestão PCM – atividade não prevista no manual (…)\" = proposta do PCM com base em norma ou boa prática (fundo vermelho-claro) – 4 atividade(s). Ao receber os manuais, revisar e reclassificar."
+  ],
+  [
+   "Horas e ciclos → calendário",
+   "Todas as atividades estão em calendário; não há conversão de horas ou ciclos."
+  ],
+  [
+   "Tempo estimado",
+   "Minutos por execução, 1 executante, incluindo preparação e registro. Estimativa do PCM, a calibrar com as primeiras execuções."
+  ],
+  [
+   "Executante",
+   "Inspeções e preventivas por Mecânico ou Eletricista (padrão sensitivo)."
+  ],
+  [
+   "Por condição",
+   "Atividades disparadas por evento (desgaste encontrado na inspeção, falha, vazamento). Não entram no cronograma; abrir OS quando o gatilho ocorrer."
+  ],
+  [
+   "Materiais e códigos",
+   "Códigos ERP e do fabricante não levantados (\"cód. a levantar\"). Levantar na placa do equipamento e no almoxarifado."
+  ],
+  [
+   "Lubrificantes",
+   "Não há pontos de lubrificação neste equipamento."
+  ],
+  [
+   "Cronograma",
+   "Marcas: D = diária, S = 2 a 7 dias, X = maior que 7 dias. A coluna BJ dá as execuções por marca. A semana inicial (coluna H, amarela) pode ser editada para escalonar."
+  ],
+  [
+   "Células editáveis",
+   "Fonte azul em fundo amarelo: parâmetros, tempo estimado (Plano Mestre, coluna O) e semana inicial (Cronograma, coluna H). Os demais campos do Plano Mestre podem ser editados; as visões se atualizam."
+  ],
+  [
+   "Segurança",
+   "Rodando: só observação e medição sem contato (termômetro IR), nunca pelo toque. Energizada: equipamento fora de produção, em modo manutenção, ninguém na área de risco. Parada: LOTO de energia elétrica e ar comprimido, linha drenada e despressurizada (NR-12); elétrica só por profissional habilitado, com teste de ausência de tensão (NR-10); interior do tanque só com PET (NR-33). EPI conforme FISPQ do produto."
+  ]
+ ],
+ "parametros": {
+  "horas_dia": 24,
+  "dias_semana": 7,
+  "data_inicio": "2027-01-04",
+  "fracao_ciclo": 1,
+  "obs_horas_dia": "ESTIMATIVA – confirmar o regime do setor.",
+  "obs_dias_semana": "ESTIMATIVA – confirmar.",
+  "extras": [],
+  "unidades_ciclo": []
+ },
+ "atividades": [
+  {
+   "id": "IER-01",
+   "topico": "2. Inspeção elétrica – máquina rodando",
+   "sistema": "Tanque TQ-01 – botão de emergência e torre sinalizadora",
+   "atividade": "Testar a parada de emergência do tanque. Como: Com o tanque fora de produção e o agitador e a bomba em teste, acionar o botão de emergência; observar a parada de agitador, bomba e válvulas e a sinalização; tentar partir sem rearmar; rearmar e registrar.",
+   "padrao": "Parada imediata de agitador, bomba e válvulas; nada parte sem rearme manual; torre sinaliza a emergência.",
+   "acao": "Dispositivo que não para: o tanque NÃO volta a operar; P1 e comunicar supervisão/SST.",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (NR-12 – dispositivos de parada de emergência)",
+   "condicao": "Energizada",
+   "executante": "Eletricista",
+   "tempo_min": 10,
+   "materiais": "—",
+   "seguranca": "Equipamento fora de produção, em modo manual/manutenção pelo supervisório; ninguém na área de risco; só o executante comanda; avisar a Produção antes do teste (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "NR-12; Foto 7"
+  },
+  {
+   "id": "IMP-01",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Tanque TQ-01 – interior e agitador AG-01 (pás e eixo)",
+   "atividade": "Inspecionar o interior do tanque e o agitador. Como: Com o tanque drenado, lavado, ventilado e liberado por PET (espaço confinado), inspecionar soldas e costado procurando pites, trincas, incrustação e pontos que a limpeza não alcança; verificar fixação e trincas das pás e do cubo do agitador; fotografar.",
+   "padrao": "Sem pite nem trinca; pás e cubo firmes; superfície visualmente limpa, sem incrustação.",
+   "acao": "Fora do padrão: OS e avaliação da Qualidade antes de liberar o tanque.",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (BPF – RDC 47/2013)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 90,
+   "materiais": "—",
+   "seguranca": "LOTO de agitador, bomba e todas as entradas de produto/ar do tanque; tanque drenado, lavado e ventilado; entrada só com PET, vigia e medição de atmosfera (NR-33). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "RDC 47/2013; NR-33"
+  },
+  {
+   "id": "IMP-02",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Tanque TQ-01 – topo (bocais, boca de visita, junta da tampa e respiro)",
+   "atividade": "Inspecionar o topo do tanque e o manifold de dosagem. Como: Com o tanque fora de produção e o acesso ao tampo seguro (guarda-corpo), verificar corrosão dos bocais, junta da boca de visita (cortes, ressecamento), fecho da tampa e respiro livre; retirar qualquer objeto solto do tampo.",
+   "padrao": "Bocais sem corrosão; junta íntegra e elástica; tampa fechando bem; respiro livre; nada solto sobre o tampo.",
+   "acao": "Junta danificada: trocar. Material sobre o tampo: retirar e registrar (5S).",
+   "periodicidade": "Mensal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 30,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (BPF – RDC 47/2013)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 15,
+   "materiais": "Junta da boca de visita (cód. a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Foto 7"
+  },
+  {
+   "id": "IEP-01",
+   "topico": "4. Inspeção elétrica – máquina parada",
+   "sistema": "Tanque TQ-01 – instrumentos (balança/células de carga, nível, temperatura)",
+   "atividade": "Calibrar os instrumentos do tanque. Como: Com o tanque vazio, aplicar pesos padrão ou calibrador rastreável em cada instrumento; registrar leitura antes e depois do ajuste e emitir certificado.",
+   "padrao": "Erro dentro da tolerância do processo definida pela Qualidade; certificado rastreável arquivado.",
+   "acao": "Fora da tolerância: ajustar ou trocar e avisar a Qualidade (lotes desde a última calibração).",
+   "periodicidade": "Anual",
+   "gatilho": "Calendário",
+   "intervalo_dias": 364,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (BPF – RDC 47/2013, calibração)",
+   "condicao": "Parada",
+   "executante": "Eletricista",
+   "tempo_min": 120,
+   "materiais": "Pesos padrão / calibrador",
+   "seguranca": "Desenergizar, bloquear e etiquetar (LOTO) e testar ausência de tensão; somente profissional habilitado e autorizado (NR-10); atenção a capacitores do inversor da bomba.",
+   "ref": "RDC 47/2013"
+  }
+ ],
+ "referencias": {
+  "titulo": "Referências",
+  "subtitulo": "Normas, achados de campo (fotos de 15 e 17/12/2026) e rastreabilidade em relação ao plano da área. Manuais dos fabricantes ainda não recebidos.",
+  "secoes": [
+   {
+    "titulo": "Ativo e componentes",
+    "cabecalho": [
+     "TAG",
+     "Ativo",
+     "Componentes",
+     "Evidência"
+    ],
+    "linhas": [
+     [
+      "TQ-01",
+      "Tanque de manipulação inox, fundo cônico",
+      "Manifold de dosagem, boca de visita, respiro, emergência",
+      "Foto 7; vídeo"
+     ],
+     [
+      "AG-01",
+      "Agitador – motorredutor",
+      "Motor, redutor, vedação do eixo, pás",
+      "Vídeo"
+     ]
+    ]
+   },
+   {
+    "titulo": "Rastreabilidade – atividades vindas do plano da área (Manipulação Lava Louças Rev. 02)",
+    "cabecalho": [
+     "ID neste plano",
+     "ID no plano da área",
+     "Atividade",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "IER-01",
+      "IER-04",
+      "Testar a parada de emergência do tanque",
+      "—"
+     ],
+     [
+      "IMP-01",
+      "IMP-10",
+      "Inspecionar o interior do tanque e o agitador",
+      "—"
+     ],
+     [
+      "IMP-02",
+      "IMP-11",
+      "Inspecionar o topo do tanque e o manifold de dosagem",
+      "—"
+     ],
+     [
+      "IEP-01",
+      "IEP-04",
+      "Calibrar os instrumentos do tanque",
+      "—"
+     ]
+    ]
+   },
+   {
+    "titulo": "Anomalias vistas nas fotos – abrir OS corretiva (confirmar em campo)",
+    "cabecalho": [
+     "ID / prioridade",
+     "Onde",
+     "O que foi visto",
+     "Ação"
+    ],
+    "linhas": [
+     [
+      "AN-04 · P1",
+      "Tampo do tanque",
+      "Papel toalha junto ao botão de emergência",
+      "5S: nada solto sobre o tampo"
+     ],
+     [
+      "AN-10 · P2",
+      "Bocais do topo do tanque",
+      "Pites e manchas marrons",
+      "Inspecionar de perto; trocar trechos com pite; passivar"
+     ]
+    ]
+   },
+   {
+    "titulo": "Divergências e premissas (confirmar no local ou com o fabricante)",
+    "cabecalho": null,
+    "linhas": [
+     "1. Regime de operação (24 h × 7 dias) é estimativa – ajustar na aba Parâmetros.",
+     "2. Tanque considerado atmosférico; se houver pressão de projeto, incluir NR-13.",
+     "3. Instrumentos existentes (balança, nível, temperatura) a confirmar.",
+     "4. Entrada no tanque (IMP-01 deste plano) só com PET de espaço confinado (NR-33)."
+    ]
+   }
+  ]
+ }
+}

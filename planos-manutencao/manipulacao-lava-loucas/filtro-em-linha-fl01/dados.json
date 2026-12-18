@@ -1,0 +1,229 @@
+{
+ "titulo": "Plano de manutenção – Filtro em linha sanitário – FL-01",
+ "subtitulo": "Burn – Manipulação (linha Lava Louças) · Elaborado por PCM – Manutenção · Rev. 00 – 18/12/2026 (plano por equipamento, padrão sensitivo)",
+ "equipamento": "Filtro em linha sanitário – FL-01",
+ "leia_me": [
+  [
+   "Objetivo",
+   "Reunir numa base única, no layout do PCM para importação no Sankhya, as atividades de manutenção do equipamento Filtro em linha sanitário – FL-01 – com periodicidade, critério, ação, executante, tempo, materiais e segurança – e gerar as visões por tópico, por periodicidade e o cronograma de 52 semanas. Faz parte do conjunto de planos por equipamento da manipulação Lava Louças."
+  ],
+  [
+   "Configuração identificada",
+   "Filtro em linha sanitário com cesto/tela, tampa transparente, junta e abraçadeira, na descarga da bomba (junto à V3). TAGs provisórios (confirmar no cadastro)."
+  ],
+  [
+   "Abas",
+   "Parâmetros · Plano Mestre (base única e editável) · Por Tópico e Por Periodicidade (visões ligadas por fórmula) · Cronograma 52 sem · Resumo · Referências."
+  ],
+  [
+   "Tópicos",
+   "1. IMR · 2. IER · 3. IMP · 4. IEP · 5. LUB · 6. PM · 7. PEL. O pneumático entra na parte mecânica. Testes funcionais e de segurança com o equipamento energizado ficam na inspeção elétrica rodando (condição \"Energizada\"). Tópicos sem atividade ficam zerados no Resumo."
+  ],
+  [
+   "Origem – o que é do manual e o que é sugestão",
+   "Os manuais dos fabricantes NÃO foram fornecidos; nenhuma linha está como \"Manual\". \"Sugerida PCM (…)\" = atividade prevista pelo fabricante do componente, frequência proposta pelo PCM (fundo amarelo) – 0 atividade(s). \"Sugestão PCM – atividade não prevista no manual (…)\" = proposta do PCM com base em norma ou boa prática (fundo vermelho-claro) – 3 atividade(s). Ao receber os manuais, revisar e reclassificar."
+  ],
+  [
+   "Horas e ciclos → calendário",
+   "A limpeza do cesto está em ciclos (1 lote), convertida pelos lotes por dia da aba Parâmetros (estimativa – confirmar). As demais atividades estão em calendário."
+  ],
+  [
+   "Tempo estimado",
+   "Minutos por execução, 1 executante, incluindo preparação e registro. Estimativa do PCM, a calibrar com as primeiras execuções."
+  ],
+  [
+   "Executante",
+   "Inspeções e preventivas por Mecânico ou Eletricista (padrão sensitivo). A limpeza do cesto a cada lote fica com o Operador, por ser rotina do processo."
+  ],
+  [
+   "Por condição",
+   "Atividades disparadas por evento (desgaste encontrado na inspeção, falha, vazamento). Não entram no cronograma; abrir OS quando o gatilho ocorrer."
+  ],
+  [
+   "Materiais e códigos",
+   "Códigos ERP e do fabricante não levantados (\"cód. a levantar\"). Levantar na placa do equipamento e no almoxarifado."
+  ],
+  [
+   "Lubrificantes",
+   "Não há pontos de lubrificação neste equipamento."
+  ],
+  [
+   "Cronograma",
+   "Marcas: D = diária, S = 2 a 7 dias, X = maior que 7 dias. A coluna BJ dá as execuções por marca. A semana inicial (coluna H, amarela) pode ser editada para escalonar."
+  ],
+  [
+   "Células editáveis",
+   "Fonte azul em fundo amarelo: parâmetros, tempo estimado (Plano Mestre, coluna O) e semana inicial (Cronograma, coluna H). Os demais campos do Plano Mestre podem ser editados; as visões se atualizam."
+  ],
+  [
+   "Segurança",
+   "Rodando: só observação e medição sem contato (termômetro IR), nunca pelo toque. Energizada: equipamento fora de produção, em modo manutenção, ninguém na área de risco. Parada: LOTO de energia elétrica e ar comprimido, linha drenada e despressurizada (NR-12); elétrica só por profissional habilitado, com teste de ausência de tensão (NR-10); interior do tanque só com PET (NR-33). EPI conforme FISPQ do produto."
+  ]
+ ],
+ "parametros": {
+  "horas_dia": 24,
+  "dias_semana": 7,
+  "data_inicio": "2027-01-04",
+  "fracao_ciclo": 1,
+  "obs_horas_dia": "ESTIMATIVA – confirmar o regime do setor.",
+  "obs_dias_semana": "ESTIMATIVA – confirmar.",
+  "extras": [
+   {
+    "nome": "Lotes por dia (média)",
+    "valor": 4,
+    "obs": "ESTIMATIVA – confirmar com a Produção.",
+    "entrada": true
+   },
+   {
+    "nome": "Lotes por hora (ciclos de lote)",
+    "valor": "=B13/B7",
+    "obs": "Calculado – base dos itens contados por lote.",
+    "entrada": false
+   }
+  ],
+  "unidades_ciclo": [
+   {
+    "gatilho": "Ciclos lote",
+    "parametro": "Lotes por hora (ciclos de lote)",
+    "valor_por_hora": 0.16666666666666666
+   }
+  ]
+ },
+ "atividades": [
+  {
+   "id": "IMP-01",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Filtro em linha – FL-01 (cesto/tela)",
+   "atividade": "Limpar o cesto e inspecionar a tela do filtro. Como: Com a linha parada, drenada e despressurizada, soltar a abraçadeira, retirar a tampa e o cesto; lavar o cesto; olhar a tela contra a luz procurando rasgo, furo ou solda rompida; anotar o que ficou retido; recolocar com junta íntegra.",
+   "padrao": "Tela sem rasgo, furo ou solda rompida; junta da tampa íntegra; tampa fechada e abraçadeira travada.",
+   "acao": "Tela danificada: trocar antes de voltar a operar (risco de partícula no produto). Retido anormal (metal, borracha): avisar Qualidade e abrir OS.",
+   "periodicidade": "6 h (1 ciclo – lote)",
+   "gatilho": "Ciclos lote",
+   "intervalo_dias": null,
+   "intervalo_uso": 1,
+   "origem": "Sugestão PCM – atividade não prevista no manual (BPF – RDC 47/2013)",
+   "condicao": "Parada",
+   "executante": "Operador",
+   "tempo_min": 15,
+   "materiais": "Cesto/tela reserva (cód. a levantar); junta da tampa",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Foto 1"
+  },
+  {
+   "id": "IMP-02",
+   "topico": "3. Inspeção mecânica – máquina parada",
+   "sistema": "Filtro em linha – FL-01 (tampa transparente)",
+   "atividade": "Inspecionar a tampa transparente do filtro. Como: Com a tampa retirada (IMP-01) ou com a linha parada, olhar a tampa contra a luz procurando trinca, microfissura (crazing) e opacidade, principalmente junto à rosca/aba de fixação.",
+   "padrao": "Sem trinca nem microfissura; transparência suficiente para ver o cesto.",
+   "acao": "Qualquer trinca: trocar a tampa. Confirmar com o fornecedor a compatibilidade química do material.",
+   "periodicidade": "Semanal",
+   "gatilho": "Calendário",
+   "intervalo_dias": 7,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 2,
+   "materiais": "Tampa transparente reserva (cód. a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Foto 1"
+  },
+  {
+   "sistema": "Filtro em linha – junta da tampa e cesto",
+   "atividade": "Trocar a junta da tampa do filtro. Como: Com a linha bloqueada, drenada e despressurizada, abrir o filtro, retirar a junta da tampa, limpar a sede e instalar junta nova do material especificado; fechar e testar sem vazamento.",
+   "padrao": "Junta nova de material compatível com produto e limpeza (EPDM/FKM/silicone); sem vazamento no teste.",
+   "acao": "Registrar a troca e o estado da junta retirada; cesto danificado: trocar (cesto reserva).",
+   "periodicidade": "Semestral",
+   "gatilho": "Calendário",
+   "intervalo_dias": 182,
+   "intervalo_uso": null,
+   "origem": "Sugestão PCM – atividade não prevista no manual (EHEDG Doc 48)",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 15,
+   "materiais": "Junta da tampa e cesto reserva (cód. a levantar)",
+   "seguranca": "LOTO na chave do motor e na válvula de ar de comando (cadeado e etiqueta); linha drenada, despressurizada e lavada; testar energia zero antes de abrir (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "EHEDG Doc 48; ISO 2852/DIN 32676",
+   "id": "PM-01",
+   "topico": "6. Preventiva mecânica – máquina parada"
+  }
+ ],
+ "referencias": {
+  "titulo": "Referências",
+  "subtitulo": "Normas, achados de campo (fotos de 15 e 17/12/2026) e rastreabilidade em relação ao plano da área. Manuais dos fabricantes ainda não recebidos.",
+  "secoes": [
+   {
+    "titulo": "Ativo e componentes",
+    "cabecalho": [
+     "TAG",
+     "Ativo",
+     "Componentes",
+     "Evidência"
+    ],
+    "linhas": [
+     [
+      "FL-01",
+      "Filtro em linha sanitário com tampa transparente",
+      "Cesto/tela, tampa, junta, abraçadeira",
+      "Foto 1"
+     ]
+    ]
+   },
+   {
+    "titulo": "Rastreabilidade – atividades vindas do plano da área (Manipulação Lava Louças Rev. 02)",
+    "cabecalho": [
+     "ID neste plano",
+     "ID no plano da área",
+     "Atividade",
+     "Observação"
+    ],
+    "linhas": [
+     [
+      "IMP-01",
+      "IMP-01",
+      "Limpar o cesto e inspecionar a tela do filtro",
+      "—"
+     ],
+     [
+      "IMP-02",
+      "IMP-02",
+      "Inspecionar a tampa transparente do filtro",
+      "—"
+     ],
+     [
+      "PM-01",
+      "nova",
+      "Trocar a junta da tampa do filtro",
+      "Atividade nova do plano por equipamento"
+     ]
+    ]
+   },
+   {
+    "titulo": "Anomalias vistas nas fotos – abrir OS corretiva (confirmar em campo)",
+    "cabecalho": [
+     "ID / prioridade",
+     "Onde",
+     "O que foi visto",
+     "Ação"
+    ],
+    "linhas": [
+     [
+      "AN-08 · P2",
+      "Filtro em linha",
+      "Material retido; tampa com aspecto riscado",
+      "Limpar e inspecionar tela e tampa"
+     ]
+    ]
+   },
+   {
+    "titulo": "Divergências e premissas (confirmar no local ou com o fabricante)",
+    "cabecalho": null,
+    "linhas": [
+     "1. Regime de operação (24 h × 7 dias) é estimativa – ajustar na aba Parâmetros.",
+     "2. Material da tampa transparente (acrílico?) não confirmado: confirmar a compatibilidade química com o fornecedor.",
+     "3. Limpeza do cesto a cada lote (IMP-01) é rotina do Operador; lotes por dia são estimativa (aba Parâmetros)."
+    ]
+   }
+  ]
+ }
+}
