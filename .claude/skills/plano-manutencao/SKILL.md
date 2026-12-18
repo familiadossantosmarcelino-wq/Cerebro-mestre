@@ -9,6 +9,16 @@ Todo plano de manutenção sai neste layout, gerado por
 `ferramentas/plano-manutencao/gerar_plano.py` a partir de um `dados.json`.
 Não montar planilha "na mão" nem mudar a estrutura sem o usuário pedir.
 
+**Por que o layout é fixo:** o plano é importado no ERP Sankhya. Não acrescentar, remover,
+renomear nem reordenar abas ou colunas do Plano Mestre sem pedido expresso do usuário.
+Folhas de rota de campo (ex.: modelo "SENSITIVA RAUMAK": uma aba por condição/especialidade,
+colunas O que fazer / Como / Padrão / Rodando-Parado / Tempo / Pessoas / Frequência) servem só
+como referência de conteúdo e redação, não de layout. Ao aproveitar uma delas:
+"O que fazer" + "Como" → coluna D (Atividade); "Padrão" → E; "Rodando/Parado" → M;
+tempo → O (se mais de 1 pessoa, citar no texto e somar o esforço: min × pessoas);
+frequência → G/H/I, uma por linha (nunca herdar frequência de célula mesclada).
+Não copiar métodos de toque em painel/carcaça como inspeção rodando: trocar por termômetro IR.
+
 Exemplo completo: `planos-manutencao/manipulacao-lava-loucas/dados.json` →
 `Plano_Manutencao_Manipulacao_LavaLoucas.xlsx`.
 
