@@ -331,6 +331,113 @@
  "referencias_fonte": "Manual MGA VET S1000 Classe 300 – Rev.08 (27/07/2024).",
  "referencias": [
   {
+   "titulo": "Peças do registro – lista de materiais e vista explodida (Manual S1000 Figura 3)",
+   "colunas": [
+    "Pos.",
+    "Peça",
+    "Quando troca",
+    "Atividades"
+   ],
+   "linhas": [
+    [
+     "A",
+     "Corpo",
+     "Poro, trinca ou corrosão: troca do registro",
+     "IMP-03, PM-02"
+    ],
+    [
+     "B",
+     "Tampa (2) – lado da conexão; BW/SW fica soldada na linha",
+     "Junto com o corpo",
+     "IMP-03, PM-02"
+    ],
+    [
+     "C",
+     "Esfera",
+     "Riscada ou com pite: troca do registro",
+     "PM-01, PM-02"
+    ],
+    [
+     "D",
+     "Haste",
+     "Empenada ou com desgaste na chaveta",
+     "PM-01"
+    ],
+    [
+     "E",
+     "Sede de vedação da esfera (2) – KIT",
+     "Toda desmontagem; passagem com o registro fechado",
+     "IMP-06, PM-01"
+    ],
+    [
+     "F",
+     "Anel de vedação da tampa (2) – KIT",
+     "Toda desmontagem; vazamento na união corpo/tampa",
+     "IMP-03, PM-01"
+    ],
+    [
+     "G",
+     "Anel de vedação da haste (2) – KIT",
+     "Toda desmontagem; vazamento pela haste",
+     "IMP-02, PM-01"
+    ],
+    [
+     "H",
+     "Alavanca",
+     "Torta, quebrada ou faltando",
+     "IMP-05"
+    ],
+    [
+     "I",
+     "Preme-gaxeta",
+     "Danificada na desmontagem",
+     "IMP-02, PM-01"
+    ],
+    [
+     "J",
+     "Parafuso corpo/tampa",
+     "Oxidado ou com rosca danificada",
+     "IMP-03"
+    ],
+    [
+     "K",
+     "Arruela de pressão",
+     "Junto com o parafuso",
+     "IMP-03"
+    ],
+    [
+     "L",
+     "Porca",
+     "Junto com o parafuso",
+     "IMP-03"
+    ],
+    [
+     "M",
+     "Mola prato (2)",
+     "Achatada ou quebrada",
+     "IMP-02, PM-01"
+    ],
+    [
+     "N",
+     "Porca de fixação do castelo (2)",
+     "Danificada",
+     "IMP-02, PM-01"
+    ],
+    [
+     "O",
+     "Adaptador para tubo (fixação da alavanca)",
+     "Danificado ou com folga",
+     "IMP-05"
+    ],
+    [
+     "Kit",
+     "E + F + G (vedações)",
+     "Código não consta no manual: pedir à MGA com diâmetro + código de rastreabilidade",
+     "PM-01"
+    ]
+   ]
+  },
+  {
    "titulo": "Torques por bitola – Manual S1000 Tabelas 2, 3 e 4 (N·m)",
    "colunas": [
     "Bitola (PP = plena / PR = reduzida)",
