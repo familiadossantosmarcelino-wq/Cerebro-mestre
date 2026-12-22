@@ -1,9 +1,13 @@
 ---
 name: plano-manutencao
-description: Monta planos de manutenção preventiva/preditiva em Excel no layout padrão do PCM (8 abas – Leia-me, Parâmetros, Plano Mestre, Por Tópico, Por Periodicidade, Cronograma 52 sem, Resumo, Referências). Use SEMPRE que o usuário pedir plano de manutenção, plano preventivo, plano de inspeção, lubrificação ou cronograma de manutenção de qualquer equipamento, a partir de manuais, catálogos, fotos ou vídeos.
+description: Revisa os planos de manutenção ANTIGOS feitos em dados.json (layout PCM de 8 abas, gerador ferramentas/plano-manutencao/gerar_plano.py) e guarda os padrões de redação do PCM (Atividade "Como:", ação NC, segurança, termômetro IR). Para plano NOVO de qualquer ativo, usar a skill plano-manutencao-maquina.
 ---
 
 # Plano de manutenção – layout padrão do PCM
+
+> **Plano novo:** usar a skill `plano-manutencao-maquina` (padrão desde 22/12/2026).
+> Esta skill fica para revisar os planos antigos em `dados.json` e como guia dos
+> padrões de redação (Atividade "Como:", ação NC, segurança, IR), que valem para as duas.
 
 Todo plano de manutenção sai neste layout, gerado por
 `ferramentas/plano-manutencao/gerar_plano.py` a partir de um `dados.json`.
