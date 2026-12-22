@@ -1,0 +1,556 @@
+{
+ "maquina": {
+  "nome": "Registros manuais de esfera MGA VET S1000 – Manipulação Lava Louças",
+  "fabricante": "MGA Válvulas",
+  "empresa": "Burn",
+  "linha": "Manipulação – linha Lava Louças",
+  "elaborado_por": "PCM – Manutenção",
+  "revisao": "Rev. 00"
+ },
+ "regime": {
+  "horas_dia": 24,
+  "dias_semana": 7,
+  "fracao_efetiva": 1,
+  "data_inicio": "2027-01-04",
+  "obs": "Premissa a confirmar (mesmo regime dos demais planos da área)."
+ },
+ "leia_me": {
+  "objetivo": "Reunir as atividades de manutenção dos registros manuais (válvulas de esfera com alavanca) da manipulação Lava Louças previstas no Manual de instalação, manutenção e armazenagem MGA VET S1000 Classe 300 (Rev.08 – 27/07/2024), com sugestões do PCM onde o manual é omisso.",
+  "configuracao": "Premissa: os registros manuais da linha são MGA VET S1000 Cl.300 (esfera tripartida inox, alavanca ¼ de volta), o mesmo modelo das válvulas automáticas – confirmar a gravação no corpo de cada um. Bitola, conexão (rosca, BW, SW ou clamp), passagem (PP/PR) e quantidade a levantar no inventário. O DBA (retorno por mola) só se aplica se instalado. Cada atividade vale para CADA registro.",
+  "materiais": "O manual não traz códigos de peças. Kit de vedações, alavanca e registro completo: pedir à MGA informando diâmetro e código de rastreabilidade gravado no corpo (Manual item 9).",
+  "lubrificantes": "A MGA fornece o registro lubrificado com óleo de palma ou de coco – verificar compatibilidade com o produto; na montagem usar lubrificante compatível com o processo (Manual itens 5 e 8.2). Não há lubrificação periódica no manual.",
+  "seguranca": "Rodando: só observação, sem manobrar o registro sem autorização da Produção. Manobra: com autorização, sem extensão na alavanca. Parada: linha bloqueada, drenada e despressurizada; fluido inflamável ou tóxico – abrir a 45° antes de soltar o corpo (Manual item 5). EPI conforme FISPQ do produto. Registro com passagem não serve como ponto de bloqueio (LOTO).",
+  "extras": [
+   [
+    "Torques por bitola",
+    "Gaxeta (Tabela 2) e parafusos corpo/tampa (Tabela 3) dependem da bitola, da passagem e da classe do parafuso – ver aba Referências. Valores citados nas atividades são da 2\" PP."
+   ],
+   [
+    "Trimestral ou 1000 ciclos",
+    "O manual pede a gaxeta e a inspeção \"trimestral ou a cada 1000 ciclos\". Registro manual raramente passa de 1000 manobras em 3 meses; vale o trimestral."
+   ],
+   [
+    "Padrão de redação",
+    "Atividade \"O que fazer. Como: …\"; ação de NC padronizada (TAG, evidência, OS; P1 ou D-6 da próxima preventiva)."
+   ]
+  ]
+ },
+ "atividades": [
+  {
+   "chave": "vazamento",
+   "topico": "IMR",
+   "sistema": "Registro – corpo, haste, união corpo/tampa e conexões",
+   "atividade": "Verificar vazamento de produto no registro. Como: Com a linha em operação, olhar as duas uniões corpo/tampa, a haste logo abaixo da alavanca e as conexões com a tubulação (rosca, solda ou clamp); verificar o piso e a tubulação sob o registro.",
+   "padrao": "Sem gotejamento no corpo, na haste, nas uniões e nas conexões; sem produto seco escorrido.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Haste pingando: antecipar o reaperto da gaxeta ({gaxeta}). União corpo/tampa: antecipar a inspeção e reaperto ({corpo}). Persistindo após o reaperto: troca das vedações ({vedacoes}).",
+   "periodicidade": "Semanal",
+   "origem": "sugestao",
+   "origem_detalhe": "BPF – RDC 47/2013; complementa a inspeção trimestral do item 6.2",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 2,
+   "materiais": "—",
+   "seguranca": "Observar com a linha em operação, sem tocar em partes quentes ou em movimento; sem manobrar o registro sem autorização da Produção (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual S1000 item 6.2"
+  },
+  {
+   "chave": "onoff",
+   "topico": "IMR",
+   "sistema": "Registro – posição de operação",
+   "atividade": "Verificar se os registros estão totalmente abertos ou totalmente fechados. Como: Percorrer os registros da linha e conferir a posição da alavanca: paralela à tubulação = aberto; perpendicular = fechado. Registro em posição intermediária indica uso para regular vazão.",
+   "padrao": "Alavanca a 0° (aberto) ou 90° (fechado), conforme o processo; nenhum registro em posição intermediária.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Registro estrangulando vazão: avisar Processo/Produção – o registro de esfera é on/off e a posição intermediária desgasta as sedes (Manual item 7, Figura 2). Se precisar regular, instalar válvula de regulagem.",
+   "periodicidade": "Semanal",
+   "origem": "frequencia_sugerida",
+   "origem_detalhe": "item 7 e Figura 2 – só on/off, sem frequência de verificação",
+   "condicao": "Rodando",
+   "executante": "Mecânico",
+   "tempo_min": 2,
+   "materiais": "—",
+   "seguranca": "Observar com a linha em operação, sem tocar em partes quentes ou em movimento; sem manobrar o registro sem autorização da Produção (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual S1000 item 7; Figura 2"
+  },
+  {
+   "chave": "ciclagem",
+   "topico": "IMP",
+   "sistema": "Registro – esfera e sedes (anti-travamento)",
+   "atividade": "Manobrar os registros para evitar travamento. Como: Com autorização da Produção, girar a alavanca ¼ de volta e fazer 2 ciclos completos de abertura e fechamento (horário fecha, anti-horário abre), inclusive nos registros que ficam sempre na mesma posição e nos reservas do almoxarifado; deixar na posição original e registrar os TAGs.",
+   "padrao": "2 ciclos completos por registro; giro sem travamento e sem esforço anormal; registro devolvido à posição de processo.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Duro ou travado: não forçar com extensão; programar a troca das vedações ({vedacoes}).",
+   "periodicidade": "Quinzenal",
+   "origem": "manual",
+   "origem_detalhe": "6.1 – rotina quinzenal, 2 ciclos completos, inclusive em estoque, quando a manobra for permitida",
+   "condicao": "Parada",
+   "executante": "Operador",
+   "tempo_min": 2,
+   "materiais": "—",
+   "seguranca": "Manobrar só com autorização da Produção e com a linha sem produção ou em condição que permita abrir/fechar; avisar antes; não usar extensão (\"cano\") na alavanca (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual S1000 item 6.1; item 7"
+  },
+  {
+   "chave": "gaxeta",
+   "topico": "IMP",
+   "sistema": "Registro – gaxeta da haste (preme-gaxeta e molas prato)",
+   "atividade": "Reapertar a porca da preme-gaxeta. Como: Com a linha parada e despressurizada, apertar a porca com torquímetro até o torque da Tabela 2 para a bitola do registro (2\" PP: 10–15 N·m – ver Referências); não passar do torque – aperto excessivo deixa a alavanca dura e desgasta as vedações. Fazer a cada 3 meses ou 1000 manobras, o que vier primeiro.",
+   "padrao": "Porca no torque da Tabela 2 da bitola; haste sem vazamento; alavanca gira sem esforço anormal após o reaperto.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Vazamento pela haste persiste no torque máximo: trocar as vedações ({vedacoes}).",
+   "periodicidade": "Trimestral",
+   "origem": "manual",
+   "origem_detalhe": "6.2 – trimestral ou a cada 1000 ciclos; torque na Tabela 2",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 5,
+   "materiais": "Torquímetro 2–50 N·m; chave da porca da preme-gaxeta",
+   "seguranca": "Linha bloqueada, drenada e despressurizada (LOTO do trecho, conferir manômetro zerado); com fluido inflamável ou tóxico, abrir o registro a 45° para aliviar o fluido preso na cavidade da esfera antes de soltar o corpo (Manual item 5); manutenção em local limpo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual S1000 item 6.2; Tabela 2"
+  },
+  {
+   "chave": "corpo",
+   "topico": "IMP",
+   "sistema": "Registro – corpo, tampas e parafusos corpo/tampa",
+   "atividade": "Inspecionar corpo e tampas e reapertar os parafusos se houver vazamento. Como: Com a linha parada e despressurizada, inspecionar poros e trincas no corpo e nas tampas, vazamento pela haste, pela união corpo/tampa e pelas conexões; havendo vazamento na união, reapertar os parafusos em \"X\" com torquímetro no torque da Tabela 3 para a bitola e a classe do parafuso (2\" PP: 26 N·m B8/B8M) – só o necessário.",
+   "padrao": "Sem poros, trincas nem vazamento; parafusos presentes, sem oxidação, no torque da Tabela 3.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Poro ou trinca: substituir o registro ({substituir}). Vazamento persiste após o reaperto: trocar as vedações ({vedacoes}).",
+   "periodicidade": "Trimestral",
+   "origem": "manual",
+   "origem_detalhe": "6.2 – trimestral ou a cada 1000 ciclos; torque na Tabela 3",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 10,
+   "materiais": "Torquímetro 2–100 N·m; parafusos B8/B8M de reserva (medida a levantar)",
+   "seguranca": "Linha bloqueada, drenada e despressurizada (LOTO do trecho, conferir manômetro zerado); com fluido inflamável ou tóxico, abrir o registro a 45° para aliviar o fluido preso na cavidade da esfera antes de soltar o corpo (Manual item 5); manutenção em local limpo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual S1000 item 6.2; Tabela 3"
+  },
+  {
+   "chave": "dba",
+   "topico": "IMP",
+   "sistema": "Registro com dispositivo de bloqueio automático (DBA) – se instalado",
+   "atividade": "Testar o retorno do DBA e ajustar a mola se não fechar. Como: Abrir o registro pela alavanca e soltar: o dispositivo deve levá-lo à posição inicial e vedar. Se não fechar: desrosquear o tubo de acionamento (1), soltar a contraporca (2), apertar ½ volta a porca de aperto (3), remontar e testar; repetir até fechar.",
+   "padrao": "Retorna sozinho à posição inicial ao soltar a alavanca; sem vazamento com o registro fechado; abre totalmente (mola não pode limitar a abertura).",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Não fecha mesmo após o ajuste, ou a mola passa a limitar a abertura: avaliar o registro inteiro ({vedacoes}).",
+   "periodicidade": "Trimestral",
+   "origem": "frequencia_sugerida",
+   "origem_detalhe": "6.3 – manda observar o fechamento, sem frequência; adotado junto com o 6.2",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 10,
+   "materiais": "—",
+   "seguranca": "Manobrar só com autorização da Produção e com a linha sem produção ou em condição que permita abrir/fechar; avisar antes; não usar extensão (\"cano\") na alavanca (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual S1000 item 6.3"
+  },
+  {
+   "chave": "alavanca",
+   "topico": "IMP",
+   "sistema": "Registro – alavanca e porca de fixação",
+   "atividade": "Verificar a alavanca. Como: Conferir se a alavanca está presente, reta, presa pela porca, com a capa plástica e se indica a posição real da esfera (alinhada com o furo).",
+   "padrao": "Alavanca presente, firme, sem folga e alinhada com a posição da esfera; capa íntegra.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Alavanca solta: reapertar a porca. Torta, quebrada ou faltando: trocar (cód. a levantar com a MGA).",
+   "periodicidade": "Trimestral",
+   "origem": "sugestao",
+   "origem_detalhe": "alavanca desalinhada leva a erro de manobra e a bloqueio (LOTO) falso",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 3,
+   "materiais": "Alavanca (H) da bitola – cód. a levantar com a MGA",
+   "seguranca": "Manobrar só com autorização da Produção e com a linha sem produção ou em condição que permita abrir/fechar; avisar antes; não usar extensão (\"cano\") na alavanca (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual S1000 Figura 3 / Tabela 4 – lista de materiais"
+  },
+  {
+   "chave": "estanqueidade",
+   "topico": "IMP",
+   "sistema": "Registro de bloqueio – estanqueidade da sede",
+   "atividade": "Testar a passagem com o registro fechado. Como: Nos registros usados como bloqueio (LOTO, segregação de produto, dreno), fechar o registro, pressurizar o lado a montante na pressão de trabalho (nunca acima da PMT de 49,6 bar) e observar o lado a jusante pelo dreno ou ponto de amostragem durante 1 min.",
+   "padrao": "Nenhuma passagem a jusante.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Passagem em registro de bloqueio: P1 – não usar como ponto de bloqueio até trocar as vedações ({vedacoes}).",
+   "periodicidade": "Semestral",
+   "origem": "sugestao",
+   "origem_detalhe": "ISO 5208 adaptada – registro que passa não serve como bloqueio",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 15,
+   "materiais": "—",
+   "seguranca": "Linha bloqueada, drenada e despressurizada (LOTO do trecho, conferir manômetro zerado); com fluido inflamável ou tóxico, abrir o registro a 45° para aliviar o fluido preso na cavidade da esfera antes de soltar o corpo (Manual item 5); manutenção em local limpo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "ISO 5208; Manual S1000 Tabela 1"
+  },
+  {
+   "chave": "estoque",
+   "topico": "IMP",
+   "sistema": "Registros e kits de reserva no almoxarifado",
+   "atividade": "Conferir a armazenagem dos registros e kits de reserva. Como: No almoxarifado, conferir se os registros estão em local seco, fora de sol, chuva e maresia, com as proteções das conexões, e se os acima de 2\" não estão apoiados pela alavanca; conferir a quantidade de kits de vedação por bitola.",
+   "padrao": "Reservas protegidas e com as tampas de proteção; estoque mínimo atendido.",
+   "acao": "Registrar NC com TAG, ponto e evidência (foto/leitura) e abrir OS; P1 se houver risco à segurança, ao produto ou falha iminente, senão programar no D-6 da próxima preventiva. Falta de reserva: solicitar compra ao Almoxarifado.",
+   "periodicidade": "Semestral",
+   "origem": "frequencia_sugerida",
+   "origem_detalhe": "item 2 – condições de armazenagem, sem frequência",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 10,
+   "materiais": "—",
+   "seguranca": "Atividade no almoxarifado, sem intervenção na linha.",
+   "ref": "Manual S1000 item 2"
+  },
+  {
+   "chave": "vedacoes",
+   "topico": "PM",
+   "sistema": "Registro – vedações (sedes, anéis das tampas e vedações da haste)",
+   "atividade": "Trocar todas as vedações do registro. Como: Seguir o procedimento em Referências (Manual item 8): registro ABERTO para desmontar; conexão BW/SW desmontada na própria linha, com as tampas soldadas; trocar todas as vedações; gaxeta no torque da Tabela 2 e corpo em \"X\" no torque da Tabela 3; testar a passagem ({estanqueidade}).",
+   "padrao": "Registro estanque, sem vazamento externo, giro suave em ¼ de volta.",
+   "acao": "Gatilho: vazamento que não para com o reaperto, passagem no teste, alavanca dura ou travada. Esfera riscada ou corpo com poro: substituir ({substituir}). Registrar o estado das sedes retiradas.",
+   "periodicidade": "Por condição",
+   "origem": "frequencia_sugerida",
+   "origem_detalhe": "item 6 – manutenção normal é a troca das vedações, sem frequência; item 8 – procedimento",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 60,
+   "materiais": "Kit de vedações VET S1000 Cl.300 da bitola – sedes da esfera (E), anéis de vedação das tampas (F) e anéis da haste (G) – código não consta no manual: pedir à MGA com diâmetro + código de rastreabilidade; lubrificante compatível com o produto (fábrica usa óleo de palma ou coco); torquímetro",
+   "seguranca": "Linha bloqueada, drenada e despressurizada (LOTO do trecho, conferir manômetro zerado); com fluido inflamável ou tóxico, abrir o registro a 45° para aliviar o fluido preso na cavidade da esfera antes de soltar o corpo (Manual item 5); manutenção em local limpo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual S1000 itens 5, 6 e 8; Tabelas 2 e 3"
+  },
+  {
+   "chave": "substituir",
+   "topico": "PM",
+   "sistema": "Registro completo",
+   "atividade": "Substituir o registro. Como: Com a linha bloqueada, drenada e despressurizada, retirar o registro; conferir se a tubulação está limpa (sem rebarba ou resíduo de solda) e alinhada; rosca: instalar (fita veda-rosca opcional); BW/SW: separar as tampas e retirar as vedações antes de soldar, soldar alinhado, esfriar, montar vedações NOVAS e o corpo e apertar em \"X\" na Tabela 3; testar nas condições de uso antes de liberar.",
+   "padrao": "Registro novo estanque; tubulação alinhada (o registro não corrige desalinhamento); teste de uso aprovado.",
+   "acao": "Comprar no mesmo modelo, bitola, passagem, conexão e material do corpo (ver gravação), compatível com o produto, a pressão e a temperatura.",
+   "periodicidade": "Por condição",
+   "origem": "frequencia_sugerida",
+   "origem_detalhe": "itens 3 e 4 – preparação e instalação; troca por condição",
+   "condicao": "Parada",
+   "executante": "Mecânico",
+   "tempo_min": 60,
+   "materiais": "Registro VET S1000 Cl.300 da mesma bitola/conexão (cód. a levantar)",
+   "seguranca": "Linha bloqueada, drenada e despressurizada (LOTO do trecho, conferir manômetro zerado); com fluido inflamável ou tóxico, abrir o registro a 45° para aliviar o fluido preso na cavidade da esfera antes de soltar o corpo (Manual item 5); manutenção em local limpo (NR-12). EPI conforme FISPQ do produto (óculos/viseira, luvas nitrílicas, avental).",
+   "ref": "Manual S1000 itens 3, 4 e 5"
+  }
+ ],
+ "cobertura": [
+  {
+   "item": "Armazenagem: local seco, fora de sol, chuva e maresia, com proteções; acima de 2\" não levantar pela alavanca",
+   "ref": "item 2",
+   "atividades": [
+    "estoque"
+   ]
+  },
+  {
+   "item": "Preparação: material compatível, rede limpa, alinhamento axial, pressão e temperatura adequadas",
+   "ref": "item 3",
+   "atividades": [
+    "substituir"
+   ]
+  },
+  {
+   "item": "Instalação rosca/BW/SW/niple; vedações novas após solda; torque Tabela 3",
+   "ref": "item 4",
+   "atividades": [
+    "substituir"
+   ]
+  },
+  {
+   "item": "Atenção: local limpo; despressurizar e abrir 45° com fluido inflamável/tóxico; testar após instalar; lubrificante palma/coco",
+   "ref": "item 5",
+   "atividades": [
+    "vedacoes",
+    "substituir",
+    "gaxeta",
+    "corpo"
+   ]
+  },
+  {
+   "item": "Manutenção normal: troca das vedações e reaperto só o necessário",
+   "ref": "item 6",
+   "atividades": [
+    "vedacoes",
+    "gaxeta",
+    "corpo"
+   ]
+  },
+  {
+   "item": "Rotina quinzenal: 2 ciclos completos, inclusive em estoque",
+   "ref": "item 6.1",
+   "atividades": [
+    "ciclagem"
+   ]
+  },
+  {
+   "item": "Rotina trimestral ou 1000 ciclos: reapertar gaxeta (Tab. 2)",
+   "ref": "item 6.2",
+   "atividades": [
+    "gaxeta"
+   ]
+  },
+  {
+   "item": "Rotina trimestral ou 1000 ciclos: inspeção visual de poros, trincas e vazamentos; reaperto Tab. 3",
+   "ref": "item 6.2",
+   "atividades": [
+    "corpo"
+   ]
+  },
+  {
+   "item": "DBA: observar fechamento; ajuste da mola ½ volta",
+   "ref": "item 6.3",
+   "atividades": [
+    "dba"
+   ]
+  },
+  {
+   "item": "Operação ¼ de volta, só on/off, não regular vazão",
+   "ref": "item 7; Figura 2",
+   "atividades": [
+    "onoff",
+    "ciclagem"
+   ]
+  },
+  {
+   "item": "Desmontagem e montagem; trocar todas as vedações na desmontagem completa",
+   "ref": "item 8",
+   "atividades": [
+    "vedacoes"
+   ]
+  },
+  {
+   "item": "Pressão máxima de trabalho",
+   "ref": "Tabela 1",
+   "atividades": [
+    "estanqueidade"
+   ]
+  },
+  {
+   "item": "Torques de acionamento a PMT",
+   "ref": "Tabela 4",
+   "atividades": [],
+   "motivo": "Dado de projeto para dimensionar atuador; registro é manual. Fica em Referências."
+  },
+  {
+   "item": "Garantia e assistência: informar diâmetro e código de rastreabilidade",
+   "ref": "item 9",
+   "atividades": [],
+   "motivo": "Informação administrativa; usada no levantamento do inventário (Referências)."
+  }
+ ],
+ "referencias_fonte": "Manual MGA VET S1000 Classe 300 – Rev.08 (27/07/2024).",
+ "referencias": [
+  {
+   "titulo": "Torques por bitola – Manual S1000 Tabelas 2, 3 e 4 (N·m)",
+   "colunas": [
+    "Bitola (PP = plena / PR = reduzida)",
+    "Gaxeta (Tab. 2)",
+    "Acionamento a PMT (Tab. 4)",
+    "Corpo/tampa 5.8 / B7-B16 / B8-B8M (Tab. 3)"
+   ],
+   "linhas": [
+    [
+     "¼\" PP, 3/8\" PP e ½\" PR",
+     "4 – 6,5",
+     "8",
+     "5 / 7,5 / 6 (½\" PR)"
+    ],
+    [
+     "½\" PP e ¾\" PR",
+     "4 – 6,5",
+     "8",
+     "5 / 7,5 / 6"
+    ],
+    [
+     "¾\" PP e 1\" PR",
+     "6,5 – 10,5",
+     "12",
+     "13 / 16 / 14"
+    ],
+    [
+     "1\" PP e 1.1/4\" PR",
+     "6,5 – 10,5",
+     "13",
+     "14 / 16 / 14"
+    ],
+    [
+     "1.1/4\" PP e 1.1/2\" PR",
+     "10 – 15",
+     "23",
+     "20 / 28 / 26"
+    ],
+    [
+     "1.1/2\" PP e 2\" PR",
+     "10 – 15",
+     "30",
+     "20 / 28 / 26"
+    ],
+    [
+     "2\" PP e 2.1/2\" PR",
+     "10 – 15",
+     "48",
+     "25 / 28 / 26"
+    ],
+    [
+     "2.1/2\" PP e 3\" PR",
+     "22 – 32",
+     "68",
+     "30 / 42,5 / 32"
+    ],
+    [
+     "3\" PP e 4\" PR",
+     "25 – 35",
+     "90",
+     "32 / 42,5 / 32"
+    ],
+    [
+     "4\" PP e 5\" PR",
+     "35 – 45",
+     "120",
+     "63 / 98 / 74"
+    ]
+   ]
+  },
+  {
+   "titulo": "Pressão máxima de trabalho – Tabela 1 (Classe 300, ambiente, ASME B16.34)",
+   "colunas": [
+    "Material",
+    "PMT (bar)",
+    "",
+    ""
+   ],
+   "linhas": [
+    [
+     "ASTM A216 WCB / A-105",
+     "51,1",
+     "",
+     ""
+    ],
+    [
+     "ASTM A351 CF3, CF3M, CF8, CF8M",
+     "49,6",
+     "",
+     ""
+    ],
+    [
+     "ASTM A995 Gr 1B",
+     "51,7",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "titulo": "Procedimento – troca das vedações (Manual item 8)",
+   "colunas": [
+    "Passo",
+    "O que fazer",
+    "Critério",
+    "Cuidado"
+   ],
+   "linhas": [
+    [
+     "1",
+     "Seguir o item 5: local limpo; linha bloqueada, drenada e despressurizada; fluido perigoso: abrir a 45° para aliviar a cavidade",
+     "Manômetro zerado",
+     "EPI da FISPQ"
+    ],
+    [
+     "2",
+     "Registro na posição ABERTA; remover a alavanca e a porca da preme-gaxeta",
+     "—",
+     "8.1 – desmontar só aberto"
+    ],
+    [
+     "3",
+     "Soltar parafusos e porcas do corpo e separar o corpo das tampas (BW/SW: tampas ficam soldadas)",
+     "Corpo livre",
+     "Não forçar a tubulação"
+    ],
+    [
+     "4",
+     "Retirar anéis das tampas e sedes; retirar a esfera; remover a haste e as vedações do castelo",
+     "Todas as vedações retiradas",
+     "—"
+    ],
+    [
+     "5",
+     "Limpar e inspecionar as peças; trocar TODAS as vedações",
+     "Esfera sem risco/pite; haste reta",
+     "Lubrificante compatível com o produto"
+    ],
+    [
+     "6",
+     "Anel na haste, inserir a haste; anel superior, preme-gaxeta, molas prato e porca no torque da Tabela 2",
+     "Torque conferido",
+     "Tabela 2"
+    ],
+    [
+     "7",
+     "Recolocar a alavanca; com ela fechada, deslizar a esfera encaixando na chaveta; sedes; anéis das tampas",
+     "Esfera encaixada",
+     "—"
+    ],
+    [
+     "8",
+     "Corpo entre as tampas; parafusos sem apertar; conferir alinhamento; apertar em \"X\" no torque da Tabela 3",
+     "Alinhado",
+     "Tabela 3 – não apertar além"
+    ],
+    [
+     "9",
+     "Testar passagem e vazamento nas condições de uso; registrar na OS",
+     "Sem passagem e sem vazamento",
+     "Liberar só após o teste"
+    ]
+   ]
+  },
+  {
+   "titulo": "Inventário a levantar",
+   "colunas": [
+    "Dado",
+    "Onde",
+    "Por quê",
+    ""
+   ],
+   "linhas": [
+    [
+     "Quantidade e TAG de cada registro",
+     "Campo",
+     "Programação e Sankhya",
+     ""
+    ],
+    [
+     "Bitola, passagem (PP/PR) e conexão",
+     "Gravação do corpo",
+     "Define torques e kit",
+     ""
+    ],
+    [
+     "Material do corpo e código de rastreabilidade",
+     "Gravação do corpo",
+     "Pedido de peças à MGA",
+     ""
+    ],
+    [
+     "Classe dos parafusos do corpo",
+     "Cabeça do parafuso",
+     "Torque da Tabela 3",
+     ""
+    ],
+    [
+     "Função (bloqueio/LOTO, dreno, amostragem, by-pass)",
+     "Campo + Processo",
+     "Quais entram no teste de estanqueidade",
+     ""
+    ],
+    [
+     "Registros com DBA",
+     "Campo",
+     "Aplica a atividade do DBA",
+     ""
+    ]
+   ]
+  },
+  {
+   "titulo": "Divergências e premissas",
+   "linhas": [
+    "1. Premissa: todos os registros são MGA VET S1000 (mesmo manual das automáticas). Registro de outro fabricante ou modelo precisa do manual próprio.",
+    "2. Bitola, quantidade e conexão não levantados; torques citados nas atividades são da 2\" PP – usar a tabela da bitola real.",
+    "3. Regime 24 h × 7 dias é premissa a confirmar.",
+    "4. Teste de estanqueidade, vazamento semanal, posição on/off e alavanca são sugestões do PCM (fora do manual).",
+    "5. Ciclagem quinzenal só quando a manobra for permitida pelo processo (texto do manual); registro que não pode ser manobrado fica registrado como exceção."
+   ]
+  }
+ ]
+}
